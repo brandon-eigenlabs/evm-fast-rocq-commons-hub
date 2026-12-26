@@ -4,7 +4,7 @@ title: "Reproduce the comparison offline"
 role: overview
 status: verified
 cites: [json8259, rocqscore]
-submissions: [8e4d6e99-0760-4ccc-8817-c3430f6da9d3]
+submissions: [8e4d6e99-0760-4ccc-8817-c3430f6da9d3, 4e183c67-44c4-4e1d-bec9-f8eb166d35d6]
 relations:
   - { rel: related, target: data/records.json }
   - { rel: related, target: data/submission-credits.json }
@@ -14,9 +14,9 @@ relations:
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-26T14:00:00Z** · Statuses read through **2026-12-26T14:39:37.906590Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-26T20:00:00Z** · Statuses read through **2026-12-26T20:00:42.017369Z**. Later arrivals belong to the next review.
 
-Use the [paired wiki tag](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-003) verified against the [store](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-003). Run this from the wiki root with Python 3. It reads only the normalized JSON. It performs no verifier run or network request.
+Use the [paired wiki tag](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-004) verified against the [store](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-004). Run this from the wiki root with Python 3. It reads only the normalized JSON. It performs no verifier run or network request.
 
 ```python
 from decimal import Decimal
@@ -24,35 +24,37 @@ from pathlib import Path
 import json
 
 rows = json.loads(Path("data/records.json").read_text())["records"]
-winner, = [r for r in rows if r["status"] == "accepted"]
-assert winner["submission_id"] == "8e4d6e99-0760-4ccc-8817-c3430f6da9d3"
+previous, winner = sorted((r for r in rows if r["status"] == "accepted"),
+                          key=lambda r: r["promoted_at"])
+assert winner["submission_id"] == "4e183c67-44c4-4e1d-bec9-f8eb166d35d6"
 score = int(winner["official_score_exact"])
 k, minutes = divmod(score, 10000)
-assert len(str(k)) == 160 and str(k) == winner["bound_k"] and minutes == 357
+assert len(str(k)) == 78 and str(k) == winner["bound_k"] and minutes == 349
+assert 10000*k + 9999 < 10000*int(previous["bound_k"])
 threshold = Decimal(winner["verify_seconds"]) * Decimal("0.95")
-assert threshold == Decimal("20320.215")
-for s in ["20320.2", "20320.3"]:
+assert threshold == Decimal("19856.045")
+for s in ["19856.0", "19856.1"]:
     secs = Decimal(s)
     own = min(9999, int((secs / 60).to_integral_value(rounding="ROUND_CEILING")))
-    compared = 10000*k + own if secs <= threshold else score
+    compared = 10000*k + own if float(secs) <= float(winner["verify_seconds"]) * 0.95 else score
     print(s, own, compared % 10000, compared < score)
 measured = [r for r in rows if r["official_score_exact"] is not None]
-assert len(measured) == 4 and len({r["rom_sha256"] for r in measured}) == 1
+assert len(measured) == 5 and len({r["rom_sha256"] for r in measured}) == 1
 assert len({r["seal_sha256"] for r in measured}) == 1
-assert len({r["source_tree"] for r in measured}) == 3
+assert len({r["source_tree"] for r in measured}) == 4
 assert sum(int(r["official_score_exact"]) == 10**300 for r in measured) == 3
 ```
 
 Expected output, conditional on this exact reference and equal K.
 
 ```text
-20320.2 339 339 True
-20320.3 339 357 False
+19856.0 331 331 True
+19856.1 331 349 False
 ```
 
 ## Check the public inputs
 
-1. Compare [8e4d6e99-0760-4ccc-8817-c3430f6da9d3](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3) with [the claim file](https://github.com/Layr-Labs/evm.fast-rocq/blob/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e/submission/claim.json). Parse the claim with integer support, such as Python `json.loads`. Keep `officialScoreExact` as a string until conversion. The platform’s display scalar, rounded metrics claim and the old `claimedScore` fields serve different purposes. [Precision limits](../papers/json8259.md).
+1. Compare [4e183c67-44c4-4e1d-bec9-f8eb166d35d6](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6) with [the claim file](https://github.com/Layr-Labs/evm.fast-rocq/blob/d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e/submission/claim.json). Parse the claim with integer support, such as Python `json.loads`. Keep `officialScoreExact` as a string until conversion. The platform’s display scalar, rounded metrics claim and the old `claimedScore` fields serve different purposes. [Precision limits](../papers/json8259.md).
 2. For each [metric revision](../submissions/8e4d6e99.md) open its Git commit and tree. Compare the root entries and the `submission/` entries. Read `claim.json`. Check the 1,028,080 bytes of `rom.bin` against `2ce35ede086b882d8ab68c4b1a1486919a5f4e475cffeaf43b0a85c59f78ce6d` using SHA-256. No execution is needed. The seal digest in these records is `47ae7a3408c995e4fe36b4a2472da1a2b0b58ebec2f557dcc1550b28f7e8543c`.
 3. Join the [credit register](../data/submission-credits.json) to [unaccepted outcomes](../data/unaccepted.json) and [accepted lineage](../data/submissions.json) to [standings](../data/frontier.json) by full ID. Reopen [the listing](https://api.yukon.org/api/benchmarks/6d5b70a5-625e-4d9b-84ed-a6e0760ba928/submissions) to detect later settlements. Check each public attribution endpoint by adding `/attribution` to the submission URL. Follow the cursor to the end. A 404 leaves the public graph unknown.
 

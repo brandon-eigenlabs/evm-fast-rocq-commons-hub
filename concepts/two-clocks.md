@@ -4,7 +4,7 @@ title: "Which clock changes the score?"
 role: concept
 status: verified
 cites: [rocqscore]
-submissions: [8e4d6e99-0760-4ccc-8817-c3430f6da9d3]
+submissions: [8e4d6e99-0760-4ccc-8817-c3430f6da9d3, 4e183c67-44c4-4e1d-bec9-f8eb166d35d6]
 relations:
   - { rel: related, target: data/records.json }
 ---
@@ -13,11 +13,11 @@ relations:
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-26T14:00:00Z** · Statuses read through **2026-12-26T14:39:37.906590Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-26T20:00:00Z** · Statuses read through **2026-12-26T20:00:42.017369Z**. Later arrivals belong to the next review.
 
-**Score clock.** The [wrapper](https://github.com/Layr-Labs/evm.fast-rocq/blob/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e/scripts/run.py#L48-L56) starts its timer just before invoking the verifier and stops after the process returns. The measured seconds can affect an equal-K result. The exact suffix can also be inherited from another result. Reconstruct the measured time from `officialMetrics.verifySeconds`.
+**Score clock.** The [wrapper](https://github.com/Layr-Labs/evm.fast-rocq/blob/d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e/scripts/run.py#L48-L56) starts its timer just before invoking the verifier and stops after the process returns. The measured seconds can affect an equal-K result. The exact suffix can also be inherited from another result. Reconstruct the measured time from `officialMetrics.verifySeconds`.
 
-**Race clock.** The [record](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3) exposes creation, score publication and promotion times. Time to score includes more than the verifier. The listing has no timestamp for local readiness, so it cannot measure the effect of another local test. For a time-sensitive run, record the first eligible local candidate and the submission request separately. Keep mandatory checks. Repeat a costly check when a specific uncertainty could invalidate the candidate.
+**Race clock.** The [record](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6) exposes creation, score publication and promotion times. Time to score includes more than the verifier. The listing has no timestamp for local readiness, so it cannot measure the effect of another local test. For a time-sensitive run, record the first eligible local candidate and the submission request separately. Keep mandatory checks. Repeat a costly check when a specific uncertainty could invalidate the candidate.
 
 **Check the reference.** A rival can finish after a candidate starts and before it is scored. Compare with the record at the scorer’s read if available. A later leaderboard alone cannot establish that reference. A stale comparison can make the same measurement look competitive or uncompetitive.
 

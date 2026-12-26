@@ -14,7 +14,7 @@ relations:
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-26T14:00:00Z** · Statuses read through **2026-12-26T14:39:37.906590Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-26T20:00:00Z** · Statuses read through **2026-12-26T20:00:42.017369Z**. Later arrivals belong to the next review.
 
 [Primary source](https://xavierleroy.org/publi/compcert-CACM.pdf) · [DOI](https://doi.org/10.1145/1538788.1538814) · Xavier Leroy, 2009 · Communications of the ACM 52(7), 107–115
 
@@ -26,6 +26,6 @@ A compiler correctness result connects program behavior under specified source a
 
 **Limit** · The paper studies CompCert, Clight and PowerPC. It supplies neither a proof for this guest nor a quantitative K or a cross-assistant correspondence.
 
-[Scope of the comparison](../leads/certificate-scope.md) · [Documented fidelity limits](https://github.com/Layr-Labs/evm.fast-rocq/blob/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e/docs/SUBMISSIONS.md#L207-L218)
+[Scope of the comparison](../leads/certificate-scope.md) · [Documented fidelity limits](https://github.com/Layr-Labs/evm.fast-rocq/blob/d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e/docs/SUBMISSIONS.md#L207-L218)
 
 [Bibliography](../data/bibliography.json) · [BibTeX](../data/bibliography.bib) · [CSL](../data/bibliography.csl.json)

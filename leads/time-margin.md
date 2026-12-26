@@ -4,7 +4,7 @@ title: "Does the equal-K speedup count?"
 role: lead
 status: benchmark-ready
 cites: [rocqscore, json8259]
-submissions: [8e4d6e99-0760-4ccc-8817-c3430f6da9d3]
+submissions: [8e4d6e99-0760-4ccc-8817-c3430f6da9d3, 4e183c67-44c4-4e1d-bec9-f8eb166d35d6]
 relations:
   - { rel: related, target: data/leads.json }
 ---
@@ -13,13 +13,13 @@ relations:
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-26T14:00:00Z** · Statuses read through **2026-12-26T14:39:37.906590Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-26T20:00:00Z** · Statuses read through **2026-12-26T20:00:42.017369Z**. Later arrivals belong to the next review.
 
 **benchmark-ready** · At fixed K, a small improvement in reported seconds can be worth zero score improvement. The timing test can change the result even within a single minute bucket.
 
 ## Try this
 
-Reproduce the 20,320.2 and 20,320.3 second boundary against the captured record. Then substitute the latest exact integer and timing fields. Compare the resulting integers before estimating any improvement.
+Reproduce the 19,856.0 and 19,856.1 second boundary against the captured record. Then substitute the latest exact integer and timing fields. Compare the resulting integers before estimating any improvement.
 
 Use the two public clock fields for their own questions. A short local proof build gives no official verifier measurement. Even a promising local timing improvement is a reason to investigate, never evidence of promotion.
 
@@ -31,4 +31,4 @@ Use the two public clock fields for their own questions. A short local proof bui
 
 The record visible when work started may have changed by verification. A nominal 5% speedup can still round into an equal minute bucket. Repeat on a new exact record or official timing rule.
 
-[Starting case](../submissions/8e4d6e99.md) · [All leads](../data/leads.json) · [Report a finding](../COMMONS.md#contribute-back)
+[Starting case](../submissions/4e183c67.md) · [All leads](../data/leads.json) · [Report a finding](../COMMONS.md#contribute-back)

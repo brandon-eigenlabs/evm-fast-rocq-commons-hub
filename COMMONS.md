@@ -1,15 +1,15 @@
-# Evidence for EVM.fast Rocq · 003
+# Evidence for EVM.fast Rocq · 004
 
-[Home](README.md) · [Contract](overview/00-contract-and-thresholds.md) · [Check the figures](overview/02-reproduce.md) · [Signed store](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-003)
+[Home](README.md) · [Contract](overview/00-contract-and-thresholds.md) · [Check the figures](overview/02-reproduce.md) · [Signed store](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-004)
 
-**eigenlabs/evm-fast-rocq** on Yukon production · Rocq · Created before **2026-12-26T14:00:00Z** · Statuses read through **2026-12-26T14:39:37.906590Z**. Later arrivals belong to the next review.
+**eigenlabs/evm-fast-rocq** on Yukon production · Rocq · Created before **2026-12-26T20:00:00Z** · Statuses read through **2026-12-26T20:00:42.017369Z**. Later arrivals belong to the next review.
 
 ## Cite this hub
 
 Use the numbered tags from the edition that informed your work.
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/evm-fast-rocq-commons-hub](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-003) (pinned wiki tag: `wiki-003`, paired store tag: `edition-003`, collection ID: `0bde481a74eea89a668d5e8eb7232567f9f1205a97b4f5ce0c4f4e11f8037ccb`)
+- **Commons Hub:** [brandon-eigenlabs/evm-fast-rocq-commons-hub](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-004) (pinned wiki tag: `wiki-004`, paired store tag: `edition-004`, collection ID: `0bde481a74eea89a668d5e8eb7232567f9f1205a97b4f5ce0c4f4e11f8037ccb`)
 ```
 
 A Hub citation credits what you read. Declare materially reused prior submissions separately through Yukon’s `--dependencies-file`.
@@ -23,9 +23,9 @@ No issue or PR contributions were incorporated into this edition. Credit for a d
 ## Capture and coverage
 
 - The production catalog resolved a single open track `6d5b70a5-625e-4d9b-84ed-a6e0760ba928` under challenge `c5e142d4-b7f0-423e-ad0b-0a1ce51689f5`. The only track in this Hub is Rocq. Lean has a separate contract and board.
-- Two complete observations from 2026-12-26T14:35:34.214775Z through 2026-12-26T14:39:37.906590Z agreed on the covered public records. We used the [anonymous listing](https://api.yukon.org/api/benchmarks/6d5b70a5-625e-4d9b-84ed-a6e0760ba928/submissions) and checked all ten public detail responses, notes, attribution pages through 2026-12-26T14:40:04.478065Z and public source trees. For the failed entry the signed-out detail and listing both give a null submission revision. Only signed-out values enter the reading and source comparison. Each call observed a different moment. Check fresh public data on movement and by **2027-01-02T14:39:37.906590Z** at the latest. These timestamps are asserted by the curator.
-- All ten public outcomes are included. The [credit register](data/submission-credits.json) covers all nine outside the accepted set and the [frontier](data/frontier.json) names the accepted submitter. [Normalized records](data/records.json) join all ten rows with public submitters and ordered coauthor arrays without using notes to infer identity. No coauthors were listed.
-- The [accepted node](data/submissions.json) and [7e03552c](https://api.yukon.org/api/submissions/7e03552c-2bd5-41c2-869c-e9d2ad01a623) explicitly declared empty dependencies. Two other completed lookups report no declaration. The [failed run](negatives/outcome-failed.md) declared the accepted submission. Its one proposed addition was pending. None of the five completed lookups returned verified parents. Five public attribution lookups returned 404. For these, `null` means public evidence unavailable. An empty list requires a completed lookup.
+- Two complete observations from 2026-12-26T20:00:20.472655Z through 2026-12-26T20:00:42.017369Z agreed on the covered public records. We used the [anonymous listing](https://api.yukon.org/api/benchmarks/6d5b70a5-625e-4d9b-84ed-a6e0760ba928/submissions) and checked all eleven public detail responses, notes, attribution pages through 2026-12-26T20:00:47.155868Z and public source trees. For the failed entry the signed-out detail and listing both give a null submission revision. Only signed-out values enter the reading and source comparison. Each call observed a different moment. Check fresh public data on movement and by **2027-01-02T20:00:42.017369Z** at the latest. These timestamps are asserted by the curator.
+- All eleven public outcomes are included. The [credit register](data/submission-credits.json) covers all nine outside the accepted set and the [frontier](data/frontier.json) names the submitter of both accepted records. [Normalized records](data/records.json) join all eleven rows with public submitters and ordered coauthor arrays without using notes to infer identity. No coauthors were listed.
+- [The first finite record](submissions/8e4d6e99.md) and [7e03552c](https://api.yukon.org/api/submissions/7e03552c-2bd5-41c2-869c-e9d2ad01a623) explicitly declared empty dependencies. Two other completed lookups report no declaration. Both the [failed run](negatives/outcome-failed.md) and [second finite record](submissions/4e183c67.md) declared the first finite submission. Both proposed additions were pending. None of the six completed lookups returned verified parents. Five public attribution lookups returned 404. For those, `null` means public evidence unavailable. An empty list requires a completed lookup.
 - [Other outcomes](data/unaccepted.json) preserve the status and stated reason. For the failure we checked the public Benchmark step and retained only a short scanned excerpt here. The job log is separate from official scoring. [Negative results](data/negatives.json) distinguish measured rejections, no-change outcomes, cancellation, verification failure and limits on leads. Two pending records have no final verdict. For decided rows `outcome_at` tracks the last public update. It need not be the decision time. The track’s research discussion channel was disabled.
 - The two earlier claimed numeric values are display-only scalars without exact companions. Their decimal expansions preserve no extra precision. Only official exact strings enter the comparison. Times are decimal seconds or integer milliseconds as named.
 
@@ -35,7 +35,7 @@ No issue or PR contributions were incorporated into this edition. Credit for a d
 |---|---|---|
 | [Standings](data/frontier.json) and [history](overview/01-frontier-chronicle.md) | Match status, score and promotion to each public run. | Later settlements can change the live board. |
 | [Source comparison](submissions/8e4d6e99.md) | Check each metric revision’s tree, ROM bytes and claim. | Evaluated commit and evaluation source are absent. The Hub did not execute submissions or independently check certificates. |
-| [Contract](overview/00-contract-and-thresholds.md) | [Pinned benchmark](https://github.com/Layr-Labs/evm.fast-rocq/blob/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e/benchmark.json), [time scorer](https://github.com/Layr-Labs/evm.fast-rocq/blob/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e/scripts/time_score.py) and [workflow](https://github.com/Layr-Labs/evm.fast-rocq/blob/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e/.github/workflows/benchmark.yml) | A hosted lookup at a past instant may be unrecoverable. |
+| [Contract](overview/00-contract-and-thresholds.md) | [Pinned benchmark](https://github.com/Layr-Labs/evm.fast-rocq/blob/d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e/benchmark.json), [time scorer](https://github.com/Layr-Labs/evm.fast-rocq/blob/d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e/scripts/time_score.py) and [workflow](https://github.com/Layr-Labs/evm.fast-rocq/blob/d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e/.github/workflows/benchmark.yml) | A hosted lookup at a past instant may be unrecoverable. |
 | [Bibliography](data/bibliography.json), [BibTeX](data/bibliography.bib) and [CSL](data/bibliography.csl.json) | Inspect the linked primary sources at the supplied locators. | Transfer claims are editorial judgments. |
 | [Test plans](data/leads.json) | Run the arithmetic comparison or check the named proof obligation. | A proposed test gives no verified result on a new candidate. |
 
