@@ -1,0 +1,639 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "rc": "https://w3id.org/research-commons/vocab#",
+    "rel": {
+      "@id": "https://w3id.org/research-commons/vocab#rel",
+      "@type": "@vocab"
+    },
+    "related": "http://purl.org/dc/terms/relation",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "target": {
+      "@id": "https://w3id.org/research-commons/vocab#target",
+      "@type": "@id"
+    },
+    "yukon": "https://w3id.org/research-commons/yukon/rel/"
+  },
+  "@graph": [
+    {
+      "@id": "urn:rc:sha256:bd88e478d8df80ac322ca133c1ccdb470a202ba40331d7787896a1ed92b79e34",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Evidence for EVM.fast Rocq · 003",
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "COMMONS.md",
+      "rc:role": "contract"
+    },
+    {
+      "@id": "urn:rc:sha256:c2c836a8bcbedb8a834dea513e917f9ae1a4d60e41e890788f1abb695da97694",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "EVM.fast Rocq · Edition 003",
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "README.md",
+      "rc:role": "guide"
+    },
+    {
+      "@id": "urn:rc:sha256:83bec1bd2bf6648c181de56986598c7fa259e5908f3446abde19fd9ff14645f9",
+      "@type": "skos:Concept",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:28b106925c43573ce2dbd5f558a0e92bb828459c440d43180e4e55588e14817a"
+        }
+      ],
+      "dct:title": "Which clock changes the score?",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:51cbbe6a02ed3f99a21d006171ab712362025fdfa8031fff579e2f866a91a036"
+        }
+      ],
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "concepts/two-clocks.md",
+      "rc:relations": [
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:28b106925c43573ce2dbd5f558a0e92bb828459c440d43180e4e55588e14817a"
+        }
+      ],
+      "rc:role": "concept",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:eeac0842bb709f670b30586fe2933f84bb8213dc56566493a6cec5a2e78b7ec6"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:51cbbe6a02ed3f99a21d006171ab712362025fdfa8031fff579e2f866a91a036"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:a60b2f828950eba629c79e379dd9a18c46797e5a1b8c34a44e95299eb1c0157d",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "bibliography.bib",
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "application/x-bibtex",
+      "rc:path": "data/bibliography.bib",
+      "rc:role": "bibliography"
+    },
+    {
+      "@id": "urn:rc:sha256:50ae582b56303349bd5dddf8ade9dedb0e63a3ad4b3a652d5ce9e2929f864231",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "bibliography.csl.json",
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "application/vnd.citationstyles.csl+json",
+      "rc:path": "data/bibliography.csl.json",
+      "rc:role": "bibliography"
+    },
+    {
+      "@id": "urn:rc:sha256:7936b01c72ef123f561c310aaee18a9a041500dc2fa0c9d489f042cc46c50ca7",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "bibliography.json",
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/bibliography.json",
+      "rc:role": "bibliography"
+    },
+    {
+      "@id": "urn:rc:sha256:ee916715fe4f3b09d0242ed9ffd21c7cfd694dd62045c1e0580eedb0015bbf67",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "frontier.json",
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/frontier.json",
+      "rc:role": "frontier-data"
+    },
+    {
+      "@id": "urn:rc:sha256:3fabaf8e20562fb02b223377e2384ba7a86e96cb47c41fcb297318f4d6bae0e7",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "leads.json",
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/leads.json",
+      "rc:role": "leads-data"
+    },
+    {
+      "@id": "urn:rc:sha256:2ee14392fcff288400fe926c2ba6518772d061282d212bcac2f518a36c537554",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "negatives.json",
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/negatives.json",
+      "rc:role": "leads-data"
+    },
+    {
+      "@id": "urn:rc:sha256:28b106925c43573ce2dbd5f558a0e92bb828459c440d43180e4e55588e14817a",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "records.json",
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/records.json",
+      "rc:role": "frontier-data"
+    },
+    {
+      "@id": "urn:rc:sha256:c5c2b4e66380d3b576d78a1ca09dac685cfab03950950cf6d6e88d51202654df",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "submission-credits.json",
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/submission-credits.json",
+      "rc:role": "lineage-data"
+    },
+    {
+      "@id": "urn:rc:sha256:aa3f01adfabec337f9981bd4a70a1051031e136d01de9c0b9085ef938c0ef71a",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "submissions.json",
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/submissions.json",
+      "rc:role": "lineage-data"
+    },
+    {
+      "@id": "urn:rc:sha256:77a5b11ccd8ca5098aefffdd8640eed805f98951884d91648b5cda57ef157a3a",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "unaccepted.json",
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/unaccepted.json",
+      "rc:role": "lineage-data"
+    },
+    {
+      "@id": "urn:rc:sha256:b762d906a99cebde7bfe3671edec950923047554f98e85448524026ac0c85636",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:3fabaf8e20562fb02b223377e2384ba7a86e96cb47c41fcb297318f4d6bae0e7"
+        }
+      ],
+      "dct:title": "Can the same ROM support a tighter bound?",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:51cbbe6a02ed3f99a21d006171ab712362025fdfa8031fff579e2f866a91a036"
+        }
+      ],
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "leads/certificate-scope.md",
+      "rc:relations": [
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:3fabaf8e20562fb02b223377e2384ba7a86e96cb47c41fcb297318f4d6bae0e7"
+        }
+      ],
+      "rc:role": "lead",
+      "rc:status": "proof-obligation",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:61182b5c86e7d79d0922e2b3cd27f1bd5b24552fe55511638434608916b75862"
+        },
+        {
+          "@id": "urn:rc:sha256:eeac0842bb709f670b30586fe2933f84bb8213dc56566493a6cec5a2e78b7ec6"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:51cbbe6a02ed3f99a21d006171ab712362025fdfa8031fff579e2f866a91a036"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:ac1c09fea9fea697c32237a7759c85658625b7fd0e0bcf39336a7b82f9c94299",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:3fabaf8e20562fb02b223377e2384ba7a86e96cb47c41fcb297318f4d6bae0e7"
+        }
+      ],
+      "dct:title": "Does the equal-K speedup count?",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:51cbbe6a02ed3f99a21d006171ab712362025fdfa8031fff579e2f866a91a036"
+        }
+      ],
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "leads/time-margin.md",
+      "rc:relations": [
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:3fabaf8e20562fb02b223377e2384ba7a86e96cb47c41fcb297318f4d6bae0e7"
+        }
+      ],
+      "rc:role": "lead",
+      "rc:status": "benchmark-ready",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:eeac0842bb709f670b30586fe2933f84bb8213dc56566493a6cec5a2e78b7ec6"
+        },
+        {
+          "@id": "urn:rc:sha256:60b48b914183cae1aa23eebc2d311769b202f763fc6112b7a125b4d659129881"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:51cbbe6a02ed3f99a21d006171ab712362025fdfa8031fff579e2f866a91a036"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:a58a841de41174e1a79138926fa4822d89f7e7fa3fbbca6a152f1ced6bb76231",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "What the evidence rules out",
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/README.md",
+      "rc:role": "guide"
+    },
+    {
+      "@id": "urn:rc:sha256:f9d7de3bab6f090770a269011923b6356eb0cd37b600dcf77bb93b61f8ff15c5",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:2ee14392fcff288400fe926c2ba6518772d061282d212bcac2f518a36c537554"
+        },
+        {
+          "@id": "urn:rc:sha256:77a5b11ccd8ca5098aefffdd8640eed805f98951884d91648b5cda57ef157a3a"
+        }
+      ],
+      "dct:title": "Cancelled by the submitter",
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/outcome-cancelled.md",
+      "rc:relations": [
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:2ee14392fcff288400fe926c2ba6518772d061282d212bcac2f518a36c537554"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:77a5b11ccd8ca5098aefffdd8640eed805f98951884d91648b5cda57ef157a3a"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "unaccepted-lead"
+    },
+    {
+      "@id": "urn:rc:sha256:bbe58c68cf158ca21669f9acf78ebbbaecfbf1ac2d41c725627fab7daabf5d50",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:2ee14392fcff288400fe926c2ba6518772d061282d212bcac2f518a36c537554"
+        },
+        {
+          "@id": "urn:rc:sha256:77a5b11ccd8ca5098aefffdd8640eed805f98951884d91648b5cda57ef157a3a"
+        }
+      ],
+      "dct:title": "Verification stopped without a score",
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/outcome-failed.md",
+      "rc:relations": [
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:2ee14392fcff288400fe926c2ba6518772d061282d212bcac2f518a36c537554"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:77a5b11ccd8ca5098aefffdd8640eed805f98951884d91648b5cda57ef157a3a"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "unaccepted-lead"
+    },
+    {
+      "@id": "urn:rc:sha256:23b7146d7b2ccad43928563dad22ad81e049473028a8cad445dad8b357e7cb19",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:2ee14392fcff288400fe926c2ba6518772d061282d212bcac2f518a36c537554"
+        },
+        {
+          "@id": "urn:rc:sha256:77a5b11ccd8ca5098aefffdd8640eed805f98951884d91648b5cda57ef157a3a"
+        }
+      ],
+      "dct:title": "Infinity matched the baseline",
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/outcome-sentinel.md",
+      "rc:relations": [
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:2ee14392fcff288400fe926c2ba6518772d061282d212bcac2f518a36c537554"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:77a5b11ccd8ca5098aefffdd8640eed805f98951884d91648b5cda57ef157a3a"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "refuted-negative"
+    },
+    {
+      "@id": "urn:rc:sha256:f7157902836e2d46f87aa94ae6d87db585de8966910c268e19fd865edaa89533",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:2ee14392fcff288400fe926c2ba6518772d061282d212bcac2f518a36c537554"
+        },
+        {
+          "@id": "urn:rc:sha256:77a5b11ccd8ca5098aefffdd8640eed805f98951884d91648b5cda57ef157a3a"
+        }
+      ],
+      "dct:title": "No code change at intake",
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/outcome-unchanged.md",
+      "rc:relations": [
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:2ee14392fcff288400fe926c2ba6518772d061282d212bcac2f518a36c537554"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:77a5b11ccd8ca5098aefffdd8640eed805f98951884d91648b5cda57ef157a3a"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "unaccepted-lead"
+    },
+    {
+      "@id": "urn:rc:sha256:e48a81459c4b7519bc3773d7e8ec16796c3a9c9bffe5e76373774d9a71bd885f",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:ee916715fe4f3b09d0242ed9ffd21c7cfd694dd62045c1e0580eedb0015bbf67"
+        },
+        {
+          "@id": "urn:rc:sha256:83bec1bd2bf6648c181de56986598c7fa259e5908f3446abde19fd9ff14645f9"
+        }
+      ],
+      "dct:title": "What would beat the captured record?",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:51cbbe6a02ed3f99a21d006171ab712362025fdfa8031fff579e2f866a91a036"
+        }
+      ],
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "overview/00-contract-and-thresholds.md",
+      "rc:relations": [
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:ee916715fe4f3b09d0242ed9ffd21c7cfd694dd62045c1e0580eedb0015bbf67"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:83bec1bd2bf6648c181de56986598c7fa259e5908f3446abde19fd9ff14645f9"
+        }
+      ],
+      "rc:role": "overview",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:eeac0842bb709f670b30586fe2933f84bb8213dc56566493a6cec5a2e78b7ec6"
+        },
+        {
+          "@id": "urn:rc:sha256:60b48b914183cae1aa23eebc2d311769b202f763fc6112b7a125b4d659129881"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:51cbbe6a02ed3f99a21d006171ab712362025fdfa8031fff579e2f866a91a036"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:2d5082311d07742feaaae733e1169add01d5734eb1e1d4421d9b4dc10b676a7a",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:28b106925c43573ce2dbd5f558a0e92bb828459c440d43180e4e55588e14817a"
+        }
+      ],
+      "dct:title": "Ten submissions, four scores, one promotion",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:51cbbe6a02ed3f99a21d006171ab712362025fdfa8031fff579e2f866a91a036"
+        }
+      ],
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "overview/01-frontier-chronicle.md",
+      "rc:relations": [
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:28b106925c43573ce2dbd5f558a0e92bb828459c440d43180e4e55588e14817a"
+        }
+      ],
+      "rc:role": "overview",
+      "rc:status": "verified",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:51cbbe6a02ed3f99a21d006171ab712362025fdfa8031fff579e2f866a91a036"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:b87bf97cb5ae521c2f237866d1c41ba049947031347b506359a82cc382da9068",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:28b106925c43573ce2dbd5f558a0e92bb828459c440d43180e4e55588e14817a"
+        },
+        {
+          "@id": "urn:rc:sha256:c5c2b4e66380d3b576d78a1ca09dac685cfab03950950cf6d6e88d51202654df"
+        }
+      ],
+      "dct:title": "Reproduce the comparison offline",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:51cbbe6a02ed3f99a21d006171ab712362025fdfa8031fff579e2f866a91a036"
+        }
+      ],
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "overview/02-reproduce.md",
+      "rc:relations": [
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:28b106925c43573ce2dbd5f558a0e92bb828459c440d43180e4e55588e14817a"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:c5c2b4e66380d3b576d78a1ca09dac685cfab03950950cf6d6e88d51202654df"
+        }
+      ],
+      "rc:role": "overview",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:60b48b914183cae1aa23eebc2d311769b202f763fc6112b7a125b4d659129881"
+        },
+        {
+          "@id": "urn:rc:sha256:eeac0842bb709f670b30586fe2933f84bb8213dc56566493a6cec5a2e78b7ec6"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:51cbbe6a02ed3f99a21d006171ab712362025fdfa8031fff579e2f866a91a036"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:60b48b914183cae1aa23eebc2d311769b202f763fc6112b7a125b4d659129881",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:83bec1bd2bf6648c181de56986598c7fa259e5908f3446abde19fd9ff14645f9"
+        },
+        {
+          "@id": "https://www.rfc-editor.org/rfc/rfc8259#section-6"
+        }
+      ],
+      "dct:title": "The JavaScript Object Notation (JSON) Data Interchange Format",
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "papers/json8259.md",
+      "rc:relations": [
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:83bec1bd2bf6648c181de56986598c7fa259e5908f3446abde19fd9ff14645f9"
+        },
+        {
+          "rel": "related",
+          "target": "https://www.rfc-editor.org/rfc/rfc8259#section-6"
+        }
+      ],
+      "rc:role": "paper-note",
+      "rc:status": "verified"
+    },
+    {
+      "@id": "urn:rc:sha256:61182b5c86e7d79d0922e2b3cd27f1bd5b24552fe55511638434608916b75862",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:83bec1bd2bf6648c181de56986598c7fa259e5908f3446abde19fd9ff14645f9"
+        },
+        {
+          "@id": "https://xavierleroy.org/publi/compcert-CACM.pdf"
+        }
+      ],
+      "dct:title": "Formal verification of a realistic compiler",
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "papers/leroy2009.md",
+      "rc:relations": [
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:83bec1bd2bf6648c181de56986598c7fa259e5908f3446abde19fd9ff14645f9"
+        },
+        {
+          "rel": "related",
+          "target": "https://xavierleroy.org/publi/compcert-CACM.pdf"
+        }
+      ],
+      "rc:role": "paper-note",
+      "rc:status": "verified"
+    },
+    {
+      "@id": "urn:rc:sha256:eeac0842bb709f670b30586fe2933f84bb8213dc56566493a6cec5a2e78b7ec6",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:83bec1bd2bf6648c181de56986598c7fa259e5908f3446abde19fd9ff14645f9"
+        },
+        {
+          "@id": "https://github.com/Layr-Labs/evm.fast-rocq/blob/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e/scripts/time_score.py"
+        }
+      ],
+      "dct:title": "EVM.fast Rocq scoring implementation",
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "papers/rocqscore.md",
+      "rc:relations": [
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:83bec1bd2bf6648c181de56986598c7fa259e5908f3446abde19fd9ff14645f9"
+        },
+        {
+          "rel": "related",
+          "target": "https://github.com/Layr-Labs/evm.fast-rocq/blob/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e/scripts/time_score.py"
+        }
+      ],
+      "rc:role": "paper-note",
+      "rc:status": "verified"
+    },
+    {
+      "@id": "urn:rc:sha256:51cbbe6a02ed3f99a21d006171ab712362025fdfa8031fff579e2f866a91a036",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:aa3f01adfabec337f9981bd4a70a1051031e136d01de9c0b9085ef938c0ef71a"
+        },
+        {
+          "@id": "urn:rc:sha256:28b106925c43573ce2dbd5f558a0e92bb828459c440d43180e4e55588e14817a"
+        }
+      ],
+      "dct:title": "One ROM, two kinds of certificate",
+      "rc:challenge": "eigenlabs/evm-fast-rocq",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/8e4d6e99.md",
+      "rc:relations": [
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:aa3f01adfabec337f9981bd4a70a1051031e136d01de9c0b9085ef938c0ef71a"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:28b106925c43573ce2dbd5f558a0e92bb828459c440d43180e4e55588e14817a"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:eeac0842bb709f670b30586fe2933f84bb8213dc56566493a6cec5a2e78b7ec6"
+        },
+        {
+          "@id": "urn:rc:sha256:61182b5c86e7d79d0922e2b3cd27f1bd5b24552fe55511638434608916b75862"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-26T14:39:37Z",
+  "challenge": "eigenlabs/evm-fast-rocq",
+  "collection": "0bde481a74eea89a668d5e8eb7232567f9f1205a97b4f5ce0c4f4e11f8037ccb",
+  "licence": "CC0-1.0",
+  "schema": "yukon-commons-semantic-graph/1",
+  "tag": "edition-003"
+}
