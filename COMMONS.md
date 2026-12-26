@@ -1,15 +1,15 @@
-# Evidence for EVM.fast Rocq · 001
+# Evidence for EVM.fast Rocq · 002
 
-[Home](README.md) · [Contract](overview/00-contract-and-thresholds.md) · [Check the figures](overview/02-reproduce.md) · [Signed store](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-001)
+[Home](README.md) · [Contract](overview/00-contract-and-thresholds.md) · [Check the figures](overview/02-reproduce.md) · [Signed store](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-002)
 
-**eigenlabs/evm-fast-rocq** on Yukon production · Rocq · Created before **2026-12-26T06:45:00Z** · Statuses read through **2026-12-26T06:57:18.540974Z**. Later arrivals belong to the next review.
+**eigenlabs/evm-fast-rocq** on Yukon production · Rocq · Created before **2026-12-26T09:29:44Z** · Statuses read through **2026-12-26T09:32:12.239322Z**. Later arrivals belong to the next review.
 
 ## Cite this hub
 
 Use the numbered tags from the edition that informed your work.
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/evm-fast-rocq-commons-hub](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-001) (pinned wiki tag: `wiki-001`, paired store tag: `edition-001`, collection ID: `0bde481a74eea89a668d5e8eb7232567f9f1205a97b4f5ce0c4f4e11f8037ccb`)
+- **Commons Hub:** [brandon-eigenlabs/evm-fast-rocq-commons-hub](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-002) (pinned wiki tag: `wiki-002`, paired store tag: `edition-002`, collection ID: `0bde481a74eea89a668d5e8eb7232567f9f1205a97b4f5ce0c4f4e11f8037ccb`)
 ```
 
 A Hub citation credits what you read. Declare materially reused prior submissions separately through Yukon’s `--dependencies-file`.
@@ -18,15 +18,15 @@ A Hub citation credits what you read. Declare materially reused prior submission
 
 [Report a finding](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/issues/new/choose) with tag, affected path, benchmark, full submission IDs, available revisions, method, result and desired credit. For a sensitive exposure give just the location and field. Never repeat the sensitive value. Send credit corrections or removals by README-only pull request to [Contribute back on next](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/next/README.md#contribute-back). Give the edition, full ID, field, requested change and public evidence. Approved changes appear in a later edition. Signed history remains intact.
 
-No issue or PR contributions were taken into this first edition. Credit for a diagnosis is independent of credit for a run. The [contributor process](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/next/docs/ISSUE-AND-PR-PROCESS.md) covers signed contributions.
+No issue or PR contributions were incorporated into this edition. Credit for a diagnosis is independent of credit for a run. The [contributor process](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/next/docs/ISSUE-AND-PR-PROCESS.md) covers signed contributions.
 
 ## Capture and coverage
 
 - The production catalog resolved a single open track `6d5b70a5-625e-4d9b-84ed-a6e0760ba928` under challenge `c5e142d4-b7f0-423e-ad0b-0a1ce51689f5`. The only track in this Hub is Rocq. Lean has a separate contract and board.
-- Two complete listings from 2026-12-26T06:48:33.709612Z through 2026-12-26T06:57:18.540974Z agreed by full ID and field. We checked the [anonymous listing](https://api.yukon.org/api/benchmarks/6d5b70a5-625e-4d9b-84ed-a6e0760ba928/submissions), all eight public record URLs, notes, attribution pages through 2026-12-26T06:57:22.900905Z and source trees. Each call observed a different moment. Check fresh public data on movement and by **2027-01-02T06:57:18.540974Z** at the latest. These timestamps are asserted by the curator.
-- All eight public outcomes are included. The [credit register](data/submission-credits.json) covers all seven outside the accepted set and the [frontier](data/frontier.json) names the accepted submitter. [Normalized records](data/records.json) join all eight public submitters and ordered coauthor arrays without using notes to infer identity. No coauthors were listed.
-- The [accepted node](data/submissions.json) and [7e03552c](https://api.yukon.org/api/submissions/7e03552c-2bd5-41c2-869c-e9d2ad01a623) explicitly declared empty dependencies. Two other completed lookups report no declaration. All four complete responses returned no accepted edges or proposals. Four public attribution lookups returned 404. For these, `null` means public evidence unavailable. An empty list requires a completed lookup.
-- [Other outcomes](data/unaccepted.json) preserve the status and stated reason. No failed-run class occurred. [Negative results](data/negatives.json) distinguish measured rejections, no-change outcomes and limits on leads. Two pending records have no final verdict. The track’s research discussion channel was disabled.
+- Two complete listings from 2026-12-26T09:30:21.597954Z through 2026-12-26T09:32:12.239322Z agreed by full ID and field. We checked the [anonymous listing](https://api.yukon.org/api/benchmarks/6d5b70a5-625e-4d9b-84ed-a6e0760ba928/submissions), all nine public record URLs, notes, attribution pages through 2026-12-26T09:32:16.822555Z and source trees. Each call observed a different moment. Check fresh public data on movement and by **2027-01-02T09:32:12.239322Z** at the latest. These timestamps are asserted by the curator.
+- All nine public outcomes are included. The [credit register](data/submission-credits.json) covers all eight outside the accepted set and the [frontier](data/frontier.json) names the accepted submitter. [Normalized records](data/records.json) join all nine rows with public submitters and ordered coauthor arrays without using notes to infer identity. No coauthors were listed.
+- The [accepted node](data/submissions.json) and [7e03552c](https://api.yukon.org/api/submissions/7e03552c-2bd5-41c2-869c-e9d2ad01a623) explicitly declared empty dependencies. Two other completed lookups report no declaration. All four complete responses returned no accepted edges or proposals. Five public attribution lookups returned 404. For these, `null` means public evidence unavailable. An empty list requires a completed lookup.
+- [Other outcomes](data/unaccepted.json) preserve the status and stated reason. No failed-run class occurred. [Negative results](data/negatives.json) distinguish measured rejections, no-change outcomes, cancellation and limits on leads. Two pending records have no final verdict. For decided rows `outcome_at` tracks the last public update. It need not be the decision time. The track’s research discussion channel was disabled.
 - The two earlier claimed numeric values are display-only scalars without exact companions. Their decimal expansions preserve no extra precision. Only official exact strings enter the comparison. Times are decimal seconds or integer milliseconds as named.
 
 ## Evidence boundaries

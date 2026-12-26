@@ -14,7 +14,7 @@ relations:
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-26T06:45:00Z** · Statuses read through **2026-12-26T06:57:18.540974Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-26T09:29:44Z** · Statuses read through **2026-12-26T09:32:12.239322Z**. Later arrivals belong to the next review.
 
 **Start with the exact string.** For the accepted result [8e4d6e99](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3), `divmod(int(officialScoreExact), 10000)` gives the 160-digit K and 357. Check K in the [promoted claim](https://github.com/Layr-Labs/evm.fast-rocq/blob/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e/submission/claim.json). The display float and the rounded numeric metric in the listing cannot recover all those digits.
 
@@ -38,6 +38,19 @@ The [official workflow](https://github.com/Layr-Labs/evm.fast-rocq/blob/1d677fd1
 | 21,389.7 | 357 | No | `0357` | No |
 
 A run at equal K must take at most 95% of the finishing record’s seconds to earn its own ceiling minutes. Otherwise it copies the readable record’s exact score. A strictly smaller integer is still required. For example, in a synthetic 50 s record, 47 s clears the time test but both encode one minute. A missing timing field cannot establish that speedup. A failed record lookup or malformed exact string uses 9,999. If a legacy record lacks the exact string, the scorer compares its metrics claim to K and uses 9,999 on a failed equal-K test. See [the implementation](https://github.com/Layr-Labs/evm.fast-rocq/blob/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e/scripts/time_score.py#L31-L78) before applying this rule to another snapshot.
+
+## If the record changes during verification
+
+**The same run can improve the score or tie.** Assume the same verified finite K throughout. Try a verifier time of 20,000.0 s in [the reader](https://brandon-eigenlabs.github.io/evm-fast-rocq-commons-hub/editions/002/#lab). It rounds up to 334 minutes. Hold that input fixed and change only the reference available to the scorer when verification finishes.
+
+| Reference at finish | Last qualifying tenth | First missed tenth | Official suffix for the 20,000.0 s example |
+|---|---:|---:|---|
+| Recorded 21,389.7 s · 357 min | 20,320.2 | 20,320.3 | `0334` · improves |
+| Hypothetical 20,320.2 s · 339 min | 19,304.1 | 19,304.2 | `0339` · copies and ties |
+
+The second reference is a **what-if**, unrelated to the pending runs. Its time clears the recorded threshold and could earn 339 minutes. Against it, 19,304.1 and 19,304.2 s both round up to 322 minutes. Only the first passes the 95% test. Use the recorded seconds in the [comparison](https://github.com/Layr-Labs/evm.fast-rocq/blob/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e/scripts/time_score.py#L58-L78). Multiplying an encoded minute count by 60 need not recover those seconds.
+
+**Before an optional rerun**, check that the target and inputs still match. If another timing sample could change the decision, identify the relevant boundary first. Repeating a local test cannot guarantee the finishing reference. Keep all required verification, packaging and attribution checks.
 
 ## Contract boundaries
 

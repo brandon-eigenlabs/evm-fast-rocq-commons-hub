@@ -13,7 +13,7 @@ relations:
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-26T06:45:00Z** · Statuses read through **2026-12-26T06:57:18.540974Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-26T09:29:44Z** · Statuses read through **2026-12-26T09:32:12.239322Z**. Later arrivals belong to the next review.
 
 **proof-obligation** · A tighter finite claim may be worth investigating without changing the ROM if the corresponding proof obligation can be identified.
 
