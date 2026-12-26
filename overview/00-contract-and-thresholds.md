@@ -14,7 +14,7 @@ relations:
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-26T09:29:44Z** · Statuses read through **2026-12-26T09:32:12.239322Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-26T14:00:00Z** · Statuses read through **2026-12-26T14:39:37.906590Z**. Later arrivals belong to the next review.
 
 **Start with the exact string.** For the accepted result [8e4d6e99](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3), `divmod(int(officialScoreExact), 10000)` gives the 160-digit K and 357. Check K in the [promoted claim](https://github.com/Layr-Labs/evm.fast-rocq/blob/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e/submission/claim.json). The display float and the rounded numeric metric in the listing cannot recover all those digits.
 
@@ -41,7 +41,7 @@ A run at equal K must take at most 95% of the finishing record’s seconds to ea
 
 ## If the record changes during verification
 
-**The same run can improve the score or tie.** Assume the same verified finite K throughout. Try a verifier time of 20,000.0 s in [the reader](https://brandon-eigenlabs.github.io/evm-fast-rocq-commons-hub/editions/002/#lab). It rounds up to 334 minutes. Hold that input fixed and change only the reference available to the scorer when verification finishes.
+**The same run can improve the score or tie.** Assume the same verified finite K throughout. Try a verifier time of 20,000.0 s in [the reader](https://brandon-eigenlabs.github.io/evm-fast-rocq-commons-hub/editions/003/#lab). It rounds up to 334 minutes. Hold that input fixed and change only the reference available to the scorer when verification finishes.
 
 | Reference at finish | Last qualifying tenth | First missed tenth | Official suffix for the 20,000.0 s example |
 |---|---:|---:|---|

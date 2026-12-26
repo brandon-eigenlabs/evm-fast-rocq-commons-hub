@@ -13,7 +13,7 @@ relations:
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-26T09:29:44Z** · Statuses read through **2026-12-26T09:32:12.239322Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-26T14:00:00Z** · Statuses read through **2026-12-26T14:39:37.906590Z**. Later arrivals belong to the next review.
 
 **benchmark-ready** · At fixed K, a small improvement in reported seconds can be worth zero score improvement. The timing test can change the result even within a single minute bucket.
 
