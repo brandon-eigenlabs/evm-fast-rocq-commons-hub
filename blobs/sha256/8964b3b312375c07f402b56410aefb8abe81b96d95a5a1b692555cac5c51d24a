@@ -1,0 +1,38 @@
+---
+id: case-8e4d6e99
+title: "The first finite comparison on this ROM"
+role: submission-note
+status: verified
+cites: [rocqscore, leroy2009]
+submissions: [8e4d6e99-0760-4ccc-8817-c3430f6da9d3]
+relations:
+  - { rel: related, target: data/records.json }
+  - { rel: related, target: data/submissions.json }
+  - { rel: related, target: submissions/4e183c67.md }
+---
+
+# The first finite comparison on this ROM
+
+[Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
+
+Rocq · Created before **2026-12-27T02:00:00Z** · Statuses read through **2026-12-27T02:03:22.901471Z**. Later arrivals belong to the next review.
+
+**Submitted by** `pirapira` · **Coauthors** none listed · [8e4d6e99-0760-4ccc-8817-c3430f6da9d3](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3) · accepted and promoted.
+
+This run established the first finite result. [The second promotion](4e183c67.md) now sets the reference. All five measurements report the same ROM and seal digests. The Hub independently read each metric revision’s 1,028,080 ROM bytes and reproduced the ROM digest. The seal comparison uses reported fields only.
+
+| Run | Submitted by | Metric commit | Tree ID | Files in submission | K | Verifier s |
+|---|---|---|---|---:|---|---:|
+| [7e03552c](https://api.yukon.org/api/submissions/7e03552c-2bd5-41c2-869c-e9d2ad01a623) | `blocksek` | [99052be8c](https://github.com/Layr-Labs/evm.fast-rocq/tree/99052be8c87305dd76c43ca2368ade969f040aef/submission) | [7c5831414](https://github.com/Layr-Labs/evm.fast-rocq/tree/99052be8c87305dd76c43ca2368ade969f040aef) | 3 | infinity | 6774.5 |
+| [68f07714](https://api.yukon.org/api/submissions/68f07714-5434-4df1-b1e4-645e19c42f19) | `fkiene` | [b7692e724](https://github.com/Layr-Labs/evm.fast-rocq/tree/b7692e724dfacde80e3455d5590e495c0f752f29/submission) | [0b5b11067](https://github.com/Layr-Labs/evm.fast-rocq/tree/b7692e724dfacde80e3455d5590e495c0f752f29) | 4 | infinity | 7527.1 |
+| [ef8f1f7c](https://api.yukon.org/api/submissions/ef8f1f7c-ef37-4ade-83a8-09b7fefcd5a6) | `fkiene` | [d2100ca87](https://github.com/Layr-Labs/evm.fast-rocq/tree/d2100ca8774e662b904fea26af5ff8b6593b9f76/submission) | [7c5831414](https://github.com/Layr-Labs/evm.fast-rocq/tree/d2100ca8774e662b904fea26af5ff8b6593b9f76) | 3 | infinity | 6926.9 |
+| [8e4d6e99](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3) | `pirapira` | [1d677fd18](https://github.com/Layr-Labs/evm.fast-rocq/tree/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e/submission) | [a123a8916](https://github.com/Layr-Labs/evm.fast-rocq/tree/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e) | 157 | finite | 21389.7 |
+| [4e183c67](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6) | `pirapira` | [d33f4006c](https://github.com/Layr-Labs/evm.fast-rocq/tree/d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e/submission) | [35305dd49](https://github.com/Layr-Labs/evm.fast-rocq/tree/d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e) | 158 | finite | 20901.1 |
+
+**What changed?** All root entries outside `submission/` match by Git object ID across these five revisions. The first and third share the complete root tree `7c583141473619a96e3cfc1c36f97b5deec0c7b4`. The second adds `Bound.v` to the list of files but still has [an infinity claim](https://github.com/Layr-Labs/evm.fast-rocq/blob/b7692e724dfacde80e3455d5590e495c0f752f29/submission/claim.json). The [first finite package](https://github.com/Layr-Labs/evm.fast-rocq/tree/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e/submission) has 154 `ProofBatch*.v` files, `Solution.v`, `claim.json` and `rom.bin`. The [claim](https://github.com/Layr-Labs/evm.fast-rocq/blob/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e/submission/claim.json) gives the K from the first 160 digits of the score. The last four digits were `0357`.
+
+**Limit on timing claims.** The identical-tree pair [7e03552c](https://api.yukon.org/api/submissions/7e03552c-2bd5-41c2-869c-e9d2ad01a623) and [ef8f1f7c](https://api.yukon.org/api/submissions/ef8f1f7c-ef37-4ade-83a8-09b7fefcd5a6) took 6,774.5 and 6,926.9 s respectively. The 152.4 s difference is about 2.25% of the shorter observation. Two infinity runs cannot estimate timing variation for a finite proof. Do not assign a cause to a difference in two single measurements.
+
+**Source limits.** The table uses `officialMetrics.contractCommit` and the corresponding root tree ID. On both accepted records, that commit equals the submitted and promoted revisions. Both fields are empty for the three rejections. All five lack a reported evaluated commit and evaluation source. A metric revision gives an inspectable package without identifying the complete evaluator.
+
+[Reproduce the comparison](../overview/02-reproduce.md) · [Evidence](../data/records.json) · [Proof scope](../papers/leroy2009.md)
