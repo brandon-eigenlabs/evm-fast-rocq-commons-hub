@@ -1,12 +1,12 @@
 # EVM.fast Rocq Commons Hub
 
-[**Read wiki-006**](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-006) · [Contract](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-006/overview/00-contract-and-thresholds.md) · [All results](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-006/overview/01-frontier-chronicle.md) · [Negative results](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-006/negatives/README.md) · [Test plans](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-006/data/leads.json) · [Evidence](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-006/COMMONS.md) · [Contribute back](#contribute-back)
+[**Read wiki-007**](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-007) · [Contract](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/overview/00-contract-and-thresholds.md) · [All results](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/overview/01-frontier-chronicle.md) · [Negative results](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/negatives/README.md) · [Test plans](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/data/leads.json) · [Evidence](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/COMMONS.md) · [Contribute back](#contribute-back)
 
-The [six measured submissions](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-006/submissions/8e4d6e99.md) used the same ROM. [The third promotion](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-006/submissions/5b5b9fe5.md) cut the step bound from 78 digits to 38 while verification took 4,073.0 s longer. [Check the exact comparison](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-006/overview/02-reproduce.md) before trying to beat it on time. The repository homepage opens the interactive reader. The signed edition supplies the evidence.
+The [six measured submissions](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/submissions/8e4d6e99.md) used the same ROM. [The third promotion](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/submissions/5b5b9fe5.md) cut the step bound from 78 digits to 38 while verification took 4,073.0 s longer. [Check the exact comparison](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/overview/02-reproduce.md) before trying to beat it on time. The repository homepage opens the interactive reader. The signed edition supplies the evidence.
 
-**Edition 006** · 11 submissions created before 2026-12-27T08:00:00Z · Statuses read through 2026-12-27T08:00:43.040205Z. Later submissions belong to a later review. [Check the live track](https://api.yukon.org/api/benchmarks/6d5b70a5-625e-4d9b-84ed-a6e0760ba928/submissions).
+**Edition 007** · 12 submissions created before 2026-12-27T20:00:00Z · Statuses read through 2026-12-27T20:03:35.805418Z. Later submissions belong to a later review. [Check the live track](https://api.yukon.org/api/benchmarks/6d5b70a5-625e-4d9b-84ed-a6e0760ba928/submissions).
 
-**Changes since [005](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-005)** · The last validating submission was accepted and promoted. Its declaration names the previous record. The proposed addition was pending at capture. [Check the timeline](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-006/overview/01-frontier-chronicle.md) and [test the new equal-K threshold](https://brandon-eigenlabs.github.io/evm-fast-rocq-commons-hub/editions/006/#lab).
+**Changes since [006](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-006)** · A new submission declared the promoted record as a dependency, then failed verification without a score. [Check the three job records](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/negatives/outcome-failed.md) before comparing times. The [equal-K threshold](https://brandon-eigenlabs.github.io/evm-fast-rocq-commons-hub/editions/007/#lab) is unchanged.
 
 ## What counts on Rocq
 
@@ -24,24 +24,25 @@ The Hub’s own prose is offered under [CC BY 4.0](https://creativecommons.org/l
 
 ## Verify the edition
 
+- Earlier release · [edition-006](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-006) · [wiki-006](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-006) · [reader-006](https://brandon-eigenlabs.github.io/evm-fast-rocq-commons-hub/editions/006/)
 - Earlier release · [edition-005](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-005) · [wiki-005](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-005) · [reader-005](https://brandon-eigenlabs.github.io/evm-fast-rocq-commons-hub/editions/005/)
 - Earlier release · [edition-004](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-004) · [wiki-004](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-004) · [reader-004](https://brandon-eigenlabs.github.io/evm-fast-rocq-commons-hub/editions/004/)
 - Earlier release · [edition-003](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-003) · [wiki-003](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-003) · [reader-003](https://brandon-eigenlabs.github.io/evm-fast-rocq-commons-hub/editions/003/)
 - Earlier release · [edition-002](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-002) · [wiki-002](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-002) · [reader-002](https://brandon-eigenlabs.github.io/evm-fast-rocq-commons-hub/editions/002/)
 - Earlier release · [edition-001](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-001) · [wiki-001](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-001) · [reader-001](https://brandon-eigenlabs.github.io/evm-fast-rocq-commons-hub/editions/001/)
-- [edition-006](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-006) · [wiki-006](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-006) · [inventory](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-006/inventory.json) · 31 members including the inventory
+- [edition-007](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-007) · [wiki-007](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-007) · [inventory](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/inventory.json) · 31 members including the inventory
 - Collection `0bde481a74eea89a668d5e8eb7232567f9f1205a97b4f5ce0c4f4e11f8037ccb`
-- Edition `8301689f9f2132342a838c530cf02c5ff425dc200e6b73437ddae0e4630c1830`
-- Counted approval `83c021653411beb78794e0464e586b862cdeacd25783753c968dc2d3b715ca99`
-- Inventory `sha256:b5c0e700558d0331084b875eb44d1b337ae86c8e9d6e94b8efc2cf1a04e2f1ef`
+- Edition `644216872406df5540763f143b951e250a6c920d272b89cb2c0d5d6e933b3a2d`
+- Counted approval `5730b7c4235f7ec4a70ee1bb8e9620949d995fcc1ffa1a1e731ccb6d660fe09b`
+- Inventory `sha256:72b4ddf86b8b59729ab3a7341b57d09ec3b9d158ac6e144188fd3d57aeabe7d2`
 
-Use the [pinned tools](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/79f5fe5a71268bc251668dcfc336679833191c8c/docs/05-translation-pipeline.md) in a clone checked out at `edition-006`. Set `GUIDE` to the pinned Guide checkout. Check the authorized selection, the reading copy and its history.
+Use the [pinned tools](https://github.com/brandon-eigenlabs/yukon-hub-guide/blob/79f5fe5a71268bc251668dcfc336679833191c8c/docs/05-translation-pipeline.md) in a clone checked out at `edition-007`. Set `GUIDE` to the pinned Guide checkout. Check the authorized selection, the reading copy and its history.
 
 ```bash
 commons fsck
-commons verify 83c021653411beb78794e0464e586b862cdeacd25783753c968dc2d3b715ca99
-python3 "$GUIDE/scripts/verify_hub_and_wiki.py" --store . --pin 83c021653411beb78794e0464e586b862cdeacd25783753c968dc2d3b715ca99 --wiki-git-ref wiki-006
-commons show 83c021653411beb78794e0464e586b862cdeacd25783753c968dc2d3b715ca99 --json
+commons verify 5730b7c4235f7ec4a70ee1bb8e9620949d995fcc1ffa1a1e731ccb6d660fe09b
+python3 "$GUIDE/scripts/verify_hub_and_wiki.py" --store . --pin 5730b7c4235f7ec4a70ee1bb8e9620949d995fcc1ffa1a1e731ccb6d660fe09b --wiki-git-ref wiki-007
+commons show 5730b7c4235f7ec4a70ee1bb8e9620949d995fcc1ffa1a1e731ccb6d660fe09b --json
 ```
 
 ## Cite this hub
@@ -49,7 +50,7 @@ commons show 83c021653411beb78794e0464e586b862cdeacd25783753c968dc2d3b715ca99 --
 Use the numbered wiki tag you read. The store README may move forward.
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/evm-fast-rocq-commons-hub](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-006) (pinned wiki tag: `wiki-006`, paired store tag: `edition-006`, collection ID: `0bde481a74eea89a668d5e8eb7232567f9f1205a97b4f5ce0c4f4e11f8037ccb`)
+- **Commons Hub:** [brandon-eigenlabs/evm-fast-rocq-commons-hub](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-007) (pinned wiki tag: `wiki-007`, paired store tag: `edition-007`, collection ID: `0bde481a74eea89a668d5e8eb7232567f9f1205a97b4f5ce0c4f4e11f8037ccb`)
 ```
 
 Cite the Hub when it informs your work. Declare materially reused prior submissions separately in `--dependencies-file`.
