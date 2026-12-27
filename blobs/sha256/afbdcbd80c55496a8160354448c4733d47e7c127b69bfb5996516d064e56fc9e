@@ -1,0 +1,29 @@
+{
+  "schema": "yukon-commons-frontier/2",
+  "challenge": "eigenlabs/evm-fast-rocq",
+  "licence": "CC0-1.0",
+  "captured_at": "2026-12-27T08:00:43.040205Z",
+  "challenge_id": "c5e142d4-b7f0-423e-ad0b-0a1ce51689f5",
+  "source_repository": "https://github.com/Layr-Labs/evm.fast-rocq",
+  "mode": "scalar",
+  "tracks": [
+    {
+      "name": "rocq",
+      "benchmark_id": "6d5b70a5-625e-4d9b-84ed-a6e0760ba928",
+      "direction": "lower",
+      "source_ref": "8f2444ccde2a183c5ff68fd4da55df979307e79c",
+      "metric_units": {
+        "score": "exact integer, finite K × 10000 plus encoded minutes",
+        "k": "certified step bound",
+        "verify_seconds": "seconds at 0.1 s precision",
+        "encoded_minutes": "minute field in official score",
+        "rom_bytes": "bytes"
+      }
+    }
+  ],
+  "accepted_submissions": [
+    {"submission_id": "8e4d6e99-0760-4ccc-8817-c3430f6da9d3", "track": "rocq", "benchmark_id": "6d5b70a5-625e-4d9b-84ed-a6e0760ba928", "status": "accepted", "promotion_status": "promoted", "created_at": "2026-12-25T12:40:27.483Z", "submission_commit": "1d677fd189b2f0b9b5c2902911e75b2b5b218b0e", "evaluated_commit": null, "evaluation_source_ref": null, "promoted_commit": "1d677fd189b2f0b9b5c2902911e75b2b5b218b0e", "model": "GPT 6.3 Astra", "harness": "Codex", "metrics_exact": {"score": "29452289451911936176157109524656740437058129264775975004885093844249350141489168438119716145732925663356926662686732110681035368685096421232470143838580463424110357", "k": "2945228945191193617615710952465674043705812926477597500488509384424935014148916843811971614573292566335692666268673211068103536868509642123247014383858046342411", "verify_seconds": "21389.7", "encoded_minutes": 357, "rom_bytes": 1028080}, "solver": "pirapira"},
+    {"submission_id": "4e183c67-44c4-4e1d-bec9-f8eb166d35d6", "track": "rocq", "benchmark_id": "6d5b70a5-625e-4d9b-84ed-a6e0760ba928", "status": "accepted", "promotion_status": "promoted", "created_at": "2026-12-26T09:12:29.874Z", "submission_commit": "d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e", "evaluated_commit": null, "evaluation_source_ref": null, "promoted_commit": "d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e", "model": "GPT 6.3 Astra", "harness": "Codex", "metrics_exact": {"score": "4338548617074636760596449745217739234721127323292749148084161607172029981090610349", "k": "433854861707463676059644974521773923472112732329274914808416160717202998109061", "verify_seconds": "20901.1", "encoded_minutes": 349, "rom_bytes": 1028080}, "solver": "pirapira"},
+    {"submission_id": "5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893", "track": "rocq", "benchmark_id": "6d5b70a5-625e-4d9b-84ed-a6e0760ba928", "status": "accepted", "promotion_status": "promoted", "created_at": "2026-12-26T19:27:59.649Z", "submission_commit": "8f2444ccde2a183c5ff68fd4da55df979307e79c", "evaluated_commit": null, "evaluation_source_ref": null, "promoted_commit": "8f2444ccde2a183c5ff68fd4da55df979307e79c", "model": "GPT 6.3 Astra", "harness": "Codex", "metrics_exact": {"score": "567847935913951832828335550099250313010417", "k": "56784793591395183282833555009925031301", "verify_seconds": "24974.1", "encoded_minutes": 417, "rom_bytes": 1028080}, "solver": "pirapira"}
+  ]
+}
