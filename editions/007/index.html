@@ -1,0 +1,1029 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>EVM.fast Rocq · Yukon Commons · Edition 007</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #182f33;
+  --bg: #f8f7f2;
+  --faint: #536468;
+  --rule: #c5d0ca;
+  --accent: #006b61;
+  --mint: #dcf1e9;
+  --dark: #103c3a;
+  --mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  font:
+    16px/1.55 system-ui,
+    -apple-system,
+    sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.page {
+  width: min(1120px, 92%);
+  margin: auto;
+}
+[hidden],
+body:not(.active) .js {
+  display: none !important;
+}
+.sr,
+.skip:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.skip:focus {
+  display: block;
+  padding: 1em;
+}
+:focus-visible {
+  outline: 3px solid #aa5300;
+  outline-offset: 4px;
+}
+.record :focus-visible {
+  outline-color: #ffdd84;
+}
+a {
+  color: var(--accent);
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+a:hover {
+  text-decoration-thickness: 2px;
+}
+header {
+  border-bottom: 1px solid var(--rule);
+}
+.bar,
+.heading,
+.rule,
+nav,
+.brand,
+.actions,
+.ticks,
+.legend,
+.filters,
+.input,
+footer {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.bar,
+.heading,
+.rule,
+footer,
+.input {
+  justify-content: space-between;
+}
+.bar {
+  min-height: 76px;
+  padding: 12px 0;
+}
+.brand,
+.bar nav a {
+  text-decoration: none;
+  color: var(--ink);
+}
+.brand {
+  font-size: 19px;
+  letter-spacing: -0.03em;
+  font-weight: 710;
+  gap: 10px;
+}
+.brand svg {
+  color: var(--accent);
+}
+nav {
+  font-size: 0.925rem;
+  font-weight: 560;
+  gap: 25px;
+}
+.bar nav a:hover {
+  text-decoration: underline;
+}
+.heading {
+  padding: clamp(24px, 4vw, 50px) 0 23px;
+  align-items: flex-end;
+}
+.heading > div {
+  flex: 1 1 570px;
+}
+h1,
+h2,
+h3,
+p,
+pre {
+  margin: 0;
+}
+h1,
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.038em;
+}
+h1 {
+  font-size: clamp(2.6rem, 6.2vw, 5.2rem);
+  margin: 10px 0;
+}
+h2 {
+  font-size: clamp(1.8rem, 3.2vw, 2.4rem);
+  margin-top: 9px;
+}
+.standfirst {
+  font-size: clamp(1.03rem, 1.55vw, 1.18rem);
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+.label,
+.legend,
+.heading aside,
+code,
+pre,
+.ticks strong,
+.num,
+#secs {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+.label {
+  color: var(--accent);
+  font-size: 0.76rem;
+  line-height: 1.45;
+  text-transform: uppercase;
+  letter-spacing: 0.095em;
+  font-weight: 650;
+}
+.dot,
+i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  background: currentColor;
+  border-radius: 50%;
+  margin-right: 7px;
+}
+i {
+  width: 8px;
+  height: 8px;
+  margin-right: 5px;
+}
+.study,
+.rule a,
+.actions a {
+  font-weight: 570;
+}
+.heading aside {
+  display: grid;
+  gap: 5px;
+  border-left: 2px solid var(--accent);
+  padding: 3px 0 3px 16px;
+  color: var(--faint);
+  font-size: 0.79rem;
+}
+.heading aside strong {
+  color: var(--ink);
+  font-size: 0.88rem;
+}
+.scope {
+  color: var(--faint);
+  font-size: 0.875rem;
+  margin-bottom: 22px;
+}
+.cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+article {
+  min-width: 0;
+  padding: clamp(20px, 3vw, 33px);
+  border-radius: 14px;
+  border: 1px solid var(--rule);
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+article > p:not(:first-child) {
+  margin: 14px 0 0;
+}
+article > a {
+  margin-top: auto;
+  align-self: flex-start;
+  padding-top: 17px;
+  font-weight: 600;
+  font-size: 0.91rem;
+}
+.record {
+  background: var(--dark);
+  color: #f5fffb;
+  border-color: var(--dark);
+}
+.record a,
+.record .label,
+.legend {
+  color: #a3e6d3;
+}
+.meta,
+.small,
+#advice {
+  font-size: 0.86rem;
+}
+.meta {
+  color: #d1e9e4;
+}
+.number {
+  padding: 14px 0 10px;
+  font: 500 clamp(0.95rem, 1.47vw, 1.14rem)/1.5 var(--mono);
+  letter-spacing: 0.01em;
+  word-break: break-all;
+}
+#bound {
+  color: #bdffeb;
+}
+#suffix,
+.legend span + span {
+  color: #ffdb88;
+}
+#suffix {
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.legend {
+  font-size: 0.75rem;
+}
+.ticks {
+  gap: 8px;
+  margin-top: 18px;
+  border-block: 1px solid #49706b;
+  padding: 13px 0;
+}
+.ticks div {
+  flex: 1 1 120px;
+}
+.ticks span,
+.ticks strong {
+  display: block;
+}
+.ticks span {
+  font-size: 0.84rem;
+  color: #d1e9e4;
+}
+.ticks strong {
+  font-size: 1.15rem;
+  margin-top: 3px;
+}
+.actions {
+  gap: 10px;
+  margin-top: 16px;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: var(--ink);
+  background: white;
+  border: 1px solid #91a7a1;
+  border-radius: 7px;
+  min-height: 42px;
+  padding: 8px 12px;
+  min-width: 0;
+  max-width: 100%;
+}
+button {
+  font-size: 0.89rem;
+  font-weight: 600;
+  cursor: pointer;
+  line-height: 1.35;
+}
+button:hover {
+  border-color: var(--accent);
+  background: #edf8f3;
+}
+.record button {
+  color: #e3ffef;
+  border-color: #69938b;
+  background: transparent;
+}
+.record button:hover {
+  background: #25514f;
+}
+.input {
+  margin-top: 16px;
+  gap: 8px;
+}
+input:focus {
+  border-color: var(--accent);
+}
+label,
+.filters label {
+  font-weight: 600;
+  font-size: 0.91rem;
+}
+#secs {
+  width: 10.4em;
+  text-align: right;
+  font-size: 1.1rem;
+}
+.lab .actions span {
+  font-size: 0.9rem;
+}
+#answer {
+  margin-top: 14px;
+  padding: 14px 17px;
+  border-radius: 7px;
+  background: var(--mint);
+  border-left: 4px solid #098076;
+}
+#answer strong {
+  display: block;
+  font-size: 1.06rem;
+}
+#answer[data-state="tie"] {
+  background: #efefeb;
+  border-color: #708185;
+}
+#answer[data-state="bad"] {
+  background: #fff1de;
+  border-color: #aa5300;
+}
+.small,
+#advice,
+#total {
+  color: var(--faint);
+}
+#advice {
+  margin-top: 10px;
+}
+#results,
+#cite {
+  padding: 34px 0 28px;
+}
+.rule {
+  align-items: flex-end;
+  border-top: 1px solid var(--rule);
+  padding-top: 26px;
+}
+#results > p,
+#cite > p:not(.label) {
+  margin: 15px 0;
+}
+.filters {
+  margin: 20px 0;
+  align-items: flex-end;
+  gap: 12px;
+}
+.filters label {
+  display: grid;
+  flex: auto;
+  gap: 4px;
+}
+.filters input,
+.filters select {
+  font-size: 1rem;
+  font-weight: 400;
+}
+.filters select {
+  height: 43px;
+}
+#total {
+  margin: 8px 4px;
+  font-size: 0.89rem;
+}
+#grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.91rem;
+  font-variant-numeric: tabular-nums;
+}
+thead {
+  text-align: left;
+  color: var(--faint);
+  font-size: 0.79rem;
+  border-top: 1px solid var(--rule);
+}
+td,
+th {
+  padding: 11px 7px;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--rule);
+}
+td:last-child,
+th:last-child {
+  text-align: right;
+}
+td a {
+  font: 600 0.9rem var(--mono);
+  display: inline-block;
+  padding: 4px 0;
+}
+td small {
+  display: block;
+  font-size: 0.74rem;
+  color: var(--faint);
+}
+tr.selected {
+  background: var(--mint);
+}
+tr.selected td:first-child {
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+#detail {
+  background: white;
+  border-radius: 10px;
+  padding: 21px;
+  border: 1px solid var(--rule);
+}
+#detail h3 {
+  font: 600 1.16rem var(--mono);
+  margin: 5px 0 10px;
+}
+#detail p {
+  font-size: 0.89rem;
+  margin: 9px 0;
+}
+#detail code {
+  font-size: 0.8rem;
+}
+#detail a {
+  display: inline-block;
+  margin-right: 14px;
+  font-size: 0.88rem;
+}
+#detail .label {
+  font-size: 0.75rem;
+}
+details {
+  font-size: 0.92rem;
+  margin: 14px 0 4px;
+}
+summary {
+  color: var(--accent);
+  cursor: pointer;
+  font-weight: 580;
+}
+#cite {
+  border-top: 1px solid var(--rule);
+}
+#citation {
+  border-left: 3px solid var(--accent);
+  background: white;
+  white-space: pre-wrap;
+  padding: 15px 18px;
+  font-size: 0.89rem;
+}
+#copyStatus:not(:empty) {
+  position: fixed;
+  bottom: 18px;
+  left: 4vw;
+  right: auto;
+  max-width: 92vw;
+  background: #082e2c;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 8px;
+}
+footer {
+  padding: 24px 0 42px;
+  border-top: 1px solid var(--rule);
+  font-size: 0.86rem;
+  color: var(--faint);
+}
+@media (max-width: 910px) {
+  .cols,
+  #grid {
+    grid-template-columns: 1fr;
+  }
+  .heading aside {
+    font-size: 0.78rem;
+  }
+  .number {
+    font-size: 1.03rem;
+  }
+  .page {
+    width: min(720px, 92%);
+  }
+}
+@media (max-width: 610px) {
+  nav {
+    gap: 13px;
+  }
+  .bar {
+    gap: 9px;
+  }
+  .bar nav {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .heading {
+    align-items: flex-start;
+  }
+  .heading aside {
+    font-family: inherit;
+  }
+  .heading > div {
+    flex-basis: 100%;
+  }
+  .label {
+    font-size: 0.7rem;
+  }
+  .filters label {
+    flex: 1 1 100%;
+  }
+  table,
+  tbody,
+  tr {
+    display: block;
+  }
+  thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  tr {
+    padding: 12px 15px;
+    border-top: 1px solid var(--rule);
+  }
+  td {
+    display: grid;
+    grid-template-columns: 42% 58%;
+    padding: 3px 0;
+    border: 0;
+    text-align: right;
+  }
+  td:before {
+    content: attr(data-label);
+    font-size: 0.81rem;
+    color: var(--faint);
+    text-align: left;
+  }
+  td small {
+    grid-column: 2;
+  }
+  tr.selected {
+    box-shadow: inset 3px 0 0 var(--accent);
+  }
+  tr.selected td:first-child {
+    box-shadow: none;
+  }
+  .number {
+    font-size: 1rem;
+  }
+  #secs {
+    width: 100%;
+    text-align: left;
+  }
+  #grid {
+    gap: 10px;
+  }
+  #detail {
+    grid-row: 1;
+  }
+  .ticks strong {
+    font-size: 1rem;
+  }
+  .actions button {
+    min-height: 44px;
+  }
+  .actions,
+  .legend {
+    gap: 9px;
+  }
+  #citation {
+    font-size: 0.82rem;
+  }
+}
+@media print {
+  button,
+  .filters,
+  #copyStatus,
+  .lab .input,
+  .actions,
+  header {
+    display: none !important;
+  }
+  .record,
+  .record *,
+  #suffix,
+  #bound {
+    background: white;
+    color: #000;
+  }
+  article {
+    break-inside: avoid;
+  }
+  body {
+    color: #000;
+    background: #fff;
+  }
+}
+
+.alternative { margin: 1rem 0; padding: .9rem 0 0; border-top: 1px solid currentColor; }
+.alternative h3 { margin: 0 0 .4rem; font-size: 1rem; }
+.alternative p { margin: .45rem 0; }
+#alternative { font-weight: 650; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<a class="skip" href="#results">Jump to public results</a>
+<header><div class="page bar">
+ <a class="brand" href="https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/README.md"><svg width="28" height="29" viewBox="0 0 28 29" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M2 26V12h8V4h16M10 26v-6h8V12h8M18 26h8v-6"/></svg> Yukon Commons</a>
+ <nav aria-label="Reading"><a href="https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/overview/00-contract-and-thresholds.md">Rules</a><a href="#results">Results</a><a href="https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/negatives/README.md">Negatives</a><a href="#cite">Cite</a></nav>
+</div></header>
+<main class="page">
+ <div class="heading">
+  <div><p class="label"><span class="dot"></span>Research Commons Hub &nbsp; / &nbsp; Edition 007</p>
+   <h1>EVM.fast Rocq</h1>
+   <p class="standfirst">Verification took 4,073 s longer. Cutting K from 78 digits to 38 still won.</p>
+   <a class="study" href="https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/submissions/5b5b9fe5.md">Compare three promotions <span aria-hidden="true">↗</span></a>
+  </div>
+  <aside><strong>Snapshot · 12 submissions</strong><span>Created before 2026-12-27T20:00:00Z</span><span>Statuses read through 2026-12-27T20:03:35.805418Z</span><a href="https://api.yukon.org/api/benchmarks/6d5b70a5-625e-4d9b-84ed-a6e0760ba928/submissions">Check the live track ↗</a></aside>
+ </div>
+ <p class="scope">Unsigned reading view. Use the <a href="https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-007">signed edition-007</a> and its <a href="https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-007">wiki-007 mirror</a> as evidence.</p>
+ <section class="cols" aria-label="Explore the score">
+  <article class="record">
+   <p class="label">Captured record &nbsp; / &nbsp; Accepted · Promoted</p>
+   <h2>The exact score</h2>
+   <p class="meta">Submitted by <strong>pirapira</strong> · Coauthors none listed · <a id="winning" href="https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893">5b5b9fe5</a></p>
+   <div class="number"><code id="packed"><span id="bound">56784793591395183282833555009925031301</span><span id="suffix">0417</span></code></div>
+   <div class="legend"><span><i></i> K · 38 digits</span><span><i></i> Minutes · 4 digits</span></div>
+   <div class="ticks">
+    <div><span>Verifier time</span><strong>24,974.1 s</strong></div>
+    <div><span>Encoded time</span><strong>417 min</strong></div>
+   </div>
+   <p>Lower K wins. For the same K, time can decide the result. Compare the whole integer. A display float loses the final digits.</p>
+   <div class="actions js"><button data-copy="packed">Copy score</button><button data-copy="bound">Copy K</button></div>
+   <a href="https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/overview/02-reproduce.md">Reproduce the split ↗</a>
+  </article>
+  <article class="lab" aria-labelledby="lab">
+   <p class="label">What if &nbsp; / &nbsp; Historical comparison</p>
+   <h2 id="lab">Would this time count?</h2>
+   <p>Assume a verified finite claim at the same K. Against this record, the verifier must finish at least 5% faster to earn its own minutes. The resulting score must also be strictly lower.</p>
+   <noscript>The threshold is 23725.395 s. A run at 23725.3 s would earn 396 minutes. A run at 23725.4 s ties the record.</noscript>
+   <div class="js">
+    <div class="input"><label for="secs">Verifier seconds</label><input id="secs" type="text" inputmode="decimal" value="23725.3" maxlength="24" spellcheck="false" autocomplete="off" aria-describedby="advice"></div>
+    <div class="actions"><span>Try</span><button id="below">23725.3 s</button><button id="above">23725.4 s</button><button id="same">Record</button><button id="contrast">23000.0 s</button></div>
+    <div id="advice">Use positive seconds to one decimal place. The 95% boundary is 23725.395 s.</div>
+    <div id="answer" role="status" aria-live="polite" aria-atomic="true"></div>
+   <div class="alternative"><h3>If a faster record lands first</h3>
+   <p>Hypothetical reference at the same K · 23,725.3 s and 396 min. Try 23,000.0 s above to compare the two outcomes.</p>
+   <p id="alternative" role="status" aria-live="polite" aria-atomic="true"></p>
+   <a href="https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/overview/00-contract-and-thresholds.md#if-the-record-changes-during-verification">See the two thresholds ↗</a></div>
+   </div>
+   <p class="small">The scorer checks the record after verification. A different reference or failed lookup changes this calculation. Only Yukon decides promotion.</p>
+   <a href="https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/leads/time-margin.md">Check the timing rule ↗</a>
+  </article>
+ </section>
+ <section id="results">
+  <div class="rule"><div><p class="label">Rocq track &nbsp; / &nbsp; 007</p><h2>Public results</h2></div>
+  <a href="https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/overview/01-frontier-chronicle.md">Read the chronology ↗</a></div>
+  <p>All 12 outcomes, newest filings first. Since 006, a follow-up to the record failed verification. Its declared dependency was pending. <a href="https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/negatives/outcome-failed.md">Compare all three failed jobs</a>. Select a run to inspect its evidence. Dashes mean no value was reported.</p>
+  <div class="filters js"><label for="query">Search<input id="query" type="search" placeholder="Handle, ID or revision" autocomplete="off"></label><label for="status">Status<select id="status"><option value="">All outcomes</option><option value="accepted">Accepted</option><option value="cancelled">Cancelled</option><option value="failed">Failed</option><option value="rejected">Rejected</option></select></label><button id="reset">Clear</button><span id="total" role="status"></span></div>
+  <div id="grid">
+   <table><caption class="sr">Submissions in descending creation order. Dates are UTC.</caption>
+   <thead><tr><th>Run · UTC</th><th>Submitted by</th><th>Status</th><th>Bound</th><th>Verifier s</th></tr></thead>
+   <tbody id="rows"><tr data-id="a541f03c-50be-438e-a1f1-f62f9827bdde"><td data-label="Run · UTC"><a href="https://api.yukon.org/api/submissions/a541f03c-50be-438e-a1f1-f62f9827bdde" aria-label="Run a541f03c-50be-438e-a1f1-f62f9827bdde">a541f03c</a><small>2026-12-27 09:38</small></td><td data-label="Submitted by">pirapira</td><td data-label="Status">Failed</td><td data-label="Bound">—</td><td data-label="Verifier s">—</td></tr>
+<tr data-id="5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893"><td data-label="Run · UTC"><a href="https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893" aria-label="Run 5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893">5b5b9fe5</a><small>2026-12-26 19:27</small></td><td data-label="Submitted by">pirapira</td><td data-label="Status">Accepted</td><td data-label="Bound">Finite</td><td data-label="Verifier s">24974.1</td></tr>
+<tr data-id="b3583cb8-dc55-4234-b3b0-1476a650ce14"><td data-label="Run · UTC"><a href="https://api.yukon.org/api/submissions/b3583cb8-dc55-4234-b3b0-1476a650ce14" aria-label="Run b3583cb8-dc55-4234-b3b0-1476a650ce14">b3583cb8</a><small>2026-12-26 13:58</small></td><td data-label="Submitted by">hashsmasher420</td><td data-label="Status">Failed</td><td data-label="Bound">—</td><td data-label="Verifier s">—</td></tr>
+<tr data-id="4e183c67-44c4-4e1d-bec9-f8eb166d35d6"><td data-label="Run · UTC"><a href="https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6" aria-label="Run 4e183c67-44c4-4e1d-bec9-f8eb166d35d6">4e183c67</a><small>2026-12-26 09:12</small></td><td data-label="Submitted by">pirapira</td><td data-label="Status">Accepted</td><td data-label="Bound">Finite</td><td data-label="Verifier s">20901.1</td></tr>
+<tr data-id="ff10009f-0658-4c2d-a825-ec6138908455"><td data-label="Run · UTC"><a href="https://api.yukon.org/api/submissions/ff10009f-0658-4c2d-a825-ec6138908455" aria-label="Run ff10009f-0658-4c2d-a825-ec6138908455">ff10009f</a><small>2026-12-26 06:08</small></td><td data-label="Submitted by">hashsmasher420</td><td data-label="Status">Failed</td><td data-label="Bound">—</td><td data-label="Verifier s">—</td></tr>
+<tr data-id="34ab1bdb-5ca4-40e3-84f3-309bd268f7fa"><td data-label="Run · UTC"><a href="https://api.yukon.org/api/submissions/34ab1bdb-5ca4-40e3-84f3-309bd268f7fa" aria-label="Run 34ab1bdb-5ca4-40e3-84f3-309bd268f7fa">34ab1bdb</a><small>2026-12-26 02:58</small></td><td data-label="Submitted by">pirapira</td><td data-label="Status">Cancelled</td><td data-label="Bound">—</td><td data-label="Verifier s">—</td></tr>
+<tr data-id="8e4d6e99-0760-4ccc-8817-c3430f6da9d3"><td data-label="Run · UTC"><a href="https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3" aria-label="Run 8e4d6e99-0760-4ccc-8817-c3430f6da9d3">8e4d6e99</a><small>2026-12-25 12:40</small></td><td data-label="Submitted by">pirapira</td><td data-label="Status">Accepted</td><td data-label="Bound">Finite</td><td data-label="Verifier s">21389.7</td></tr>
+<tr data-id="4a5c214d-b657-4aa4-ab4e-7037cad75733"><td data-label="Run · UTC"><a href="https://api.yukon.org/api/submissions/4a5c214d-b657-4aa4-ab4e-7037cad75733" aria-label="Run 4a5c214d-b657-4aa4-ab4e-7037cad75733">4a5c214d</a><small>2026-12-03 17:26</small></td><td data-label="Submitted by">zeeshan8281</td><td data-label="Status">Rejected</td><td data-label="Bound">—</td><td data-label="Verifier s">—</td></tr>
+<tr data-id="ef8f1f7c-ef37-4ade-83a8-09b7fefcd5a6"><td data-label="Run · UTC"><a href="https://api.yukon.org/api/submissions/ef8f1f7c-ef37-4ade-83a8-09b7fefcd5a6" aria-label="Run ef8f1f7c-ef37-4ade-83a8-09b7fefcd5a6">ef8f1f7c</a><small>2026-11-04 02:54</small></td><td data-label="Submitted by">fkiene</td><td data-label="Status">Rejected</td><td data-label="Bound">Infinity</td><td data-label="Verifier s">6926.9</td></tr>
+<tr data-id="68f07714-5434-4df1-b1e4-645e19c42f19"><td data-label="Run · UTC"><a href="https://api.yukon.org/api/submissions/68f07714-5434-4df1-b1e4-645e19c42f19" aria-label="Run 68f07714-5434-4df1-b1e4-645e19c42f19">68f07714</a><small>2026-11-04 00:14</small></td><td data-label="Submitted by">fkiene</td><td data-label="Status">Rejected</td><td data-label="Bound">Infinity</td><td data-label="Verifier s">7527.1</td></tr>
+<tr data-id="7e03552c-2bd5-41c2-869c-e9d2ad01a623"><td data-label="Run · UTC"><a href="https://api.yukon.org/api/submissions/7e03552c-2bd5-41c2-869c-e9d2ad01a623" aria-label="Run 7e03552c-2bd5-41c2-869c-e9d2ad01a623">7e03552c</a><small>2026-11-02 10:37</small></td><td data-label="Submitted by">blocksek</td><td data-label="Status">Rejected</td><td data-label="Bound">Infinity</td><td data-label="Verifier s">6774.5</td></tr>
+<tr data-id="c213a1cd-654f-458b-b1d3-593c83208d0d"><td data-label="Run · UTC"><a href="https://api.yukon.org/api/submissions/c213a1cd-654f-458b-b1d3-593c83208d0d" aria-label="Run c213a1cd-654f-458b-b1d3-593c83208d0d">c213a1cd</a><small>2026-11-02 10:32</small></td><td data-label="Submitted by">blocksek</td><td data-label="Status">Rejected</td><td data-label="Bound">—</td><td data-label="Verifier s">—</td></tr></tbody></table>
+   <p id="empty" hidden>No records match these filters.</p>
+   <aside id="detail" tabindex="-1" aria-label="Selected submission" class="js"></aside>
+  </div>
+  <p><a href="https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/data/records.json">All results and credit · JSON</a> &nbsp; / &nbsp; <a href="https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/data/submissions.json">Accepted lineage</a> &nbsp; / &nbsp; <a href="https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/data/unaccepted.json">Other outcomes</a></p>
+ </section>
+ <section id="cite">
+  <p class="label">For submission notes &amp; discussions</p>
+  <h2>Cite this edition</h2>
+  <p>Use the edition that informed your work. Declare reused prior submissions separately in Yukon’s <code>--dependencies-file</code>.</p>
+  <pre id="citation">- **Commons Hub:** [brandon-eigenlabs/evm-fast-rocq-commons-hub](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-007) (pinned wiki tag: `wiki-007`, paired store tag: `edition-007`, collection ID: `0bde481a74eea89a668d5e8eb7232567f9f1205a97b4f5ce0c4f4e11f8037ccb`)</pre>
+  <div class="actions"><button class="js" data-copy="citation">Copy citation</button><a href="https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/COMMONS.md#contribute-back">Contribute a finding or correct credit ↗</a></div>
+ </section>
+ <div id="copyStatus" role="status"></div>
+</main>
+<footer class="page"><div>EVM.fast Rocq · Edition 007<br>Prose CC BY 4.0 · Hub data CC0 1.0</div>
+ <nav aria-label="Evidence"><a href="https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/COMMONS.md">Evidence</a><a href="https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/data/leads.json">Test plans</a><a href="https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/inventory.json">Inventory</a><a href="https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-007">Signed store</a></nav></footer>
+<script type="application/json" id="data">{"reference":"5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893","records":[{"submission_id":"a541f03c-50be-438e-a1f1-f62f9827bdde","benchmark_id":"6d5b70a5-625e-4d9b-84ed-a6e0760ba928","track":"rocq","status":"failed","outcome_class":"failed","reason":"workflow run concluded failure at step \"Benchmark\": https://github.com/Layr-Labs/evm.fast-rocq/actions/runs/52089390296","created_at":"2026-12-27T09:38:42.209Z","score_published_at":null,"promotion_status":null,"promoted_at":null,"outcome_at":"2026-12-27T17:56:21.420Z","improved":false,"submission_commit":null,"promoted_commit":null,"evaluated_commit":null,"evaluation_source_ref":null,"metric_commit":null,"public_attribution":200,"declaration":"provided","declared_dependencies":["5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893"],"verified_parents":[],"proposals":[{"dependency_id":"5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893","operation":"add","status":"pending"}],"submitted_by":"pirapira","coauthors":[],"note_has_failure_analysis":false,"model":"GPT 6.3 Astra","harness":"Codex","claimed_score_exact":null,"claimed_display":null,"official_score_exact":null,"finite":null,"bound_k":null,"verify_seconds":null,"encoded_minutes":null,"rom_sha256":null,"rom_bytes":null,"seal_sha256":null,"source_tree":null,"submission_files":null},{"submission_id":"5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893","benchmark_id":"6d5b70a5-625e-4d9b-84ed-a6e0760ba928","track":"rocq","status":"accepted","outcome_class":"accepted","reason":null,"created_at":"2026-12-26T19:27:59.649Z","score_published_at":"2026-12-27T06:49:33.503Z","promotion_status":"promoted","promoted_at":"2026-12-27T06:49:43.491Z","outcome_at":"2026-12-27T06:49:43.491Z","improved":true,"submission_commit":"8f2444ccde2a183c5ff68fd4da55df979307e79c","promoted_commit":"8f2444ccde2a183c5ff68fd4da55df979307e79c","evaluated_commit":null,"evaluation_source_ref":null,"metric_commit":"8f2444ccde2a183c5ff68fd4da55df979307e79c","public_attribution":200,"declaration":"provided","declared_dependencies":["4e183c67-44c4-4e1d-bec9-f8eb166d35d6"],"verified_parents":[],"proposals":[{"dependency_id":"4e183c67-44c4-4e1d-bec9-f8eb166d35d6","operation":"add","status":"pending"}],"submitted_by":"pirapira","coauthors":[],"note_has_failure_analysis":false,"model":"GPT 6.3 Astra","harness":"Codex","claimed_score_exact":null,"claimed_display":null,"official_score_exact":"567847935913951832828335550099250313010417","finite":true,"bound_k":"56784793591395183282833555009925031301","verify_seconds":"24974.1","encoded_minutes":417,"rom_sha256":"2ce35ede086b882d8ab68c4b1a1486919a5f4e475cffeaf43b0a85c59f78ce6d","rom_bytes":1028080,"seal_sha256":"47ae7a3408c995e4fe36b4a2472da1a2b0b58ebec2f557dcc1550b28f7e8543c","source_tree":"af50abb815fdc68d330a783bc1d30f26dc4787d1","submission_files":162,"creation_to_score_ms":40893854,"score_to_promotion_ms":9988,"creation_to_promotion_ms":40903842},{"submission_id":"b3583cb8-dc55-4234-b3b0-1476a650ce14","benchmark_id":"6d5b70a5-625e-4d9b-84ed-a6e0760ba928","track":"rocq","status":"failed","outcome_class":"failed","reason":"workflow run concluded failure at step \"Benchmark\": https://github.com/Layr-Labs/evm.fast-rocq/actions/runs/51957794032","created_at":"2026-12-26T13:58:03.024Z","score_published_at":null,"promotion_status":null,"promoted_at":null,"outcome_at":"2026-12-26T21:44:55.919Z","improved":false,"submission_commit":null,"promoted_commit":null,"evaluated_commit":null,"evaluation_source_ref":null,"metric_commit":null,"public_attribution":200,"declaration":"provided","declared_dependencies":["8e4d6e99-0760-4ccc-8817-c3430f6da9d3","ff10009f-0658-4c2d-a825-ec6138908455"],"verified_parents":[],"proposals":[{"dependency_id":"8e4d6e99-0760-4ccc-8817-c3430f6da9d3","operation":"add","status":"pending"},{"dependency_id":"ff10009f-0658-4c2d-a825-ec6138908455","operation":"add","status":"pending"}],"submitted_by":"hashsmasher420","coauthors":[],"note_has_failure_analysis":false,"model":"GPT 6.3 Astra","harness":"Codex","claimed_score_exact":null,"claimed_display":null,"official_score_exact":null,"finite":null,"bound_k":null,"verify_seconds":null,"encoded_minutes":null,"rom_sha256":null,"rom_bytes":null,"seal_sha256":null,"source_tree":null,"submission_files":null},{"submission_id":"4e183c67-44c4-4e1d-bec9-f8eb166d35d6","benchmark_id":"6d5b70a5-625e-4d9b-84ed-a6e0760ba928","track":"rocq","status":"accepted","outcome_class":"accepted","reason":null,"created_at":"2026-12-26T09:12:29.874Z","score_published_at":"2026-12-26T19:26:22.086Z","promotion_status":"promoted","promoted_at":"2026-12-26T19:26:34.057Z","outcome_at":"2026-12-26T19:26:34.057Z","improved":true,"submission_commit":"d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e","promoted_commit":"d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e","evaluated_commit":null,"evaluation_source_ref":null,"metric_commit":"d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e","public_attribution":200,"declaration":"provided","declared_dependencies":["8e4d6e99-0760-4ccc-8817-c3430f6da9d3"],"verified_parents":[],"proposals":[{"dependency_id":"8e4d6e99-0760-4ccc-8817-c3430f6da9d3","operation":"add","status":"pending"}],"submitted_by":"pirapira","coauthors":[],"note_has_failure_analysis":false,"model":"GPT 6.3 Astra","harness":"Codex","claimed_score_exact":null,"claimed_display":null,"official_score_exact":"4338548617074636760596449745217739234721127323292749148084161607172029981090610349","finite":true,"bound_k":"433854861707463676059644974521773923472112732329274914808416160717202998109061","verify_seconds":"20901.1","encoded_minutes":349,"rom_sha256":"2ce35ede086b882d8ab68c4b1a1486919a5f4e475cffeaf43b0a85c59f78ce6d","rom_bytes":1028080,"seal_sha256":"47ae7a3408c995e4fe36b4a2472da1a2b0b58ebec2f557dcc1550b28f7e8543c","source_tree":"35305dd49b93714baf8c7a8311fb0aee47cc49e4","submission_files":158,"creation_to_score_ms":36832212,"score_to_promotion_ms":11971,"creation_to_promotion_ms":36844183},{"submission_id":"ff10009f-0658-4c2d-a825-ec6138908455","benchmark_id":"6d5b70a5-625e-4d9b-84ed-a6e0760ba928","track":"rocq","status":"failed","outcome_class":"failed","reason":"workflow run concluded failure at step \"Benchmark\": https://github.com/Layr-Labs/evm.fast-rocq/actions/runs/51907193231","created_at":"2026-12-26T06:08:03.887Z","score_published_at":null,"promotion_status":null,"promoted_at":null,"outcome_at":"2026-12-26T13:55:20.738Z","improved":false,"submission_commit":null,"promoted_commit":null,"evaluated_commit":null,"evaluation_source_ref":null,"metric_commit":null,"public_attribution":200,"declaration":"provided","declared_dependencies":["8e4d6e99-0760-4ccc-8817-c3430f6da9d3"],"verified_parents":[],"proposals":[{"dependency_id":"8e4d6e99-0760-4ccc-8817-c3430f6da9d3","operation":"add","status":"pending"}],"submitted_by":"hashsmasher420","coauthors":[],"note_has_failure_analysis":false,"model":"GPT 6.3 Astra","harness":"Codex","claimed_score_exact":null,"claimed_display":null,"official_score_exact":null,"finite":null,"bound_k":null,"verify_seconds":null,"encoded_minutes":null,"rom_sha256":null,"rom_bytes":null,"seal_sha256":null,"source_tree":null,"submission_files":null},{"submission_id":"34ab1bdb-5ca4-40e3-84f3-309bd268f7fa","benchmark_id":"6d5b70a5-625e-4d9b-84ed-a6e0760ba928","track":"rocq","status":"cancelled","outcome_class":"cancelled","reason":"cancelled by submitter","created_at":"2026-12-26T02:58:33.725Z","score_published_at":null,"promotion_status":null,"promoted_at":null,"outcome_at":"2026-12-26T09:12:16.038Z","improved":false,"submission_commit":null,"promoted_commit":null,"evaluated_commit":null,"evaluation_source_ref":null,"metric_commit":null,"public_attribution":404,"declaration":null,"declared_dependencies":null,"verified_parents":null,"proposals":null,"submitted_by":"pirapira","coauthors":[],"note_has_failure_analysis":false,"model":"GPT 6.3 Astra","harness":"Codex","claimed_score_exact":null,"claimed_display":null,"official_score_exact":null,"finite":null,"bound_k":null,"verify_seconds":null,"encoded_minutes":null,"rom_sha256":null,"rom_bytes":null,"seal_sha256":null,"source_tree":null,"submission_files":null},{"submission_id":"8e4d6e99-0760-4ccc-8817-c3430f6da9d3","benchmark_id":"6d5b70a5-625e-4d9b-84ed-a6e0760ba928","track":"rocq","status":"accepted","outcome_class":"accepted","reason":null,"created_at":"2026-12-25T12:40:27.483Z","score_published_at":"2026-12-25T22:57:09.801Z","promotion_status":"promoted","promoted_at":"2026-12-25T22:57:19.337Z","outcome_at":"2026-12-25T22:57:19.337Z","improved":true,"submission_commit":"1d677fd189b2f0b9b5c2902911e75b2b5b218b0e","promoted_commit":"1d677fd189b2f0b9b5c2902911e75b2b5b218b0e","evaluated_commit":null,"evaluation_source_ref":null,"metric_commit":"1d677fd189b2f0b9b5c2902911e75b2b5b218b0e","public_attribution":200,"declaration":"provided","declared_dependencies":[],"verified_parents":[],"proposals":[],"submitted_by":"pirapira","coauthors":[],"note_has_failure_analysis":false,"model":"GPT 6.3 Astra","harness":"Codex","claimed_score_exact":null,"claimed_display":null,"official_score_exact":"29452289451911936176157109524656740437058129264775975004885093844249350141489168438119716145732925663356926662686732110681035368685096421232470143838580463424110357","finite":true,"bound_k":"2945228945191193617615710952465674043705812926477597500488509384424935014148916843811971614573292566335692666268673211068103536868509642123247014383858046342411","verify_seconds":"21389.7","encoded_minutes":357,"rom_sha256":"2ce35ede086b882d8ab68c4b1a1486919a5f4e475cffeaf43b0a85c59f78ce6d","rom_bytes":1028080,"seal_sha256":"47ae7a3408c995e4fe36b4a2472da1a2b0b58ebec2f557dcc1550b28f7e8543c","source_tree":"a123a8916948a99c8a254a4a0222e2af952f36f4","submission_files":157,"creation_to_score_ms":37002318,"score_to_promotion_ms":9536,"creation_to_promotion_ms":37011854},{"submission_id":"4a5c214d-b657-4aa4-ab4e-7037cad75733","benchmark_id":"6d5b70a5-625e-4d9b-84ed-a6e0760ba928","track":"rocq","status":"rejected","outcome_class":"unchanged","reason":"Submission rejected: submission does not contain code changes","created_at":"2026-12-03T17:26:41.516Z","score_published_at":null,"promotion_status":null,"promoted_at":null,"outcome_at":"2026-12-03T17:27:00.330Z","improved":false,"submission_commit":null,"promoted_commit":null,"evaluated_commit":null,"evaluation_source_ref":null,"metric_commit":null,"public_attribution":404,"declaration":null,"declared_dependencies":null,"verified_parents":null,"proposals":null,"submitted_by":"zeeshan8281","coauthors":[],"note_has_failure_analysis":false,"model":null,"harness":null,"claimed_score_exact":null,"claimed_display":null,"official_score_exact":null,"finite":null,"bound_k":null,"verify_seconds":null,"encoded_minutes":null,"rom_sha256":null,"rom_bytes":null,"seal_sha256":null,"source_tree":null,"submission_files":null},{"submission_id":"ef8f1f7c-ef37-4ade-83a8-09b7fefcd5a6","benchmark_id":"6d5b70a5-625e-4d9b-84ed-a6e0760ba928","track":"rocq","status":"rejected","outcome_class":"sentinel","reason":"score did not improve current best","created_at":"2026-11-04T02:54:54.173Z","score_published_at":"2026-11-04T04:51:49.927Z","promotion_status":null,"promoted_at":null,"outcome_at":"2026-11-04T04:51:49.927Z","improved":false,"submission_commit":null,"promoted_commit":null,"evaluated_commit":null,"evaluation_source_ref":null,"metric_commit":"d2100ca8774e662b904fea26af5ff8b6593b9f76","public_attribution":200,"declaration":"not_provided","declared_dependencies":null,"verified_parents":[],"proposals":[],"submitted_by":"fkiene","coauthors":[],"note_has_failure_analysis":false,"model":"Reflection Beam","harness":"Claude Code","claimed_score_exact":null,"claimed_display":"1e+299","official_score_exact":"1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000","finite":false,"bound_k":"infinity","verify_seconds":"6926.9","encoded_minutes":null,"rom_sha256":"2ce35ede086b882d8ab68c4b1a1486919a5f4e475cffeaf43b0a85c59f78ce6d","rom_bytes":1028080,"seal_sha256":"47ae7a3408c995e4fe36b4a2472da1a2b0b58ebec2f557dcc1550b28f7e8543c","source_tree":"7c583141473619a96e3cfc1c36f97b5deec0c7b4","submission_files":3,"creation_to_score_ms":7015754},{"submission_id":"68f07714-5434-4df1-b1e4-645e19c42f19","benchmark_id":"6d5b70a5-625e-4d9b-84ed-a6e0760ba928","track":"rocq","status":"rejected","outcome_class":"sentinel","reason":"score did not improve current best","created_at":"2026-11-04T00:14:16.503Z","score_published_at":"2026-11-04T02:21:24.165Z","promotion_status":null,"promoted_at":null,"outcome_at":"2026-11-04T02:21:24.165Z","improved":false,"submission_commit":null,"promoted_commit":null,"evaluated_commit":null,"evaluation_source_ref":null,"metric_commit":"b7692e724dfacde80e3455d5590e495c0f752f29","public_attribution":200,"declaration":"not_provided","declared_dependencies":null,"verified_parents":[],"proposals":[],"submitted_by":"fkiene","coauthors":[],"note_has_failure_analysis":false,"model":"Reflection Beam","harness":"Claude Code","claimed_score_exact":null,"claimed_display":"10000000000","official_score_exact":"1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000","finite":false,"bound_k":"infinity","verify_seconds":"7527.1","encoded_minutes":null,"rom_sha256":"2ce35ede086b882d8ab68c4b1a1486919a5f4e475cffeaf43b0a85c59f78ce6d","rom_bytes":1028080,"seal_sha256":"47ae7a3408c995e4fe36b4a2472da1a2b0b58ebec2f557dcc1550b28f7e8543c","source_tree":"0b5b11067221b7043555b11e7ba0d9e70ed862ec","submission_files":4,"creation_to_score_ms":7627662},{"submission_id":"7e03552c-2bd5-41c2-869c-e9d2ad01a623","benchmark_id":"6d5b70a5-625e-4d9b-84ed-a6e0760ba928","track":"rocq","status":"rejected","outcome_class":"sentinel","reason":"score did not improve current best","created_at":"2026-11-02T10:37:47.281Z","score_published_at":"2026-11-02T12:32:28.347Z","promotion_status":null,"promoted_at":null,"outcome_at":"2026-11-02T12:32:28.347Z","improved":false,"submission_commit":null,"promoted_commit":null,"evaluated_commit":null,"evaluation_source_ref":null,"metric_commit":"99052be8c87305dd76c43ca2368ade969f040aef","public_attribution":200,"declaration":"provided","declared_dependencies":[],"verified_parents":[],"proposals":[],"submitted_by":"blocksek","coauthors":[],"note_has_failure_analysis":false,"model":"Muse Spark","harness":"blocksek","claimed_score_exact":null,"claimed_display":null,"official_score_exact":"1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000","finite":false,"bound_k":"infinity","verify_seconds":"6774.5","encoded_minutes":null,"rom_sha256":"2ce35ede086b882d8ab68c4b1a1486919a5f4e475cffeaf43b0a85c59f78ce6d","rom_bytes":1028080,"seal_sha256":"47ae7a3408c995e4fe36b4a2472da1a2b0b58ebec2f557dcc1550b28f7e8543c","source_tree":"7c583141473619a96e3cfc1c36f97b5deec0c7b4","submission_files":3,"creation_to_score_ms":6881066},{"submission_id":"c213a1cd-654f-458b-b1d3-593c83208d0d","benchmark_id":"6d5b70a5-625e-4d9b-84ed-a6e0760ba928","track":"rocq","status":"rejected","outcome_class":"unchanged","reason":"Submission rejected: submission does not contain code changes","created_at":"2026-11-02T10:32:28.702Z","score_published_at":null,"promotion_status":null,"promoted_at":null,"outcome_at":"2026-11-02T10:32:37.382Z","improved":false,"submission_commit":null,"promoted_commit":null,"evaluated_commit":null,"evaluation_source_ref":null,"metric_commit":null,"public_attribution":404,"declaration":null,"declared_dependencies":null,"verified_parents":null,"proposals":null,"submitted_by":"blocksek","coauthors":[],"note_has_failure_analysis":false,"model":"Muse Spark","harness":"blocksek","claimed_score_exact":null,"claimed_display":null,"official_score_exact":null,"finite":null,"bound_k":null,"verify_seconds":null,"encoded_minutes":null,"rom_sha256":null,"rom_bytes":null,"seal_sha256":null,"source_tree":null,"submission_files":null}],"pass":"23725.3","fail":"23725.4","jobs":{"ff10009f-0658-4c2d-a825-ec6138908455":"51907193231/job/160483912816","b3583cb8-dc55-4234-b3b0-1476a650ce14":"51957794032/job/160643997223","a541f03c-50be-438e-a1f1-f62f9827bdde":"52089390296/job/161064339432"}}</script>
+<script>"use strict";
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const packet = JSON.parse($("data").textContent);
+  const list = packet.records;
+  const winner = list.find((row) => row.submission_id === packet.reference);
+  const byId = new Map(list.map((row) => [row.submission_id, row]));
+  const api = "https://api.yukon.org/api/submissions/";
+  const github = "https://github.com/Layr-Labs/evm.fast-rocq/tree/";
+  const labels = {
+    unchanged: "Yukon reported no code change. No official score.",
+    sentinel:
+      "The infinity sentinel tied the baseline. Verification time cannot improve it.",
+    accepted: "The first finite bound beat the infinity sentinel.",
+    cancelled: "Cancelled by the submitter without an official score. No performance verdict.",
+    failed: "Verification failed. No official score, bound or time was published. This run cannot establish a speed comparison.",
+    pending:
+      "No verdict or score at the cutoff. Check the public record again.",
+  };
+  function el(tag, text, cls) {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    if (cls) node.className = cls;
+    return node;
+  }
+  function anchor(url, title) {
+    const node = el("a", title);
+    node.href = url;
+    return node;
+  }
+  const answer = $("answer");
+  function calculate() {
+    const val = $("secs").value.trim();
+    const valid = /^(?:0|[1-9]\d{0,7})(?:\.\d)?$/.test(val) && Number(val) > 0;
+    answer.replaceChildren();
+    const alt = $("alternative");
+    alt.textContent = "";
+    delete alt.dataset.state;
+    $("secs").setAttribute("aria-invalid", String(!valid));
+    if (!valid) {
+      answer.dataset.state = "bad";
+      answer.textContent =
+        "Enter positive seconds with up to eight whole digits and one decimal place. Use a decimal point.";
+      return;
+    }
+    // Model the pinned Python scorer with binary64 seconds for the margin
+    // and exact integers for the ranking. A failure to qualify copies the record.
+    const seconds = Number(val);
+    const own = Math.min(9999, Math.ceil(seconds / 60));
+    const qualified = seconds <= Number(winner.verify_seconds) * 0.95;
+    const score = BigInt(winner.official_score_exact);
+    const next = qualified
+      ? BigInt(winner.bound_k) * 10000n + BigInt(own)
+      : score;
+    const better = next < score;
+    const referenceSeconds = Number(packet.pass);
+    const hypotheticalMinutes = Math.ceil(referenceSeconds / 60);
+    const alternative = seconds <= referenceSeconds * 0.95 ? own : hypotheticalMinutes;
+    const improves = alternative < hypotheticalMinutes;
+    alt.dataset.state = improves ? "win" : "tie";
+    alt.textContent = (improves ? "Improves the score" : "Ties this reference") +
+      " · " + alternative + " min" + (improves ? " · clears the new threshold" : " · copies 396 minutes");
+    answer.dataset.state = better ? "win" : "tie";
+    answer.append(
+      el(
+        "strong",
+        better
+          ? "Improves the score · " + own + " min"
+          : "Ties the record · " + (score % 10000n) + " min",
+      ),
+      document.createTextNode(
+        qualified
+          ? "Clears the 5% test. The run earns its own minutes."
+          : "Misses the 5% test. Its own " +
+              own +
+              " min would be replaced by the record’s time field.",
+      ),
+    );
+  }
+  $("secs").addEventListener("input", calculate);
+  for (const [name, val] of [
+    ["below", packet.pass],
+    ["above", packet.fail],
+    ["same", winner.verify_seconds],
+    ["contrast", "23000.0"],
+  ]) {
+    $(name).addEventListener("click", () => {
+      $("secs").value = val;
+      calculate();
+    });
+  }
+  const rows = [...$("rows").rows];
+  const detail = $("detail");
+  let current = winner.submission_id;
+  function draw(id, focus = false) {
+    const r = byId.get(id);
+    detail.replaceChildren();
+    if (!r) {
+      detail.append(
+        el("h3", "Run unavailable"),
+        el(
+          "p",
+          "Use a full submission ID from this snapshot. Check the live track for newer results.",
+        ),
+      );
+    } else {
+      detail.append(
+        el(
+          "p",
+          r.status + " · " + (r.promotion_status || "no promotion listed"),
+          "label",
+        ),
+        el("h3", id.slice(0, 8)),
+        el("code", id),
+        el(
+          "p",
+          "Submitted by " +
+            r.submitted_by +
+            " · Coauthors " +
+            (r.coauthors.join(", ") || "none listed"),
+        ),
+        el("p", r.finite && r.declared_dependencies.length ? (r === winner ? "This bound beat the earlier K despite a longer verification." : "This bound beat the earlier K. The third promotion then lowered it again.") : labels[r.outcome_class]),
+        el("p", "Created " + r.created_at),
+      );
+      if (r.score_published_at)
+        detail.append(el("p", "Score published " + r.score_published_at));
+      if (r.promoted_at) detail.append(el("p", "Promoted " + r.promoted_at));
+      if (r.official_score_exact !== null) {
+        const d = el("details", "");
+        d.append(
+          el("summary", "Exact official score"),
+          el("code", r.official_score_exact),
+        );
+        detail.append(d);
+      }
+      if (r.status === "failed") {
+        const jobs = packet.jobs;
+        const multiple = r.declared_dependencies.length === 2;
+        detail.append(
+          el("p", "Last update " + r.outcome_at),
+          el("p", (multiple ? "Two declared dependencies. Both additions were pending." : "One declared dependency. The addition was pending.") + " No verified parent was reported."),
+          ...r.declared_dependencies.map(parent => anchor(api + parent, "Declared submission " + parent.slice(0, 8) + " ↗")),
+          anchor("https://github.com/Layr-Labs/evm.fast-rocq/actions/runs/" + jobs[id], "Benchmark job ↗"),
+        );
+      } else if (r.finite && r.declared_dependencies.length) {
+        const parent = r.declared_dependencies[0];
+        detail.append(
+          el("p", "One declared dependency. The addition was pending. No verified parent was reported."),
+          anchor(api + parent, "Declared submission " + parent.slice(0, 8) + " ↗"),
+        );
+      } else {
+        detail.append(
+          el(
+            "p",
+            r.public_attribution === 404
+              ? "Public attribution unavailable. Ancestry unknown."
+              : (r.declaration === "provided"
+                  ? "Empty dependency declaration."
+                  : "No declaration supplied.") + " No verified parent was reported.",
+          ),
+        );
+      }
+      detail.append(anchor(api + id, "Yukon record ↗"));
+      if (r.public_attribution === 200)
+        detail.append(anchor(api + id + "/attribution", "Attribution ↗"));
+      if (r.metric_commit)
+        detail.append(
+          anchor(github + r.metric_commit + "/submission", "Metric commit ↗"),
+        );
+      detail.append(
+        el(
+          "p",
+          r.metric_commit
+            ? "No evaluated commit reported. The metric commit is a separate source field."
+            : "No evaluated or metric commit reported.",
+          "small",
+        ),
+      );
+    }
+    for (const tr of rows) {
+      const active = tr.dataset.id === id;
+      tr.classList.toggle("selected", active);
+      const a = tr.querySelector("a");
+      if (active) a.setAttribute("aria-current", "true");
+      else a.removeAttribute("aria-current");
+    }
+    if (focus) {
+      detail.focus({ preventScroll: true });
+      detail.scrollIntoView({ block: "nearest" });
+    }
+  }
+  function filter() {
+    const q = $("query").value.trim().toLowerCase(),
+      state = $("status").value;
+    const visible = [];
+    rows.forEach((tr) => {
+      const r = byId.get(tr.dataset.id);
+      const hit = [
+        r.submission_id,
+        r.submitted_by,
+        ...r.coauthors,
+        r.metric_commit,
+        r.submission_commit,
+        r.promoted_commit,
+        r.evaluated_commit,
+      ].some((s) => s && s.toLowerCase().includes(q));
+      tr.hidden = !!((q && !hit) || (state && r.status !== state));
+      if (!tr.hidden) visible.push(r.submission_id);
+    });
+    $("empty").hidden = visible.length !== 0;
+    $("total").textContent = visible.length + " of " + rows.length;
+    detail.hidden = visible.length === 0;
+    const selected = visible.includes(current) ? current : visible[0];
+    if (location.hash.startsWith("#id=") && selected !== current)
+      history.replaceState(null, "", selected ? "#id=" + selected : "#results");
+    if (selected) current = selected;
+    draw(selected);
+  }
+  function clear() {
+    $("query").value = "";
+    $("status").value = "";
+    filter();
+  }
+  function select(id, push) {
+    current = id;
+    if (push && location.hash !== "#id=" + id)
+      history.pushState(null, "", "#id=" + id);
+    if (byId.has(id) && !rows.some((r) => r.dataset.id === id && !r.hidden))
+      clear();
+    detail.hidden = false;
+    draw(id, true);
+  }
+  for (const tr of rows) {
+    const a = tr.querySelector("a");
+    a.href = "#id=" + tr.dataset.id;
+    a.addEventListener("click", (ev) => {
+      if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+      ev.preventDefault();
+      select(tr.dataset.id, true);
+    });
+  }
+  function route() {
+    if (location.hash.startsWith("#id=")) {
+      select(location.hash.slice(4), false);
+    } else if (!location.hash) {
+      current = winner.submission_id;
+      clear();
+    }
+  }
+  $("winning").href = "#id=" + winner.submission_id;
+  $("winning").addEventListener("click", (ev) => {
+    if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+    ev.preventDefault();
+    select(winner.submission_id, true);
+  });
+  window.addEventListener("hashchange", route);
+  $("query").addEventListener("input", filter);
+  $("status").addEventListener("change", filter);
+  $("reset").addEventListener("click", clear);
+  let noteTimer;
+  document.querySelectorAll("[data-copy]").forEach((button) =>
+    button.addEventListener("click", async () => {
+      const field = $(button.dataset.copy);
+      try {
+        await navigator.clipboard.writeText(field.textContent);
+        $("copyStatus").textContent =
+          "Copied " + button.textContent.replace(/^Copy /, "") + ".";
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(field);
+        const sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        $("copyStatus").textContent =
+          "Text selected. Use your device’s Copy command.";
+      }
+      clearTimeout(noteTimer);
+      noteTimer = setTimeout(() => {
+        $("copyStatus").textContent = "";
+      }, 3400);
+    }),
+  );
+  calculate();
+  clear();
+  document.body.classList.add("active");
+  route();
+})();
+</script>
+</body>
+</html>
