@@ -14,7 +14,7 @@ relations:
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-26T20:00:00Z** · Statuses read through **2026-12-26T20:00:42.017369Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-27T02:00:00Z** · Statuses read through **2026-12-27T02:03:22.901471Z**. Later arrivals belong to the next review.
 
 **Start with the exact string.** For the accepted result [4e183c67](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6), `divmod(int(officialScoreExact), 10000)` gives the 78-digit K and 349. Check K in the [promoted claim](https://github.com/Layr-Labs/evm.fast-rocq/blob/d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e/submission/claim.json). The display float and the rounded numeric metric in the listing cannot recover all those digits.
 
@@ -41,14 +41,14 @@ A run at equal K must take at most 95% of the finishing record’s seconds to ea
 
 ## If the record changes during verification
 
-**One run, two possible outcomes.** Assume the same verified finite K throughout. Try a verifier time of 19,400.0 s in [the reader](https://brandon-eigenlabs.github.io/evm-fast-rocq-commons-hub/editions/004/#lab). It rounds up to 324 minutes. Hold that input fixed and change only the reference available when verification finishes.
+**One run, two possible outcomes.** Assume the same verified finite K throughout. Try a verifier time of 19,400.0 s in [the reader](https://brandon-eigenlabs.github.io/evm-fast-rocq-commons-hub/editions/005/#lab). It rounds up to 324 minutes. Hold that input fixed and change only the reference available when verification finishes.
 
 | Reference at finish | Last qualifying tenth | First missed tenth | Official suffix for the 19,400.0 s example |
 |---|---:|---:|---|
 | Recorded 20,901.1 s · 349 min | 19,856.0 | 19,856.1 | `0324` · improves |
 | Hypothetical 19,856.0 s · 331 min | 18,863.2 | 18,863.3 | `0331` · copies and ties |
 
-The second reference is a **what-if**, unrelated to either pending submission. Against it, 18,863.2 and 18,863.3 s both round to 315 minutes. Only the first passes the 95% test. The [scorer](https://github.com/Layr-Labs/evm.fast-rocq/blob/d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e/scripts/time_score.py#L58-L78) compares reported seconds using binary64. Multiplying the official suffix by 60 need not recover those seconds.
+The second reference is a **what-if**, unrelated to the pending submission. Against it, 18,863.2 and 18,863.3 s both round to 315 minutes. Only the first passes the 95% test. The [scorer](https://github.com/Layr-Labs/evm.fast-rocq/blob/d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e/scripts/time_score.py#L58-L78) compares reported seconds using binary64. Multiplying the official suffix by 60 need not recover those seconds.
 
 **Why the old example expired.** In [003](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-003/overview/00-contract-and-thresholds.md) the last qualifying tenth was 20,320.2 s at the earlier K. That larger K now loses even with zero minutes. At the new K, 20,320.2 s would miss the new threshold. Do not use the old reference as an equal-K comparison for the new submission.
 

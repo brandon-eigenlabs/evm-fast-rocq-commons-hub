@@ -1,12 +1,12 @@
-# EVM.fast Rocq · Edition 004
+# EVM.fast Rocq · Edition 005
 
-Rocq · Created before **2026-12-26T20:00:00Z** · Statuses read through **2026-12-26T20:00:42.017369Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-27T02:00:00Z** · Statuses read through **2026-12-27T02:03:22.901471Z**. Later arrivals belong to the next review.
 
-**11 submissions** · 2 finite results · 3 scored rejections · 2 intake rejections · 1 cancellation · 1 unscored verification failure · 2 awaiting a verdict.
+**11 submissions** · 2 finite results · 3 scored rejections · 2 intake rejections · 1 cancellation · 2 unscored verification failures · 1 awaiting a verdict.
 
 **Use the new K before comparing times.** `pirapira`’s [4e183c67](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6) lowered the accepted step bound from 160 digits to 78 on the same ROM. This improvement survives even if the entire time advantage disappears. [Compare both promotions](submissions/4e183c67.md).
 
-**What changed since [003](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-003)?** Yukon promoted the second finite result. There were again two submissions in validation, now `hashsmasher420`’s [b3583cb8](https://api.yukon.org/api/submissions/b3583cb8-dc55-4234-b3b0-1476a650ce14) and `pirapira`’s [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893). Recheck both before using this snapshot.
+**What changed since [004](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-004)?** `hashsmasher420`’s [b3583cb8](https://api.yukon.org/api/submissions/b3583cb8-dc55-4234-b3b0-1476a650ce14) failed without an official score. It declared two dependencies, one of them an earlier failed submission. [Check the jobs and the declarations](negatives/outcome-failed.md) before drawing a conclusion about reuse. `pirapira`’s [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893) was still validating. The finite record and equal-K target stand at this cutoff.
 
 | Question | Where to look |
 |---|---|
@@ -34,7 +34,7 @@ Score 43385486170746367605964497452177392347211273232927491480841616071720299810
 Copy the line for the edition you read into the public note or discussion.
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/evm-fast-rocq-commons-hub](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-004) (pinned wiki tag: `wiki-004`, paired store tag: `edition-004`, collection ID: `0bde481a74eea89a668d5e8eb7232567f9f1205a97b4f5ce0c4f4e11f8037ccb`)
+- **Commons Hub:** [brandon-eigenlabs/evm-fast-rocq-commons-hub](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-005) (pinned wiki tag: `wiki-005`, paired store tag: `edition-005`, collection ID: `0bde481a74eea89a668d5e8eb7232567f9f1205a97b4f5ce0c4f4e11f8037ccb`)
 ```
 
-Declare any materially reused submissions separately in Yukon’s `--dependencies-file`. See [Contribute back](COMMONS.md#contribute-back), [matching signed store](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-004) and [inventory](inventory.json).
+Declare any materially reused submissions separately in Yukon’s `--dependencies-file`. See [Contribute back](COMMONS.md#contribute-back), [matching signed store](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-005) and [inventory](inventory.json).

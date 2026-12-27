@@ -13,7 +13,7 @@ relations:
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-26T20:00:00Z** · Statuses read through **2026-12-26T20:00:42.017369Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-27T02:00:00Z** · Statuses read through **2026-12-27T02:03:22.901471Z**. Later arrivals belong to the next review.
 
 **Score clock.** The [wrapper](https://github.com/Layr-Labs/evm.fast-rocq/blob/d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e/scripts/run.py#L48-L56) starts its timer just before invoking the verifier and stops after the process returns. The measured seconds can affect an equal-K result. The exact suffix can also be inherited from another result. Reconstruct the measured time from `officialMetrics.verifySeconds`.
 

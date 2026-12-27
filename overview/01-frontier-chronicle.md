@@ -13,7 +13,7 @@ relations:
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-26T20:00:00Z** · Statuses read through **2026-12-26T20:00:42.017369Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-27T02:00:00Z** · Statuses read through **2026-12-27T02:03:22.901471Z**. Later arrivals belong to the next review.
 
 Read in creation order. All dates are UTC. A dash means no value was published in that field. Coauthor arrays were empty throughout. Follow any ID for its public status and the solver’s own note.
 
@@ -28,7 +28,7 @@ Read in creation order. All dates are UTC. A dash means no value was published i
 | 2026-12-26 | [34ab1bdb](https://api.yukon.org/api/submissions/34ab1bdb-5ca4-40e3-84f3-309bd268f7fa) | `pirapira` | — | cancelled | — | — |
 | 2026-12-26 | [ff10009f](https://api.yukon.org/api/submissions/ff10009f-0658-4c2d-a825-ec6138908455) | `hashsmasher420` | — | failed | — | — |
 | 2026-12-26 | [4e183c67](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6) | `pirapira` | — | accepted | Finite · 349 min | promoted |
-| 2026-12-26 | [b3583cb8](https://api.yukon.org/api/submissions/b3583cb8-dc55-4234-b3b0-1476a650ce14) | `hashsmasher420` | — | validating | — | — |
+| 2026-12-26 | [b3583cb8](https://api.yukon.org/api/submissions/b3583cb8-dc55-4234-b3b0-1476a650ce14) | `hashsmasher420` | — | failed | — | — |
 | 2026-12-26 | [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893) | `pirapira` | — | validating | — | — |
 
 ## Where comparisons start
@@ -50,10 +50,10 @@ Two acceptances from `pirapira` were promoted. The following intervals are measu
 
 The second run spent 488.6 fewer seconds in verification, but elapsed time from creation to score fell by only 170.106 s. Subtracting verification from that interval leaves 4 h 20 min 12.618 s and 4 h 25 min 31.112 s respectively. The public fields do not divide the rest among queue, setup or other work. [Compare the two clocks](../concepts/two-clocks.md).
 
-## Changes since [003](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-003/overview/01-frontier-chronicle.md)
+## Changes since [004](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-004/overview/01-frontier-chronicle.md)
 
-[4e183c67](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6) moved from validating to accepted and promoted. [b3583cb8](https://api.yukon.org/api/submissions/b3583cb8-dc55-4234-b3b0-1476a650ce14) remained in validation. The new filing [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893) came 85.592 seconds after promotion. Its timing alone cannot establish intent or dependence. The earlier cancellation [34ab1bdb](https://api.yukon.org/api/submissions/34ab1bdb-5ca4-40e3-84f3-309bd268f7fa) and [failed run](../negatives/outcome-failed.md) still have no score.
+The same eleven IDs now include two failed runs. `hashsmasher420`’s [b3583cb8](https://api.yukon.org/api/submissions/b3583cb8-dc55-4234-b3b0-1476a650ce14) moved from validating to failed. The public attribution record lists the earlier failure [ff10009f](https://api.yukon.org/api/submissions/ff10009f-0658-4c2d-a825-ec6138908455) and the first finite result [8e4d6e99](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3). Both proposed additions were pending. The [job comparison](../negatives/outcome-failed.md) explains why the shared diagnostic gives no evidence about K or relative speed. The two accepted results are unchanged.
 
 ## Next check
 
-[b3583cb8](https://api.yukon.org/api/submissions/b3583cb8-dc55-4234-b3b0-1476a650ce14) and [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893) were validating. Neither had a score or promotion. Their creation sequence does not establish their eventual finishing order. Refresh both by full ID before setting a target. [Full records with UTC timestamps](../data/records.json) · [Source comparison](../submissions/8e4d6e99.md) · [What to test](../leads/time-margin.md)
+`pirapira`’s [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893) was still validating. It was filed 85.592 seconds after promotion of [4e183c67](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6). That interval alone establishes neither intent nor dependence. Refresh its status before setting a target. [Full records with UTC timestamps](../data/records.json) · [Source comparison](../submissions/8e4d6e99.md) · [What to test](../leads/time-margin.md)

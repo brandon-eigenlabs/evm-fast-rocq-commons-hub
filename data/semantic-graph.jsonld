@@ -17,41 +17,41 @@
   },
   "@graph": [
     {
-      "@id": "urn:rc:sha256:bd24bc6903e514fc96b970a9c85ffdce3ef0d55fcc67aa1fcf9755e94e4e9ac6",
+      "@id": "urn:rc:sha256:00f8afb3d157058f0e303ad975f505b2a5b3040da4decc470b77e29d657d3d75",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
-      "dct:title": "Evidence for EVM.fast Rocq · 004",
+      "dct:title": "Evidence for EVM.fast Rocq · 005",
       "rc:challenge": "eigenlabs/evm-fast-rocq",
       "rc:mediaType": "text/markdown",
       "rc:path": "COMMONS.md",
       "rc:role": "contract"
     },
     {
-      "@id": "urn:rc:sha256:983f1cf11d0fa33b610cbe04f01d7f01b5d5260514f98c95d0d6d6b889094d73",
+      "@id": "urn:rc:sha256:0d7052c3aa2df808bdb99e33a779220b59fa2f52fe6a670fdef2bc9265529e86",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
-      "dct:title": "EVM.fast Rocq · Edition 004",
+      "dct:title": "EVM.fast Rocq · Edition 005",
       "rc:challenge": "eigenlabs/evm-fast-rocq",
       "rc:mediaType": "text/markdown",
       "rc:path": "README.md",
       "rc:role": "guide"
     },
     {
-      "@id": "urn:rc:sha256:e693786d3fda09187e97f8ab20ded3fe35665491f07235813954334d68ff47c9",
+      "@id": "urn:rc:sha256:e0a7ae0c42275faefa44c375482e79fd8514c75d63afe19231624623c49d08a4",
       "@type": "skos:Concept",
       "dct:license": "CC-BY-4.0",
       "dct:relation": [
         {
-          "@id": "urn:rc:sha256:26996fbd8936986c4322cadba577ed1d70d6e6e65780beda8e2aa4aac7420f58"
+          "@id": "urn:rc:sha256:943644bbde71852935de1736791dc89e3ac5a835356513b9c7c48df5aa92f3b5"
         }
       ],
       "dct:title": "Which clock changes the score?",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:55ac5608e2895207f6db21cfce7ff2e23c9300b50718d46b6dd894938927ed62"
+          "@id": "urn:rc:sha256:8964b3b312375c07f402b56410aefb8abe81b96d95a5a1b692555cac5c51d24a"
         },
         {
-          "@id": "urn:rc:sha256:0d9c0b690363d4a17ce3e030830ead3a14b5a0ad2dff1f084cea456d7155d161"
+          "@id": "urn:rc:sha256:12541fbcf206689619a8e360096bee606d86c543b96934d75aa8fb01a84874a1"
         }
       ],
       "rc:challenge": "eigenlabs/evm-fast-rocq",
@@ -60,22 +60,22 @@
       "rc:relations": [
         {
           "rel": "related",
-          "target": "urn:rc:sha256:26996fbd8936986c4322cadba577ed1d70d6e6e65780beda8e2aa4aac7420f58"
+          "target": "urn:rc:sha256:943644bbde71852935de1736791dc89e3ac5a835356513b9c7c48df5aa92f3b5"
         }
       ],
       "rc:role": "concept",
       "rc:status": "verified",
       "yukon:cites": [
         {
-          "@id": "urn:rc:sha256:e9373376fc80ec949dbd20d3d8f374be74bb040e701ba8e28744ea85f248cb2e"
+          "@id": "urn:rc:sha256:587d68c15cb83548669225b5c56612f9e3ee373237648c3c417af7d01a2829a7"
         }
       ],
       "yukon:derives-from": [
         {
-          "@id": "urn:rc:sha256:55ac5608e2895207f6db21cfce7ff2e23c9300b50718d46b6dd894938927ed62"
+          "@id": "urn:rc:sha256:8964b3b312375c07f402b56410aefb8abe81b96d95a5a1b692555cac5c51d24a"
         },
         {
-          "@id": "urn:rc:sha256:0d9c0b690363d4a17ce3e030830ead3a14b5a0ad2dff1f084cea456d7155d161"
+          "@id": "urn:rc:sha256:12541fbcf206689619a8e360096bee606d86c543b96934d75aa8fb01a84874a1"
         }
       ]
     },
@@ -100,7 +100,7 @@
       "rc:role": "bibliography"
     },
     {
-      "@id": "urn:rc:sha256:51a0af49da55ee20df433db03c93b25662bfc74bca2886d76596f01ed9527bdd",
+      "@id": "urn:rc:sha256:39cddc266d7df12f1fb05f19f56e8d0c3b202a16412dfdf0cd4d7b60a6a90443",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "bibliography.json",
@@ -110,7 +110,7 @@
       "rc:role": "bibliography"
     },
     {
-      "@id": "urn:rc:sha256:bae35258307c904f4ab2bb623629f3640a5983f85b7b2fa0b33897548121a45a",
+      "@id": "urn:rc:sha256:14b26f13903a7d477d733c2a5d810d5928e9b69b481a5f476d7c5f7061954b1a",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "frontier.json",
@@ -120,7 +120,7 @@
       "rc:role": "frontier-data"
     },
     {
-      "@id": "urn:rc:sha256:ff52315b8f5ae65dd33bec7dade521026977a48f3cf267849a65156bf6438346",
+      "@id": "urn:rc:sha256:1c7f3c1b406e47182d39db48aeea0aac232f4b597e1807624fb8a6b97dbf5cd3",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "leads.json",
@@ -130,7 +130,7 @@
       "rc:role": "leads-data"
     },
     {
-      "@id": "urn:rc:sha256:5c08fad733deb3eea434517ef5a782c22be0ada922ed3770f8c7f32b12b8e304",
+      "@id": "urn:rc:sha256:e12ad0169797c59ff453d81efd1372f7495414e667ed20b1bd199af65bf28d20",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "negatives.json",
@@ -140,7 +140,7 @@
       "rc:role": "leads-data"
     },
     {
-      "@id": "urn:rc:sha256:26996fbd8936986c4322cadba577ed1d70d6e6e65780beda8e2aa4aac7420f58",
+      "@id": "urn:rc:sha256:943644bbde71852935de1736791dc89e3ac5a835356513b9c7c48df5aa92f3b5",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "records.json",
@@ -150,7 +150,7 @@
       "rc:role": "frontier-data"
     },
     {
-      "@id": "urn:rc:sha256:b1a801950024087c1ad7acf02a59b75e27718fe8b2a81616cd85a31f245f6c7b",
+      "@id": "urn:rc:sha256:5e4abd138544fcf4c02ca3b3e3ddf33cfaa7afc4592a3dd0f106f5d9f626724c",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "submission-credits.json",
@@ -160,7 +160,7 @@
       "rc:role": "lineage-data"
     },
     {
-      "@id": "urn:rc:sha256:14ade7cae69749bb2f9eef4f7d3cc2e6ebcf63259a8ff2ef3132ccf909e045f3",
+      "@id": "urn:rc:sha256:59c8a080764abbd578b3d5d30ea2725736a8944ad317a659079a0a3674cc3939",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "submissions.json",
@@ -170,7 +170,7 @@
       "rc:role": "lineage-data"
     },
     {
-      "@id": "urn:rc:sha256:a191a7e32505641fbc8c888c14b0569f56a1423c0dd492972319d800e147c117",
+      "@id": "urn:rc:sha256:90cede22e2b98155d3df298f8855bfc8c168e47afeadd1b9108193533d7f964e",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC0-1.0",
       "dct:title": "unaccepted.json",
@@ -180,21 +180,21 @@
       "rc:role": "lineage-data"
     },
     {
-      "@id": "urn:rc:sha256:5b02361a695b491438c0c93df2d51542a762a8768b4b3bccb3167f3ae36315ed",
+      "@id": "urn:rc:sha256:88ac183df7b6a9d3312eac89afd6063b4a5fae867d97e71b5ef00c358b4ebd3e",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:relation": [
         {
-          "@id": "urn:rc:sha256:ff52315b8f5ae65dd33bec7dade521026977a48f3cf267849a65156bf6438346"
+          "@id": "urn:rc:sha256:1c7f3c1b406e47182d39db48aeea0aac232f4b597e1807624fb8a6b97dbf5cd3"
         }
       ],
       "dct:title": "What would establish a further reduction in K?",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:55ac5608e2895207f6db21cfce7ff2e23c9300b50718d46b6dd894938927ed62"
+          "@id": "urn:rc:sha256:8964b3b312375c07f402b56410aefb8abe81b96d95a5a1b692555cac5c51d24a"
         },
         {
-          "@id": "urn:rc:sha256:0d9c0b690363d4a17ce3e030830ead3a14b5a0ad2dff1f084cea456d7155d161"
+          "@id": "urn:rc:sha256:12541fbcf206689619a8e360096bee606d86c543b96934d75aa8fb01a84874a1"
         }
       ],
       "rc:challenge": "eigenlabs/evm-fast-rocq",
@@ -203,44 +203,44 @@
       "rc:relations": [
         {
           "rel": "related",
-          "target": "urn:rc:sha256:ff52315b8f5ae65dd33bec7dade521026977a48f3cf267849a65156bf6438346"
+          "target": "urn:rc:sha256:1c7f3c1b406e47182d39db48aeea0aac232f4b597e1807624fb8a6b97dbf5cd3"
         }
       ],
       "rc:role": "lead",
       "rc:status": "proof-obligation",
       "yukon:cites": [
         {
-          "@id": "urn:rc:sha256:eefcb8b0c46e972d3375074348378682fb18ffc4be12fa4aa9f4c61aaa640d1a"
+          "@id": "urn:rc:sha256:f9b41adb32b0b326b08b2ca02ab14f0eb337c41f4f58e9da08009c1bb7b9aba6"
         },
         {
-          "@id": "urn:rc:sha256:e9373376fc80ec949dbd20d3d8f374be74bb040e701ba8e28744ea85f248cb2e"
+          "@id": "urn:rc:sha256:587d68c15cb83548669225b5c56612f9e3ee373237648c3c417af7d01a2829a7"
         }
       ],
       "yukon:derives-from": [
         {
-          "@id": "urn:rc:sha256:55ac5608e2895207f6db21cfce7ff2e23c9300b50718d46b6dd894938927ed62"
+          "@id": "urn:rc:sha256:8964b3b312375c07f402b56410aefb8abe81b96d95a5a1b692555cac5c51d24a"
         },
         {
-          "@id": "urn:rc:sha256:0d9c0b690363d4a17ce3e030830ead3a14b5a0ad2dff1f084cea456d7155d161"
+          "@id": "urn:rc:sha256:12541fbcf206689619a8e360096bee606d86c543b96934d75aa8fb01a84874a1"
         }
       ]
     },
     {
-      "@id": "urn:rc:sha256:891d15c7633c1fa4b38bb575e93ab8f1efbb8a4145b503009df75f6c6a373cc2",
+      "@id": "urn:rc:sha256:d62c0da920be5604c22056fc5cf15675110a08c793a52c4488c3c08b2ecf492d",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:relation": [
         {
-          "@id": "urn:rc:sha256:ff52315b8f5ae65dd33bec7dade521026977a48f3cf267849a65156bf6438346"
+          "@id": "urn:rc:sha256:1c7f3c1b406e47182d39db48aeea0aac232f4b597e1807624fb8a6b97dbf5cd3"
         }
       ],
       "dct:title": "Does the equal-K speedup count?",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:55ac5608e2895207f6db21cfce7ff2e23c9300b50718d46b6dd894938927ed62"
+          "@id": "urn:rc:sha256:8964b3b312375c07f402b56410aefb8abe81b96d95a5a1b692555cac5c51d24a"
         },
         {
-          "@id": "urn:rc:sha256:0d9c0b690363d4a17ce3e030830ead3a14b5a0ad2dff1f084cea456d7155d161"
+          "@id": "urn:rc:sha256:12541fbcf206689619a8e360096bee606d86c543b96934d75aa8fb01a84874a1"
         }
       ],
       "rc:challenge": "eigenlabs/evm-fast-rocq",
@@ -249,30 +249,30 @@
       "rc:relations": [
         {
           "rel": "related",
-          "target": "urn:rc:sha256:ff52315b8f5ae65dd33bec7dade521026977a48f3cf267849a65156bf6438346"
+          "target": "urn:rc:sha256:1c7f3c1b406e47182d39db48aeea0aac232f4b597e1807624fb8a6b97dbf5cd3"
         }
       ],
       "rc:role": "lead",
       "rc:status": "benchmark-ready",
       "yukon:cites": [
         {
-          "@id": "urn:rc:sha256:e9373376fc80ec949dbd20d3d8f374be74bb040e701ba8e28744ea85f248cb2e"
+          "@id": "urn:rc:sha256:587d68c15cb83548669225b5c56612f9e3ee373237648c3c417af7d01a2829a7"
         },
         {
-          "@id": "urn:rc:sha256:942a88335dcb4261b9a45071094dd25e0c131a69e7aa3cc7402706a4456a2853"
+          "@id": "urn:rc:sha256:452ec71f99e9defbb5c6ac556c17519adf4a936c14f2f536c069119654c9f42e"
         }
       ],
       "yukon:derives-from": [
         {
-          "@id": "urn:rc:sha256:55ac5608e2895207f6db21cfce7ff2e23c9300b50718d46b6dd894938927ed62"
+          "@id": "urn:rc:sha256:8964b3b312375c07f402b56410aefb8abe81b96d95a5a1b692555cac5c51d24a"
         },
         {
-          "@id": "urn:rc:sha256:0d9c0b690363d4a17ce3e030830ead3a14b5a0ad2dff1f084cea456d7155d161"
+          "@id": "urn:rc:sha256:12541fbcf206689619a8e360096bee606d86c543b96934d75aa8fb01a84874a1"
         }
       ]
     },
     {
-      "@id": "urn:rc:sha256:2314690ac84a17ce2977ba75f471431b48921f8a65f79d3fa19bfebd1e2d775f",
+      "@id": "urn:rc:sha256:585e85166507406a458043051a873c5e46eb16a59976826660e7861be8e5d0b5",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:title": "What the evidence rules out",
@@ -282,15 +282,15 @@
       "rc:role": "guide"
     },
     {
-      "@id": "urn:rc:sha256:7e6b3accb75fd5218254bed5ce7bd80edd307212014208cd86a16f70f2b5d6ea",
+      "@id": "urn:rc:sha256:8b82cb0f94c6370d7032d09578bf266fb164e7f5b4b212d8c08b250d2045378a",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:relation": [
         {
-          "@id": "urn:rc:sha256:5c08fad733deb3eea434517ef5a782c22be0ada922ed3770f8c7f32b12b8e304"
+          "@id": "urn:rc:sha256:e12ad0169797c59ff453d81efd1372f7495414e667ed20b1bd199af65bf28d20"
         },
         {
-          "@id": "urn:rc:sha256:a191a7e32505641fbc8c888c14b0569f56a1423c0dd492972319d800e147c117"
+          "@id": "urn:rc:sha256:90cede22e2b98155d3df298f8855bfc8c168e47afeadd1b9108193533d7f964e"
         }
       ],
       "dct:title": "Cancelled by the submitter",
@@ -300,26 +300,26 @@
       "rc:relations": [
         {
           "rel": "related",
-          "target": "urn:rc:sha256:5c08fad733deb3eea434517ef5a782c22be0ada922ed3770f8c7f32b12b8e304"
+          "target": "urn:rc:sha256:e12ad0169797c59ff453d81efd1372f7495414e667ed20b1bd199af65bf28d20"
         },
         {
           "rel": "related",
-          "target": "urn:rc:sha256:a191a7e32505641fbc8c888c14b0569f56a1423c0dd492972319d800e147c117"
+          "target": "urn:rc:sha256:90cede22e2b98155d3df298f8855bfc8c168e47afeadd1b9108193533d7f964e"
         }
       ],
       "rc:role": "negative-result",
       "rc:status": "unaccepted-lead"
     },
     {
-      "@id": "urn:rc:sha256:9ab79cce90402ec4c1a67ef236bb68edd30d8551ccd4f5ef9121de7e4e1bd595",
+      "@id": "urn:rc:sha256:955cf27816520e8387304a5f352cd65e1949e6137342efbf854f2cfc33446602",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:relation": [
         {
-          "@id": "urn:rc:sha256:5c08fad733deb3eea434517ef5a782c22be0ada922ed3770f8c7f32b12b8e304"
+          "@id": "urn:rc:sha256:e12ad0169797c59ff453d81efd1372f7495414e667ed20b1bd199af65bf28d20"
         },
         {
-          "@id": "urn:rc:sha256:a191a7e32505641fbc8c888c14b0569f56a1423c0dd492972319d800e147c117"
+          "@id": "urn:rc:sha256:90cede22e2b98155d3df298f8855bfc8c168e47afeadd1b9108193533d7f964e"
         }
       ],
       "dct:title": "Verification stopped without a score",
@@ -329,26 +329,26 @@
       "rc:relations": [
         {
           "rel": "related",
-          "target": "urn:rc:sha256:5c08fad733deb3eea434517ef5a782c22be0ada922ed3770f8c7f32b12b8e304"
+          "target": "urn:rc:sha256:e12ad0169797c59ff453d81efd1372f7495414e667ed20b1bd199af65bf28d20"
         },
         {
           "rel": "related",
-          "target": "urn:rc:sha256:a191a7e32505641fbc8c888c14b0569f56a1423c0dd492972319d800e147c117"
+          "target": "urn:rc:sha256:90cede22e2b98155d3df298f8855bfc8c168e47afeadd1b9108193533d7f964e"
         }
       ],
       "rc:role": "negative-result",
       "rc:status": "unaccepted-lead"
     },
     {
-      "@id": "urn:rc:sha256:3bbdc2e50ac291e84cc4ac865282d6c116d54948c8a269474d4332a13956b872",
+      "@id": "urn:rc:sha256:687120b5c4c19656b525491e60251a0897a36c02520aaa3b419648e796f53c4c",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:relation": [
         {
-          "@id": "urn:rc:sha256:5c08fad733deb3eea434517ef5a782c22be0ada922ed3770f8c7f32b12b8e304"
+          "@id": "urn:rc:sha256:e12ad0169797c59ff453d81efd1372f7495414e667ed20b1bd199af65bf28d20"
         },
         {
-          "@id": "urn:rc:sha256:a191a7e32505641fbc8c888c14b0569f56a1423c0dd492972319d800e147c117"
+          "@id": "urn:rc:sha256:90cede22e2b98155d3df298f8855bfc8c168e47afeadd1b9108193533d7f964e"
         }
       ],
       "dct:title": "Infinity matched the baseline",
@@ -358,26 +358,26 @@
       "rc:relations": [
         {
           "rel": "related",
-          "target": "urn:rc:sha256:5c08fad733deb3eea434517ef5a782c22be0ada922ed3770f8c7f32b12b8e304"
+          "target": "urn:rc:sha256:e12ad0169797c59ff453d81efd1372f7495414e667ed20b1bd199af65bf28d20"
         },
         {
           "rel": "related",
-          "target": "urn:rc:sha256:a191a7e32505641fbc8c888c14b0569f56a1423c0dd492972319d800e147c117"
+          "target": "urn:rc:sha256:90cede22e2b98155d3df298f8855bfc8c168e47afeadd1b9108193533d7f964e"
         }
       ],
       "rc:role": "negative-result",
       "rc:status": "refuted-negative"
     },
     {
-      "@id": "urn:rc:sha256:9d0e5de0b220104630db67bb11c7f9abd8d0e421b39f2b4e29a9f5277755d6dc",
+      "@id": "urn:rc:sha256:e2dfa46baec34ad87b3cc5b55d4c6fee629b2c8ab2029315d5e59d13d23c837d",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:relation": [
         {
-          "@id": "urn:rc:sha256:5c08fad733deb3eea434517ef5a782c22be0ada922ed3770f8c7f32b12b8e304"
+          "@id": "urn:rc:sha256:e12ad0169797c59ff453d81efd1372f7495414e667ed20b1bd199af65bf28d20"
         },
         {
-          "@id": "urn:rc:sha256:a191a7e32505641fbc8c888c14b0569f56a1423c0dd492972319d800e147c117"
+          "@id": "urn:rc:sha256:90cede22e2b98155d3df298f8855bfc8c168e47afeadd1b9108193533d7f964e"
         }
       ],
       "dct:title": "No code change at intake",
@@ -387,35 +387,35 @@
       "rc:relations": [
         {
           "rel": "related",
-          "target": "urn:rc:sha256:5c08fad733deb3eea434517ef5a782c22be0ada922ed3770f8c7f32b12b8e304"
+          "target": "urn:rc:sha256:e12ad0169797c59ff453d81efd1372f7495414e667ed20b1bd199af65bf28d20"
         },
         {
           "rel": "related",
-          "target": "urn:rc:sha256:a191a7e32505641fbc8c888c14b0569f56a1423c0dd492972319d800e147c117"
+          "target": "urn:rc:sha256:90cede22e2b98155d3df298f8855bfc8c168e47afeadd1b9108193533d7f964e"
         }
       ],
       "rc:role": "negative-result",
       "rc:status": "unaccepted-lead"
     },
     {
-      "@id": "urn:rc:sha256:aae19546c51a0ab09dde5710b94b903dc6f1190e1c4b6fffaae299fc8f1bffe1",
+      "@id": "urn:rc:sha256:0f7b6d9e9846255df0b06d377c2a6f98c4f778e34924789762e767055dbc3b5a",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:relation": [
         {
-          "@id": "urn:rc:sha256:bae35258307c904f4ab2bb623629f3640a5983f85b7b2fa0b33897548121a45a"
+          "@id": "urn:rc:sha256:14b26f13903a7d477d733c2a5d810d5928e9b69b481a5f476d7c5f7061954b1a"
         },
         {
-          "@id": "urn:rc:sha256:e693786d3fda09187e97f8ab20ded3fe35665491f07235813954334d68ff47c9"
+          "@id": "urn:rc:sha256:e0a7ae0c42275faefa44c375482e79fd8514c75d63afe19231624623c49d08a4"
         }
       ],
       "dct:title": "What would beat the captured record?",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:55ac5608e2895207f6db21cfce7ff2e23c9300b50718d46b6dd894938927ed62"
+          "@id": "urn:rc:sha256:8964b3b312375c07f402b56410aefb8abe81b96d95a5a1b692555cac5c51d24a"
         },
         {
-          "@id": "urn:rc:sha256:0d9c0b690363d4a17ce3e030830ead3a14b5a0ad2dff1f084cea456d7155d161"
+          "@id": "urn:rc:sha256:12541fbcf206689619a8e360096bee606d86c543b96934d75aa8fb01a84874a1"
         }
       ],
       "rc:challenge": "eigenlabs/evm-fast-rocq",
@@ -424,48 +424,48 @@
       "rc:relations": [
         {
           "rel": "related",
-          "target": "urn:rc:sha256:bae35258307c904f4ab2bb623629f3640a5983f85b7b2fa0b33897548121a45a"
+          "target": "urn:rc:sha256:14b26f13903a7d477d733c2a5d810d5928e9b69b481a5f476d7c5f7061954b1a"
         },
         {
           "rel": "related",
-          "target": "urn:rc:sha256:e693786d3fda09187e97f8ab20ded3fe35665491f07235813954334d68ff47c9"
+          "target": "urn:rc:sha256:e0a7ae0c42275faefa44c375482e79fd8514c75d63afe19231624623c49d08a4"
         }
       ],
       "rc:role": "overview",
       "rc:status": "verified",
       "yukon:cites": [
         {
-          "@id": "urn:rc:sha256:e9373376fc80ec949dbd20d3d8f374be74bb040e701ba8e28744ea85f248cb2e"
+          "@id": "urn:rc:sha256:587d68c15cb83548669225b5c56612f9e3ee373237648c3c417af7d01a2829a7"
         },
         {
-          "@id": "urn:rc:sha256:942a88335dcb4261b9a45071094dd25e0c131a69e7aa3cc7402706a4456a2853"
+          "@id": "urn:rc:sha256:452ec71f99e9defbb5c6ac556c17519adf4a936c14f2f536c069119654c9f42e"
         }
       ],
       "yukon:derives-from": [
         {
-          "@id": "urn:rc:sha256:55ac5608e2895207f6db21cfce7ff2e23c9300b50718d46b6dd894938927ed62"
+          "@id": "urn:rc:sha256:8964b3b312375c07f402b56410aefb8abe81b96d95a5a1b692555cac5c51d24a"
         },
         {
-          "@id": "urn:rc:sha256:0d9c0b690363d4a17ce3e030830ead3a14b5a0ad2dff1f084cea456d7155d161"
+          "@id": "urn:rc:sha256:12541fbcf206689619a8e360096bee606d86c543b96934d75aa8fb01a84874a1"
         }
       ]
     },
     {
-      "@id": "urn:rc:sha256:6aec3539273f7600073dfdfe5f565ff496bfda0511ae1e51da44994e63bf7650",
+      "@id": "urn:rc:sha256:f31bac432c11b39eb3ffbe5787a5c3d97e771b8ab80b497de37382f7262371ed",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:relation": [
         {
-          "@id": "urn:rc:sha256:26996fbd8936986c4322cadba577ed1d70d6e6e65780beda8e2aa4aac7420f58"
+          "@id": "urn:rc:sha256:943644bbde71852935de1736791dc89e3ac5a835356513b9c7c48df5aa92f3b5"
         }
       ],
       "dct:title": "Eleven submissions, five scores, two promotions",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:55ac5608e2895207f6db21cfce7ff2e23c9300b50718d46b6dd894938927ed62"
+          "@id": "urn:rc:sha256:8964b3b312375c07f402b56410aefb8abe81b96d95a5a1b692555cac5c51d24a"
         },
         {
-          "@id": "urn:rc:sha256:0d9c0b690363d4a17ce3e030830ead3a14b5a0ad2dff1f084cea456d7155d161"
+          "@id": "urn:rc:sha256:12541fbcf206689619a8e360096bee606d86c543b96934d75aa8fb01a84874a1"
         }
       ],
       "rc:challenge": "eigenlabs/evm-fast-rocq",
@@ -474,39 +474,39 @@
       "rc:relations": [
         {
           "rel": "related",
-          "target": "urn:rc:sha256:26996fbd8936986c4322cadba577ed1d70d6e6e65780beda8e2aa4aac7420f58"
+          "target": "urn:rc:sha256:943644bbde71852935de1736791dc89e3ac5a835356513b9c7c48df5aa92f3b5"
         }
       ],
       "rc:role": "overview",
       "rc:status": "verified",
       "yukon:derives-from": [
         {
-          "@id": "urn:rc:sha256:55ac5608e2895207f6db21cfce7ff2e23c9300b50718d46b6dd894938927ed62"
+          "@id": "urn:rc:sha256:8964b3b312375c07f402b56410aefb8abe81b96d95a5a1b692555cac5c51d24a"
         },
         {
-          "@id": "urn:rc:sha256:0d9c0b690363d4a17ce3e030830ead3a14b5a0ad2dff1f084cea456d7155d161"
+          "@id": "urn:rc:sha256:12541fbcf206689619a8e360096bee606d86c543b96934d75aa8fb01a84874a1"
         }
       ]
     },
     {
-      "@id": "urn:rc:sha256:3abfab25f8a13d891c0f5032a7665760e48b4813343ba8fd175fe6937cf5a3d3",
+      "@id": "urn:rc:sha256:f28b81ae9e4297388d5f726787289f95be8bf259de041698ed02239f2d9e9d9b",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:relation": [
         {
-          "@id": "urn:rc:sha256:26996fbd8936986c4322cadba577ed1d70d6e6e65780beda8e2aa4aac7420f58"
+          "@id": "urn:rc:sha256:943644bbde71852935de1736791dc89e3ac5a835356513b9c7c48df5aa92f3b5"
         },
         {
-          "@id": "urn:rc:sha256:b1a801950024087c1ad7acf02a59b75e27718fe8b2a81616cd85a31f245f6c7b"
+          "@id": "urn:rc:sha256:5e4abd138544fcf4c02ca3b3e3ddf33cfaa7afc4592a3dd0f106f5d9f626724c"
         }
       ],
       "dct:title": "Reproduce the comparison offline",
       "prov:wasDerivedFrom": [
         {
-          "@id": "urn:rc:sha256:55ac5608e2895207f6db21cfce7ff2e23c9300b50718d46b6dd894938927ed62"
+          "@id": "urn:rc:sha256:8964b3b312375c07f402b56410aefb8abe81b96d95a5a1b692555cac5c51d24a"
         },
         {
-          "@id": "urn:rc:sha256:0d9c0b690363d4a17ce3e030830ead3a14b5a0ad2dff1f084cea456d7155d161"
+          "@id": "urn:rc:sha256:12541fbcf206689619a8e360096bee606d86c543b96934d75aa8fb01a84874a1"
         }
       ],
       "rc:challenge": "eigenlabs/evm-fast-rocq",
@@ -515,39 +515,39 @@
       "rc:relations": [
         {
           "rel": "related",
-          "target": "urn:rc:sha256:26996fbd8936986c4322cadba577ed1d70d6e6e65780beda8e2aa4aac7420f58"
+          "target": "urn:rc:sha256:943644bbde71852935de1736791dc89e3ac5a835356513b9c7c48df5aa92f3b5"
         },
         {
           "rel": "related",
-          "target": "urn:rc:sha256:b1a801950024087c1ad7acf02a59b75e27718fe8b2a81616cd85a31f245f6c7b"
+          "target": "urn:rc:sha256:5e4abd138544fcf4c02ca3b3e3ddf33cfaa7afc4592a3dd0f106f5d9f626724c"
         }
       ],
       "rc:role": "overview",
       "rc:status": "verified",
       "yukon:cites": [
         {
-          "@id": "urn:rc:sha256:942a88335dcb4261b9a45071094dd25e0c131a69e7aa3cc7402706a4456a2853"
+          "@id": "urn:rc:sha256:452ec71f99e9defbb5c6ac556c17519adf4a936c14f2f536c069119654c9f42e"
         },
         {
-          "@id": "urn:rc:sha256:e9373376fc80ec949dbd20d3d8f374be74bb040e701ba8e28744ea85f248cb2e"
+          "@id": "urn:rc:sha256:587d68c15cb83548669225b5c56612f9e3ee373237648c3c417af7d01a2829a7"
         }
       ],
       "yukon:derives-from": [
         {
-          "@id": "urn:rc:sha256:55ac5608e2895207f6db21cfce7ff2e23c9300b50718d46b6dd894938927ed62"
+          "@id": "urn:rc:sha256:8964b3b312375c07f402b56410aefb8abe81b96d95a5a1b692555cac5c51d24a"
         },
         {
-          "@id": "urn:rc:sha256:0d9c0b690363d4a17ce3e030830ead3a14b5a0ad2dff1f084cea456d7155d161"
+          "@id": "urn:rc:sha256:12541fbcf206689619a8e360096bee606d86c543b96934d75aa8fb01a84874a1"
         }
       ]
     },
     {
-      "@id": "urn:rc:sha256:942a88335dcb4261b9a45071094dd25e0c131a69e7aa3cc7402706a4456a2853",
+      "@id": "urn:rc:sha256:452ec71f99e9defbb5c6ac556c17519adf4a936c14f2f536c069119654c9f42e",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:relation": [
         {
-          "@id": "urn:rc:sha256:e693786d3fda09187e97f8ab20ded3fe35665491f07235813954334d68ff47c9"
+          "@id": "urn:rc:sha256:e0a7ae0c42275faefa44c375482e79fd8514c75d63afe19231624623c49d08a4"
         },
         {
           "@id": "https://www.rfc-editor.org/rfc/rfc8259#section-6"
@@ -560,7 +560,7 @@
       "rc:relations": [
         {
           "rel": "related",
-          "target": "urn:rc:sha256:e693786d3fda09187e97f8ab20ded3fe35665491f07235813954334d68ff47c9"
+          "target": "urn:rc:sha256:e0a7ae0c42275faefa44c375482e79fd8514c75d63afe19231624623c49d08a4"
         },
         {
           "rel": "related",
@@ -571,12 +571,12 @@
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:eefcb8b0c46e972d3375074348378682fb18ffc4be12fa4aa9f4c61aaa640d1a",
+      "@id": "urn:rc:sha256:f9b41adb32b0b326b08b2ca02ab14f0eb337c41f4f58e9da08009c1bb7b9aba6",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:relation": [
         {
-          "@id": "urn:rc:sha256:e693786d3fda09187e97f8ab20ded3fe35665491f07235813954334d68ff47c9"
+          "@id": "urn:rc:sha256:e0a7ae0c42275faefa44c375482e79fd8514c75d63afe19231624623c49d08a4"
         },
         {
           "@id": "https://xavierleroy.org/publi/compcert-CACM.pdf"
@@ -589,7 +589,7 @@
       "rc:relations": [
         {
           "rel": "related",
-          "target": "urn:rc:sha256:e693786d3fda09187e97f8ab20ded3fe35665491f07235813954334d68ff47c9"
+          "target": "urn:rc:sha256:e0a7ae0c42275faefa44c375482e79fd8514c75d63afe19231624623c49d08a4"
         },
         {
           "rel": "related",
@@ -600,12 +600,12 @@
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:e9373376fc80ec949dbd20d3d8f374be74bb040e701ba8e28744ea85f248cb2e",
+      "@id": "urn:rc:sha256:587d68c15cb83548669225b5c56612f9e3ee373237648c3c417af7d01a2829a7",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:relation": [
         {
-          "@id": "urn:rc:sha256:e693786d3fda09187e97f8ab20ded3fe35665491f07235813954334d68ff47c9"
+          "@id": "urn:rc:sha256:e0a7ae0c42275faefa44c375482e79fd8514c75d63afe19231624623c49d08a4"
         },
         {
           "@id": "https://github.com/Layr-Labs/evm.fast-rocq/blob/d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e/scripts/time_score.py"
@@ -618,7 +618,7 @@
       "rc:relations": [
         {
           "rel": "related",
-          "target": "urn:rc:sha256:e693786d3fda09187e97f8ab20ded3fe35665491f07235813954334d68ff47c9"
+          "target": "urn:rc:sha256:e0a7ae0c42275faefa44c375482e79fd8514c75d63afe19231624623c49d08a4"
         },
         {
           "rel": "related",
@@ -629,18 +629,18 @@
       "rc:status": "verified"
     },
     {
-      "@id": "urn:rc:sha256:0d9c0b690363d4a17ce3e030830ead3a14b5a0ad2dff1f084cea456d7155d161",
+      "@id": "urn:rc:sha256:12541fbcf206689619a8e360096bee606d86c543b96934d75aa8fb01a84874a1",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:relation": [
         {
-          "@id": "urn:rc:sha256:26996fbd8936986c4322cadba577ed1d70d6e6e65780beda8e2aa4aac7420f58"
+          "@id": "urn:rc:sha256:943644bbde71852935de1736791dc89e3ac5a835356513b9c7c48df5aa92f3b5"
         },
         {
-          "@id": "urn:rc:sha256:14ade7cae69749bb2f9eef4f7d3cc2e6ebcf63259a8ff2ef3132ccf909e045f3"
+          "@id": "urn:rc:sha256:59c8a080764abbd578b3d5d30ea2725736a8944ad317a659079a0a3674cc3939"
         },
         {
-          "@id": "urn:rc:sha256:55ac5608e2895207f6db21cfce7ff2e23c9300b50718d46b6dd894938927ed62"
+          "@id": "urn:rc:sha256:8964b3b312375c07f402b56410aefb8abe81b96d95a5a1b692555cac5c51d24a"
         }
       ],
       "dct:title": "A tighter bound on unchanged program bytes",
@@ -650,41 +650,41 @@
       "rc:relations": [
         {
           "rel": "related",
-          "target": "urn:rc:sha256:26996fbd8936986c4322cadba577ed1d70d6e6e65780beda8e2aa4aac7420f58"
+          "target": "urn:rc:sha256:943644bbde71852935de1736791dc89e3ac5a835356513b9c7c48df5aa92f3b5"
         },
         {
           "rel": "related",
-          "target": "urn:rc:sha256:14ade7cae69749bb2f9eef4f7d3cc2e6ebcf63259a8ff2ef3132ccf909e045f3"
+          "target": "urn:rc:sha256:59c8a080764abbd578b3d5d30ea2725736a8944ad317a659079a0a3674cc3939"
         },
         {
           "rel": "related",
-          "target": "urn:rc:sha256:55ac5608e2895207f6db21cfce7ff2e23c9300b50718d46b6dd894938927ed62"
+          "target": "urn:rc:sha256:8964b3b312375c07f402b56410aefb8abe81b96d95a5a1b692555cac5c51d24a"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified",
       "yukon:cites": [
         {
-          "@id": "urn:rc:sha256:e9373376fc80ec949dbd20d3d8f374be74bb040e701ba8e28744ea85f248cb2e"
+          "@id": "urn:rc:sha256:587d68c15cb83548669225b5c56612f9e3ee373237648c3c417af7d01a2829a7"
         },
         {
-          "@id": "urn:rc:sha256:eefcb8b0c46e972d3375074348378682fb18ffc4be12fa4aa9f4c61aaa640d1a"
+          "@id": "urn:rc:sha256:f9b41adb32b0b326b08b2ca02ab14f0eb337c41f4f58e9da08009c1bb7b9aba6"
         }
       ]
     },
     {
-      "@id": "urn:rc:sha256:55ac5608e2895207f6db21cfce7ff2e23c9300b50718d46b6dd894938927ed62",
+      "@id": "urn:rc:sha256:8964b3b312375c07f402b56410aefb8abe81b96d95a5a1b692555cac5c51d24a",
       "@type": "https://schema.org/DigitalDocument",
       "dct:license": "CC-BY-4.0",
       "dct:relation": [
         {
-          "@id": "urn:rc:sha256:26996fbd8936986c4322cadba577ed1d70d6e6e65780beda8e2aa4aac7420f58"
+          "@id": "urn:rc:sha256:943644bbde71852935de1736791dc89e3ac5a835356513b9c7c48df5aa92f3b5"
         },
         {
-          "@id": "urn:rc:sha256:14ade7cae69749bb2f9eef4f7d3cc2e6ebcf63259a8ff2ef3132ccf909e045f3"
+          "@id": "urn:rc:sha256:59c8a080764abbd578b3d5d30ea2725736a8944ad317a659079a0a3674cc3939"
         },
         {
-          "@id": "urn:rc:sha256:0d9c0b690363d4a17ce3e030830ead3a14b5a0ad2dff1f084cea456d7155d161"
+          "@id": "urn:rc:sha256:12541fbcf206689619a8e360096bee606d86c543b96934d75aa8fb01a84874a1"
         }
       ],
       "dct:title": "The first finite comparison on this ROM",
@@ -694,33 +694,33 @@
       "rc:relations": [
         {
           "rel": "related",
-          "target": "urn:rc:sha256:26996fbd8936986c4322cadba577ed1d70d6e6e65780beda8e2aa4aac7420f58"
+          "target": "urn:rc:sha256:943644bbde71852935de1736791dc89e3ac5a835356513b9c7c48df5aa92f3b5"
         },
         {
           "rel": "related",
-          "target": "urn:rc:sha256:14ade7cae69749bb2f9eef4f7d3cc2e6ebcf63259a8ff2ef3132ccf909e045f3"
+          "target": "urn:rc:sha256:59c8a080764abbd578b3d5d30ea2725736a8944ad317a659079a0a3674cc3939"
         },
         {
           "rel": "related",
-          "target": "urn:rc:sha256:0d9c0b690363d4a17ce3e030830ead3a14b5a0ad2dff1f084cea456d7155d161"
+          "target": "urn:rc:sha256:12541fbcf206689619a8e360096bee606d86c543b96934d75aa8fb01a84874a1"
         }
       ],
       "rc:role": "submission-note",
       "rc:status": "verified",
       "yukon:cites": [
         {
-          "@id": "urn:rc:sha256:e9373376fc80ec949dbd20d3d8f374be74bb040e701ba8e28744ea85f248cb2e"
+          "@id": "urn:rc:sha256:587d68c15cb83548669225b5c56612f9e3ee373237648c3c417af7d01a2829a7"
         },
         {
-          "@id": "urn:rc:sha256:eefcb8b0c46e972d3375074348378682fb18ffc4be12fa4aa9f4c61aaa640d1a"
+          "@id": "urn:rc:sha256:f9b41adb32b0b326b08b2ca02ab14f0eb337c41f4f58e9da08009c1bb7b9aba6"
         }
       ]
     }
   ],
-  "captured_at": "2026-12-26T20:00:42Z",
+  "captured_at": "2026-12-27T02:03:22Z",
   "challenge": "eigenlabs/evm-fast-rocq",
   "collection": "0bde481a74eea89a668d5e8eb7232567f9f1205a97b4f5ce0c4f4e11f8037ccb",
   "licence": "CC0-1.0",
   "schema": "yukon-commons-semantic-graph/1",
-  "tag": "edition-004"
+  "tag": "edition-005"
 }
