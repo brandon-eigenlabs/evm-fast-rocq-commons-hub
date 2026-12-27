@@ -14,7 +14,7 @@ relations:
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-27T02:00:00Z** · Statuses read through **2026-12-27T02:03:22.901471Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-27T08:00:00Z** · Statuses read through **2026-12-27T08:00:43.040205Z**. Later arrivals belong to the next review.
 
 **unaccepted-lead** · failed at the Benchmark step with no official score or promotion.
 

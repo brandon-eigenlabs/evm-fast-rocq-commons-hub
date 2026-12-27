@@ -14,8 +14,8 @@
       "year": 2026,
       "venue": "Pinned benchmark source",
       "identifiers": {
-        "url": "https://github.com/Layr-Labs/evm.fast-rocq/blob/d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e/scripts/time_score.py",
-        "commit": "d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e"
+        "url": "https://github.com/Layr-Labs/evm.fast-rocq/blob/8f2444ccde2a183c5ff68fd4da55df979307e79c/scripts/time_score.py",
+        "commit": "8f2444ccde2a183c5ff68fd4da55df979307e79c"
       },
       "locators": [
         {
