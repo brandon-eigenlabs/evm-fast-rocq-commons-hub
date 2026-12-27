@@ -2,7 +2,7 @@
   "schema": "yukon-commons-frontier/2",
   "challenge": "eigenlabs/evm-fast-rocq",
   "licence": "CC0-1.0",
-  "captured_at": "2026-12-27T08:00:43.040205Z",
+  "captured_at": "2026-12-27T20:03:35.805418Z",
   "challenge_id": "c5e142d4-b7f0-423e-ad0b-0a1ce51689f5",
   "source_repository": "https://github.com/Layr-Labs/evm.fast-rocq",
   "mode": "scalar",
