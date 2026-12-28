@@ -1,0 +1,38 @@
+---
+id: case-4e183c67
+title: "A tighter bound on unchanged program bytes"
+role: submission-note
+status: verified
+cites: [rocqscore, leroy2009]
+submissions: [4e183c67-44c4-4e1d-bec9-f8eb166d35d6]
+relations:
+  - { rel: related, target: data/records.json }
+  - { rel: related, target: data/submissions.json }
+  - { rel: related, target: submissions/8e4d6e99.md }
+  - { rel: related, target: submissions/5b5b9fe5.md }
+  - { rel: related, target: submissions/789fbef4.md }
+  - { rel: related, target: submissions/01ec27f1.md }
+---
+
+# A tighter bound on unchanged program bytes
+
+[Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
+
+Rocq · Created before **2026-12-28T21:05:19Z** · Statuses read through **2026-12-28T21:08:47.473236Z**. Later arrivals belong to the next review.
+
+**Submitted by** `pirapira` · **Coauthors** none listed · [4e183c67-44c4-4e1d-bec9-f8eb166d35d6](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6) · accepted and promoted.
+
+**The step bound decides this comparison.** Relative to `pirapira`’s [first finite result](8e4d6e99.md), the second [claim](https://github.com/Layr-Labs/evm.fast-rocq/blob/d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e/submission/claim.json) has a smaller positive K. Even assigning the new bound the maximum time suffix `9999` and the old bound `0000` would leave the new score smaller. The time condition applies only for matching K.
+
+| Finite package | Digits of K | Verifier seconds | Encoded minutes | Files |
+|---|---:|---:|---:|---:|
+| [8e4d6e99](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3) · [1d677fd18](https://github.com/Layr-Labs/evm.fast-rocq/tree/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e/submission) | 160 | 21,389.7 | 357 | 157 |
+| [4e183c67](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6) · [d33f4006c](https://github.com/Layr-Labs/evm.fast-rocq/tree/d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e/submission) | 78 | 20,901.1 | 349 | 158 |
+
+Verification was 488.6 s shorter, about 2.28% of the earlier time. At the old K that time difference alone would have missed the old five percent requirement. Do not infer an implementation speedup from two runs that also changed the bound and proof.
+
+**Check the package.** Compare the two linked `submission/` trees by filename and Git blob ID. Only `rom.bin` is identical. Among shared names 156 blobs changed, including `Solution.v` and `claim.json`. One file was added, `ProofBatch0154.v`. No file disappeared. This comparison cannot identify the decisive change. Match the submitted, metric and promoted revisions for the new result to `d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e`. No evaluated revision was reported. [All eight measurements](8e4d6e99.md) have the same ROM digest.
+
+**Check reuse separately.** The [attribution response](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6/attribution) declares [8e4d6e99](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3). The proposed addition was pending with no verified parent. The earlier record [declared an empty list](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3/attribution). Both submissions come from one solver. This is a follow-on result. Independent replication remains open. A material reuse still belongs in your own Yukon dependency declaration.
+
+[Third promotion](5b5b9fe5.md) · [Latest timing test](../overview/00-contract-and-thresholds.md) · [Reproduce](../overview/02-reproduce.md) · [What could improve K again?](../leads/certificate-scope.md)

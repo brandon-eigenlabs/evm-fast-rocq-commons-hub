@@ -1,0 +1,25 @@
+@misc{rocqscore,
+  title = {{EVM.fast Rocq scoring implementation}},
+  author = {Layr-Labs},
+  year = {2026},
+  howpublished = {Pinned benchmark source},
+  url = {https://github.com/Layr-Labs/evm.fast-rocq/blob/5a57cd33d455bd8b60c888e106adcc2fcaa042f4/scripts/time_score.py}
+}
+
+@misc{json8259,
+  title = {{The JavaScript Object Notation (JSON) Data Interchange Format}},
+  author = {Tim Bray},
+  year = {2017},
+  howpublished = {RFC 8259},
+  url = {https://www.rfc-editor.org/rfc/rfc8259#section-6},
+  doi = {10.17487/RFC8259}
+}
+
+@misc{leroy2009,
+  title = {{Formal verification of a realistic compiler}},
+  author = {Xavier Leroy},
+  year = {2009},
+  howpublished = {Communications of the ACM 52(7), 107–115},
+  url = {https://xavierleroy.org/publi/compcert-CACM.pdf},
+  doi = {10.1145/1538788.1538814}
+}
