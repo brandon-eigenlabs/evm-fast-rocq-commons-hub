@@ -4,7 +4,7 @@ title: "What would establish a further reduction in K?"
 role: lead
 status: proof-obligation
 cites: [leroy2009, rocqscore]
-submissions: [8e4d6e99-0760-4ccc-8817-c3430f6da9d3, 4e183c67-44c4-4e1d-bec9-f8eb166d35d6, 5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893]
+submissions: [8e4d6e99-0760-4ccc-8817-c3430f6da9d3, 4e183c67-44c4-4e1d-bec9-f8eb166d35d6, 5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893, 789fbef4-0f88-48ed-89a0-67d11b5c8758, 01ec27f1-2c95-438c-89c8-ea5b07104863]
 relations:
   - { rel: related, target: data/leads.json }
 ---
@@ -13,15 +13,15 @@ relations:
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-27T20:00:00Z** · Statuses read through **2026-12-27T20:03:35.805418Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-28T21:05:19Z** · Statuses read through **2026-12-28T21:08:47.473236Z**. Later arrivals belong to the next review.
 
-**proof-obligation** · Three finite bounds now exist for the same ROM. A further reduction needs an explicit statement of the new obligation under the same assumptions.
+**proof-obligation** · Five finite bounds now exist for the same ROM. A further reduction needs an explicit statement of the new obligation under the same assumptions.
 
 ## Try this
 
-Compare the three accepted claims, the certificate type and the earlier infinity packages. Write the exact proposition that would need to change and name every unchanged program and model assumption. Separate a proof about check time from one about guest steps.
+Compare the five accepted claims, the certificate type and the earlier infinity packages. Write the exact proposition that would need to change and name every unchanged program and model assumption. Separate a proof about check time from one about guest steps.
 
-[Certificate requirements](https://github.com/Layr-Labs/evm.fast-rocq/blob/8f2444ccde2a183c5ff68fd4da55df979307e79c/docs/SUBMISSIONS.md#L14-L48) and [scope limits](https://github.com/Layr-Labs/evm.fast-rocq/blob/8f2444ccde2a183c5ff68fd4da55df979307e79c/docs/SUBMISSIONS.md#L207-L218) delimit the test. Check the source identity before drawing any conclusion from verifier duration. [Background on proof scope](../papers/leroy2009.md).
+[Certificate requirements](https://github.com/Layr-Labs/evm.fast-rocq/blob/5a57cd33d455bd8b60c888e106adcc2fcaa042f4/docs/SUBMISSIONS.md#L14-L48) and [scope limits](https://github.com/Layr-Labs/evm.fast-rocq/blob/5a57cd33d455bd8b60c888e106adcc2fcaa042f4/docs/SUBMISSIONS.md#L207-L218) delimit the test. Check the source identity before drawing any conclusion from verifier duration. [Background on proof scope](../papers/leroy2009.md).
 
 **Budget and evidence** · Start with a 30-minute source comparison. A new claim requires the complete fixed certificate and an official verdict under the same track rules.
 
@@ -29,6 +29,6 @@ Compare the three accepted claims, the certificate type and the earlier infinity
 
 ## What would change the recommendation
 
-The three finite results leave open whether a still smaller K is attainable. The number of helper modules cannot identify the cause. Revisit with a precise tighter claim or a newly released measured package.
+The five finite results leave open whether a still smaller K is attainable. The number of helper modules cannot identify the cause. Revisit with a precise tighter claim or a newly released measured package.
 
-[Starting case](../submissions/5b5b9fe5.md) · [All leads](../data/leads.json) · [Report a finding](../COMMONS.md#contribute-back)
+[Starting case](../submissions/01ec27f1.md) · [All leads](../data/leads.json) · [Report a finding](../COMMONS.md#contribute-back)

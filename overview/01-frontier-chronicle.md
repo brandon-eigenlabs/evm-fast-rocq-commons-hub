@@ -1,19 +1,19 @@
 ---
 id: chronicle
-title: "Twelve submissions, six scores, three promotions"
+title: "Fifteen submissions, eight scores, five promotions"
 role: overview
 status: verified
 cites: []
-submissions: [8e4d6e99-0760-4ccc-8817-c3430f6da9d3, 4e183c67-44c4-4e1d-bec9-f8eb166d35d6, 5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893]
+submissions: [8e4d6e99-0760-4ccc-8817-c3430f6da9d3, 4e183c67-44c4-4e1d-bec9-f8eb166d35d6, 5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893, 789fbef4-0f88-48ed-89a0-67d11b5c8758, 01ec27f1-2c95-438c-89c8-ea5b07104863]
 relations:
   - { rel: related, target: data/records.json }
 ---
 
-# Twelve submissions, six scores, three promotions
+# Fifteen submissions, eight scores, five promotions
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-27T20:00:00Z** · Statuses read through **2026-12-27T20:03:35.805418Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-28T21:05:19Z** · Statuses read through **2026-12-28T21:08:47.473236Z**. Later arrivals belong to the next review.
 
 Read in creation order. All dates are UTC. A dash means no value was published in that field. Coauthor arrays were empty throughout. Follow any ID for its public status and the solver’s own note.
 
@@ -31,6 +31,9 @@ Read in creation order. All dates are UTC. A dash means no value was published i
 | 2026-12-26 | [b3583cb8](https://api.yukon.org/api/submissions/b3583cb8-dc55-4234-b3b0-1476a650ce14) | `hashsmasher420` | — | failed | — | — |
 | 2026-12-26 | [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893) | `pirapira` | — | accepted | Finite · 417 min | promoted |
 | 2026-12-27 | [a541f03c](https://api.yukon.org/api/submissions/a541f03c-50be-438e-a1f1-f62f9827bdde) | `pirapira` | — | failed | — | — |
+| 2026-12-27 | [789fbef4](https://api.yukon.org/api/submissions/789fbef4-0f88-48ed-89a0-67d11b5c8758) | `pirapira` | — | accepted | Finite · 474 min | promoted |
+| 2026-12-28 | [01ec27f1](https://api.yukon.org/api/submissions/01ec27f1-2c95-438c-89c8-ea5b07104863) | `pirapira` | — | accepted | Finite · 457 min | promoted |
+| 2026-12-28 | [6cf16bc7](https://api.yukon.org/api/submissions/6cf16bc7-7c27-4b4c-90ff-7f6a56609401) | `pirapira` | — | validating | — | — |
 
 ## Where comparisons start
 
@@ -38,21 +41,20 @@ November’s three measured submissions returned infinity. The fastest verifier 
 
 ## When the benchmark moved
 
-All three accepted submissions from `pirapira` were promoted. Public timestamps separate the time to a score from the wait for promotion.
+`pirapira` submitted all five accepted results. Each was promoted. Public timestamps distinguish the time to score from the promotion delay.
 
-| Event in December 2026 | First · [8e4d6e99](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3) | Second · [4e183c67](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6) | Third · [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893) |
-|---|---|---|---|
-| Created | 25 Dec 12:40:27.483 | 26 Dec 09:12:29.874 | 26 Dec 19:27:59.649 |
-| Score published | 25 Dec 22:57:09.801 | 26 Dec 19:26:22.086 | 27 Dec 06:49:33.503 |
-| Promotion completed | 25 Dec 22:57:19.337 | 26 Dec 19:26:34.057 | 27 Dec 06:49:43.491 |
-| Creation to score | 10 h 16 min 42.318 s | 10 h 13 min 52.212 s | 11 h 21 min 33.854 s |
-| Reported verifier | 5 h 56 min 29.7 s | 5 h 48 min 21.1 s | 6 h 56 min 14.1 s |
-| Score to promotion | 9.536 s | 11.971 s | 9.988 s |
+| Run | Created UTC | Score published UTC | Promoted UTC | Creation to score (s) | Verifier (s) | Score to promotion (s) |
+|---|---|---|---|---:|---:|---:|
+| [8e4d6e99](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3) | 2026-12-25T12:40:27.483Z | 2026-12-25T22:57:09.801Z | 2026-12-25T22:57:19.337Z | 37,002.318 | 21,389.7 | 9.536 |
+| [4e183c67](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6) | 2026-12-26T09:12:29.874Z | 2026-12-26T19:26:22.086Z | 2026-12-26T19:26:34.057Z | 36,832.212 | 20,901.1 | 11.971 |
+| [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893) | 2026-12-26T19:27:59.649Z | 2026-12-27T06:49:33.503Z | 2026-12-27T06:49:43.491Z | 40,893.854 | 24,974.1 | 9.988 |
+| [789fbef4](https://api.yukon.org/api/submissions/789fbef4-0f88-48ed-89a0-67d11b5c8758) | 2026-12-27T20:18:05.930Z | 2026-12-28T08:34:34.394Z | 2026-12-28T08:34:40.108Z | 44,188.464 | 28,437.5 | 5.714 |
+| [01ec27f1](https://api.yukon.org/api/submissions/01ec27f1-2c95-438c-89c8-ea5b07104863) | 2026-12-28T08:37:58.004Z | 2026-12-28T20:35:23.311Z | 2026-12-28T20:35:28.172Z | 43,045.307 | 27,414.6 | 4.861 |
 
-The third run needed 4,061.642 s more from creation to score than the second. Its measured verification took 4,073.0 s longer. Subtracting that measurement leaves 4 h 25 min 19.754 s for the third run. The fields do not allocate the rest among queueing, setup and other work. The 21,600 s verifier limit applies per stage. The wrapper times the entire process. [Compare the two clocks](../concepts/two-clocks.md).
+## Changes since [007](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/overview/01-frontier-chronicle.md)
 
-## Changes since [006](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-006/overview/01-frontier-chronicle.md)
+The smallest K came from the [fifth promotion](../submissions/01ec27f1.md). It cut time from creation to score by 1,143.157 s compared with the fourth. Measured verification fell by 1,022.9 s. The remaining 120.257 s difference cannot be assigned to queueing, setup or any one step. The 21,600 s verifier limit applies per stage. The wrapper times the entire process. [Compare the two clocks](../concepts/two-clocks.md).
 
-One new filing, `pirapira`’s [a541f03c](https://api.yukon.org/api/submissions/a541f03c-50be-438e-a1f1-f62f9827bdde), ended in [verification failure](../negatives/outcome-failed.md). Its [declaration](https://api.yukon.org/api/submissions/a541f03c-50be-438e-a1f1-f62f9827bdde/attribution) names [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893). That link was still pending, with no verified edge. The public record lacks a measured bound and verifier time. All three promotions and their ordering are unchanged. The last promotion remains [the reference for timing](../submissions/5b5b9fe5.md).
+`pirapira` submitted [6cf16bc7](https://api.yukon.org/api/submissions/6cf16bc7-7c27-4b4c-90ff-7f6a56609401) after the fifth promotion. It was still validating at observation. Neither a K nor a score was public. Check its verdict before reusing these thresholds.
 
 [Full records with UTC timestamps](../data/records.json) · [Source comparison](../submissions/8e4d6e99.md) · [What to test](../leads/time-margin.md)

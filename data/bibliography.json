@@ -2,7 +2,7 @@
   "schema": "yukon-commons-bibliography/1",
   "challenge": "eigenlabs/evm-fast-rocq",
   "licence": "CC0-1.0",
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "rights_notice": "CC0 1.0 covers the normalized Hub data. Code, notes, papers and other contributions retain their authors’ terms.",
   "entries": [
     {
@@ -14,8 +14,8 @@
       "year": 2026,
       "venue": "Pinned benchmark source",
       "identifiers": {
-        "url": "https://github.com/Layr-Labs/evm.fast-rocq/blob/8f2444ccde2a183c5ff68fd4da55df979307e79c/scripts/time_score.py",
-        "commit": "8f2444ccde2a183c5ff68fd4da55df979307e79c"
+        "url": "https://github.com/Layr-Labs/evm.fast-rocq/blob/5a57cd33d455bd8b60c888e106adcc2fcaa042f4/scripts/time_score.py",
+        "commit": "5a57cd33d455bd8b60c888e106adcc2fcaa042f4"
       },
       "locators": [
         {
@@ -29,7 +29,7 @@
       ],
       "relevance": "Model the decision using unrounded K, reported seconds, the finishing record and a strict integer comparison.",
       "limitations": "The source shows the rule at this pin. It does not reveal a historical record lookup or an independently verified evaluator hash.",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-28"
     },
     {
       "id": "json8259",
@@ -54,8 +54,8 @@
         "two-clocks"
       ],
       "relevance": "Keep the decimal string through parsing and transport. Convert to an arbitrary-precision integer at the comparison. At this score, floats can hide a difference of one step.",
-      "limitations": "This interoperability guidance does not define Yukon’s scoring contract. The exact field, not a reprinted float, supplies the digits.",
-      "verified_at": "2026-12-27"
+      "limitations": "This interoperability guidance does not define Yukon’s scoring contract. The exact field supplies the digits.",
+      "verified_at": "2026-12-28"
     },
     {
       "id": "leroy2009",
@@ -81,7 +81,7 @@
       ],
       "relevance": "For a fixed ROM, name the certificate proposition and assumptions before inferring what a changed proof establishes.",
       "limitations": "The paper studies CompCert, Clight and PowerPC. It supplies neither a proof for this guest nor a quantitative K or a cross-assistant correspondence.",
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-28"
     }
   ]
 }

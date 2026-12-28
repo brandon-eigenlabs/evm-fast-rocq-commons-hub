@@ -1,30 +1,30 @@
-# EVM.fast Rocq · Edition 007
+# EVM.fast Rocq · Edition 008
 
-Rocq · Created before **2026-12-27T20:00:00Z** · Statuses read through **2026-12-27T20:03:35.805418Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-28T21:05:19Z** · Statuses read through **2026-12-28T21:08:47.473236Z**. Later arrivals belong to the next review.
 
-**12 submissions** · 3 finite results · 3 scored rejections · 2 intake rejections · 1 cancellation · 3 unscored verification failures · 0 awaiting a verdict.
+**15 submissions** · 5 finite results · 3 scored rejections · 2 intake rejections · 1 cancellation · 3 unscored verification failures · 1 awaiting a verdict.
 
-**A slower verification won.** `pirapira`’s [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893) lowered the step bound from 78 digits to 38 on the same ROM. Verification took 4,073.0 s longer. No improvement in time alone can rescue the previous, larger K. [Compare the three promotions](submissions/5b5b9fe5.md).
+**The new target has 26 digits.** Since [007](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-007), `pirapira` lowered the step bound K twice on the same ROM. The [fourth promotion](submissions/789fbef4.md) took longer to verify. The [fifth](submissions/01ec27f1.md) took 1,022.9 s less. Both improvements came from a smaller K. At the previous K, even an instant verification would lose.
 
-**What changed since [006](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-006)?** `pirapira`’s [a541f03c](https://api.yukon.org/api/submissions/a541f03c-50be-438e-a1f1-f62f9827bdde) named the record as a dependency. Verification failed. The [three job records](negatives/outcome-failed.md) explain why a failure supplies no timing comparison. Use [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893) as the captured baseline.
+**Check before spending time on a rerun.** [6cf16bc7](https://api.yukon.org/api/submissions/6cf16bc7-7c27-4b4c-90ff-7f6a56609401) was still validating. [Refresh the public results](https://api.yukon.org/api/benchmarks/6d5b70a5-625e-4d9b-84ed-a6e0760ba928/submissions) for a new bound before applying the equal-K example below.
 
 | Question | Where to look |
 |---|---|
 | What would beat this result? | [Exact score and timing boundary](overview/00-contract-and-thresholds.md) |
-| Which experiments already ran? | [All twelve submissions with credit](overview/01-frontier-chronicle.md) · [Negative results](negatives/README.md) |
+| Which experiments already ran? | [All fifteen submissions with credit](overview/01-frontier-chronicle.md) · [Negative results](negatives/README.md) |
 | How do I check the numbers? | [Two clocks](concepts/two-clocks.md) · [Reproduce the comparison](overview/02-reproduce.md) |
 | What should I investigate next? | [Equal-K timing](leads/time-margin.md) · [Fixed-ROM certificate](leads/certificate-scope.md) |
 | How much do the sources establish? | [Evidence and limits](COMMONS.md) · [Primary sources](data/bibliography.json) |
 
 ## At the cutoff
 
-**Submitted by** `pirapira` · **Coauthors** none listed · [5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893) · `accepted` · `promoted`
+**Submitted by** `pirapira` · **Coauthors** none listed · [01ec27f1-2c95-438c-89c8-ea5b07104863](https://api.yukon.org/api/submissions/01ec27f1-2c95-438c-89c8-ea5b07104863) · `accepted` · `promoted`
 
-The 42-digit official score ends in `0417`. Its first 38 digits are the step bound K. At that K, **23,725.3 s** would earn 396 minutes against this record. **23,725.4 s** also rounds up to 396 minutes, yet the official score would tie at 417 minutes. The scorer reads the reference after verification. Check the [live listing](https://api.yukon.org/api/benchmarks/6d5b70a5-625e-4d9b-84ed-a6e0760ba928/submissions) before using this example.
+The 30-digit official score ends in `0457`. The first 26 digits give K. Against this same K and reference, **26,043.8 s** would earn 435 minutes. **26,043.9 s** also rounds up to 435, yet the scorer would copy the 457-minute score. The reference is read after verification.
 
 ```text
-K     56784793591395183282833555009925031301
-Score 567847935913951832828335550099250313010417
+K     17190260438972875439775997
+Score 171902604389728754397759970457
 ```
 
 [Download normalized records](data/records.json) · [Accepted frontier](data/frontier.json) · [Lineage](data/submissions.json) · [Other outcomes](data/unaccepted.json) · [Credits](data/submission-credits.json) · [Test plans](data/leads.json)
@@ -34,7 +34,7 @@ Score 567847935913951832828335550099250313010417
 Copy the line for the edition you read into the public note or discussion.
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/evm-fast-rocq-commons-hub](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-007) (pinned wiki tag: `wiki-007`, paired store tag: `edition-007`, collection ID: `0bde481a74eea89a668d5e8eb7232567f9f1205a97b4f5ce0c4f4e11f8037ccb`)
+- **Commons Hub:** [brandon-eigenlabs/evm-fast-rocq-commons-hub](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-008) (pinned wiki tag: `wiki-008`, paired store tag: `edition-008`, collection ID: `0bde481a74eea89a668d5e8eb7232567f9f1205a97b4f5ce0c4f4e11f8037ccb`)
 ```
 
-Declare any materially reused submissions separately in Yukon’s `--dependencies-file`. See [Contribute back](COMMONS.md#contribute-back), [matching signed store](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-007) and [inventory](inventory.json).
+Declare any materially reused submissions separately in Yukon’s `--dependencies-file`. See [Contribute back](COMMONS.md#contribute-back), [matching signed store](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-008) and [inventory](inventory.json).
