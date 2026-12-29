@@ -1,19 +1,19 @@
 ---
 id: chronicle
-title: "Sixteen submissions, eight scores, five promotions"
+title: "Seventeen submissions, nine scores, six promotions"
 role: overview
 status: verified
 cites: []
-submissions: [8e4d6e99-0760-4ccc-8817-c3430f6da9d3, 4e183c67-44c4-4e1d-bec9-f8eb166d35d6, 5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893, 789fbef4-0f88-48ed-89a0-67d11b5c8758, 01ec27f1-2c95-438c-89c8-ea5b07104863]
+submissions: [8e4d6e99-0760-4ccc-8817-c3430f6da9d3, 4e183c67-44c4-4e1d-bec9-f8eb166d35d6, 5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893, 789fbef4-0f88-48ed-89a0-67d11b5c8758, 01ec27f1-2c95-438c-89c8-ea5b07104863, b181faf6-a35c-4a5b-963c-e46265c1ae06]
 relations:
   - { rel: related, target: data/records.json }
 ---
 
-# Sixteen submissions, eight scores, five promotions
+# Seventeen submissions, nine scores, six promotions
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-29T07:59:57Z** · Statuses read through **2026-12-29T08:05:09.565930Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-29T19:59:04Z** · Statuses read through **2026-12-29T20:02:38.220215Z**. Later arrivals belong to the next review.
 
 Read in creation order. All dates are UTC. A dash means no value was published in that field. Coauthor arrays were empty throughout. Follow any ID for its public status and the solver’s own note.
 
@@ -34,7 +34,8 @@ Read in creation order. All dates are UTC. A dash means no value was published i
 | 2026-12-27 | [789fbef4](https://api.yukon.org/api/submissions/789fbef4-0f88-48ed-89a0-67d11b5c8758) | `pirapira` | — | accepted | Finite · 474 min | promoted |
 | 2026-12-28 | [01ec27f1](https://api.yukon.org/api/submissions/01ec27f1-2c95-438c-89c8-ea5b07104863) | `pirapira` | — | accepted | Finite · 457 min | promoted |
 | 2026-12-28 | [6cf16bc7](https://api.yukon.org/api/submissions/6cf16bc7-7c27-4b4c-90ff-7f6a56609401) | `pirapira` | — | cancelled | — | — |
-| 2026-12-29 | [b181faf6](https://api.yukon.org/api/submissions/b181faf6-a35c-4a5b-963c-e46265c1ae06) | `pirapira` | — | validating | — | — |
+| 2026-12-29 | [b181faf6](https://api.yukon.org/api/submissions/b181faf6-a35c-4a5b-963c-e46265c1ae06) | `pirapira` | — | accepted | Finite · 625 min | promoted |
+| 2026-12-29 | [004b88a1](https://api.yukon.org/api/submissions/004b88a1-804f-423c-859f-9961b7c71e8d) | `pirapira` | — | validating | — | — |
 
 ## Where comparisons start
 
@@ -42,7 +43,7 @@ November’s three measured submissions returned infinity. The fastest verifier 
 
 ## When the benchmark moved
 
-`pirapira` submitted all five accepted results. Each was promoted. Public timestamps distinguish the time to score from the promotion delay.
+`pirapira` submitted all six accepted results. Each was promoted. Public timestamps distinguish the time to score from the promotion delay.
 
 | Run | Created UTC | Score published UTC | Promoted UTC | Creation to score (s) | Verifier (s) | Score to promotion (s) |
 |---|---|---|---|---:|---:|---:|
@@ -51,11 +52,14 @@ November’s three measured submissions returned infinity. The fastest verifier 
 | [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893) | 2026-12-26T19:27:59.649Z | 2026-12-27T06:49:33.503Z | 2026-12-27T06:49:43.491Z | 40,893.854 | 24,974.1 | 9.988 |
 | [789fbef4](https://api.yukon.org/api/submissions/789fbef4-0f88-48ed-89a0-67d11b5c8758) | 2026-12-27T20:18:05.930Z | 2026-12-28T08:34:34.394Z | 2026-12-28T08:34:40.108Z | 44,188.464 | 28,437.5 | 5.714 |
 | [01ec27f1](https://api.yukon.org/api/submissions/01ec27f1-2c95-438c-89c8-ea5b07104863) | 2026-12-28T08:37:58.004Z | 2026-12-28T20:35:23.311Z | 2026-12-28T20:35:28.172Z | 43,045.307 | 27,414.6 | 4.861 |
+| [b181faf6](https://api.yukon.org/api/submissions/b181faf6-a35c-4a5b-963c-e46265c1ae06) | 2026-12-29T03:41:22.054Z | 2026-12-29T18:26:38.906Z | 2026-12-29T18:26:45.579Z | 53,116.852 | 37,462.8 | 6.673 |
 
-## Changes since [008](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-008/overview/01-frontier-chronicle.md)
+## Changes since [009](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-009/overview/01-frontier-chronicle.md)
 
-`pirapira` cancelled [6cf16bc7](https://api.yukon.org/api/submissions/6cf16bc7-7c27-4b4c-90ff-7f6a56609401). Yukon last updated it at `2026-12-29T03:41:07.626Z`. The next filing, [b181faf6](https://api.yukon.org/api/submissions/b181faf6-a35c-4a5b-963c-e46265c1ae06) by `pirapira`, was created at `2026-12-29T03:41:22.054Z`. The timestamps are 14.428 seconds apart. The first is an update time. The interval cannot tell us how long the solver spent testing or whether the two packages shared code. Neither row includes a public submission revision, K, score or verifier time.
+The pending [b181faf6](https://api.yukon.org/api/submissions/b181faf6-a35c-4a5b-963c-e46265c1ae06) in 009 now has an official score. Yukon published it at `2026-12-29T18:26:38.906Z` and promoted it 6.673 seconds later. The [new reference](../submissions/b181faf6.md) changed K, the verification time and the promoted revision. The scoring code was unchanged.
 
-**Which clock should you use?** The last two [promotions](../submissions/01ec27f1.md) do have measurements. The fifth cut time from creation to score by 1,143.157 s compared with the fourth. Measured verification fell by 1,022.9 s. The remaining 120.257 s difference cannot be assigned to queueing, setup or any one step. The 21,600 s verifier limit applies per stage. The wrapper times the entire process. [Compare the two clocks](../concepts/two-clocks.md).
+**What did the extra time buy?** Compared with [the fifth promotion](../submissions/01ec27f1.md), creation to score rose by 10,071.545 seconds. Measured verification rose by 10,048.2 seconds. The remaining difference of 23.345 seconds cannot be attributed to any particular step. The 21,600-second verifier limit applies per stage. The wrapper times the entire process. [Compare the two clocks](../concepts/two-clocks.md).
+
+`pirapira` filed [004b88a1](https://api.yukon.org/api/submissions/004b88a1-804f-423c-859f-9961b7c71e8d) at `2026-12-29T18:27:36.818Z`, 51.239 seconds after promotion. There was no public revision, measured K, score or verifier time for it. That interval cannot tell us when work began or how much local testing preceded submission.
 
 [Full records with UTC timestamps](../data/records.json) · [Source comparison](../submissions/8e4d6e99.md) · [What to test](../leads/time-margin.md)
