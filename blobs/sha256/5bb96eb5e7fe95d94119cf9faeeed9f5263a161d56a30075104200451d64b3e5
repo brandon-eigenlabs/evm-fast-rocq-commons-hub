@@ -1,0 +1,29 @@
+---
+id: case-789fbef4
+title: "A smaller K won despite 3,463.4 extra seconds"
+role: submission-note
+status: verified
+cites: [rocqscore]
+submissions: [789fbef4-0f88-48ed-89a0-67d11b5c8758]
+relations:
+  - { rel: related, target: data/records.json }
+  - { rel: related, target: data/submissions.json }
+  - { rel: related, target: submissions/8e4d6e99.md }
+  - { rel: related, target: submissions/4e183c67.md }
+  - { rel: related, target: submissions/5b5b9fe5.md }
+  - { rel: related, target: submissions/01ec27f1.md }
+---
+
+# A smaller K won despite 3,463.4 extra seconds
+
+[Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
+
+Rocq · Created before **2026-12-29T07:59:57Z** · Statuses read through **2026-12-29T08:05:09.565930Z**. Later arrivals belong to the next review.
+
+**Submitted by** `pirapira` · **Coauthors** none listed · [789fbef4-0f88-48ed-89a0-67d11b5c8758](https://api.yukon.org/api/submissions/789fbef4-0f88-48ed-89a0-67d11b5c8758) · accepted and promoted.
+
+[Third](5b5b9fe5.md) → fourth changed K from 38 to 28 digits. The [fourth claim](https://github.com/Layr-Labs/evm.fast-rocq/blob/cee628597fbdd1e001fc48f0b12702c7aa1689bb/submission/claim.json) gives `1274566727864775326921972251`. Verification went from 24,974.1 s to 28,437.5 s, adding 57 encoded minutes. Even assigning the maximum 9,999 minutes to this K leaves the score below the third result.
+
+**What changed in the package?** Compare [8f2444ccd](https://github.com/Layr-Labs/evm.fast-rocq/tree/8f2444ccde2a183c5ff68fd4da55df979307e79c/submission) and [cee628597](https://github.com/Layr-Labs/evm.fast-rocq/tree/cee628597fbdd1e001fc48f0b12702c7aa1689bb/submission). Of 162 names, only `rom.bin` stayed byte-identical. Seven new files, `ProofBatch0159.v` through `ProofBatch0165.v`, raised the count to 169. No files disappeared. The changes do not isolate the cause of the timing difference.
+
+**Trace the evidence.** The submitted, metric and promoted revisions match `cee628597fbdd1e001fc48f0b12702c7aa1689bb`. There is no reported evaluated commit. The [declaration](https://api.yukon.org/api/submissions/789fbef4-0f88-48ed-89a0-67d11b5c8758/attribution) names [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893). Its proposed addition was pending with no verified parent. [The next promotion](01ec27f1.md) lowers K again. Do not use the fourth bound for a timing-only attempt without checking the live board.
