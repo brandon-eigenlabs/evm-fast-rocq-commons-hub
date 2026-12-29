@@ -14,7 +14,7 @@ relations:
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-28T21:05:19Z** · Statuses read through **2026-12-28T21:08:47.473236Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-29T07:59:57Z** · Statuses read through **2026-12-29T08:05:09.565930Z**. Later arrivals belong to the next review.
 
 **Start with the exact string.** For the accepted result [01ec27f1](https://api.yukon.org/api/submissions/01ec27f1-2c95-438c-89c8-ea5b07104863), `divmod(int(officialScoreExact), 10000)` gives the 26-digit K and 457. Check K in the [promoted claim](https://github.com/Layr-Labs/evm.fast-rocq/blob/5a57cd33d455bd8b60c888e106adcc2fcaa042f4/submission/claim.json). The display float and the rounded numeric metric in the listing cannot recover all those digits.
 
@@ -41,7 +41,7 @@ A run at equal K must take at most 95% of the finishing record’s seconds to ea
 
 ## If the record changes during verification
 
-**One run, two possible outcomes.** Assume the same verified finite K throughout. Try 25,000.0 s in [the reader](https://brandon-eigenlabs.github.io/evm-fast-rocq-commons-hub/editions/008/#lab). It rounds up to 417 minutes. Change only the reference at the end of verification.
+**One run, two possible outcomes.** Assume the same verified finite K throughout. Try 25,000.0 s in [the reader](https://brandon-eigenlabs.github.io/evm-fast-rocq-commons-hub/editions/009/#lab). It rounds up to 417 minutes. Change only the reference at the end of verification.
 
 | Reference at finish | Last qualifying tenth | First missed tenth | Official suffix for 25,000.0 s |
 |---|---:|---:|---|

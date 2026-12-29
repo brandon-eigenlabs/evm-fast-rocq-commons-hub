@@ -14,15 +14,16 @@ relations:
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-28T21:05:19Z** · Statuses read through **2026-12-28T21:08:47.473236Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-29T07:59:57Z** · Statuses read through **2026-12-29T08:05:09.565930Z**. Later arrivals belong to the next review.
 
 **unaccepted-lead** · status cancelled and reason “cancelled by submitter” with no published score.
 
-The submission was still validating in [001](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-001/overview/01-frontier-chronicle.md). Yukon now reports cancellation by the submitter. The public fields provide no verdict on K, verifier performance or the submitted tree. Treat `outcome_at` as the last update. There is no separate cancellation timestamp here. The [chronology](../overview/01-frontier-chronicle.md) lists the later entry separately.
+Both submissions were once listed as validating. See [34ab1bdb](https://api.yukon.org/api/submissions/34ab1bdb-5ca4-40e3-84f3-309bd268f7fa) in [001](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-001/overview/01-frontier-chronicle.md) and [6cf16bc7](https://api.yukon.org/api/submissions/6cf16bc7-7c27-4b4c-90ff-7f6a56609401) in [008](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-008/overview/01-frontier-chronicle.md). Yukon reports cancellation by the submitter for each. Neither outcome rules out a step bound, establishes a verifier failure or measures performance. Treat `outcome_at` as the last update. There is no separate cancellation timestamp here. Check the [chronology](../overview/01-frontier-chronicle.md) for later filings with their own IDs.
 
 | Submission | Submitted by | Coauthors | Verifier s | Metric commit |
 |---|---|---|---:|---|
 | [34ab1bdb-5ca4-40e3-84f3-309bd268f7fa](https://api.yukon.org/api/submissions/34ab1bdb-5ca4-40e3-84f3-309bd268f7fa) | pirapira | — | — | Unavailable |
+| [6cf16bc7-7c27-4b4c-90ff-7f6a56609401](https://api.yukon.org/api/submissions/6cf16bc7-7c27-4b4c-90ff-7f6a56609401) | pirapira | — | — | Unavailable |
 
 Dashes mark missing values or empty coauthor lists. The metric commit is a separate source field. Check the original ID for a correction. A later run requires a separate comparison.
 

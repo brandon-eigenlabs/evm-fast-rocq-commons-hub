@@ -13,7 +13,7 @@ relations:
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-28T21:05:19Z** · Statuses read through **2026-12-28T21:08:47.473236Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-29T07:59:57Z** · Statuses read through **2026-12-29T08:05:09.565930Z**. Later arrivals belong to the next review.
 
 **proof-obligation** · Five finite bounds now exist for the same ROM. A further reduction needs an explicit statement of the new obligation under the same assumptions.
 

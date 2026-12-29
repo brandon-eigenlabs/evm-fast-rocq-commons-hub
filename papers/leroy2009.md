@@ -14,7 +14,7 @@ relations:
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-28T21:05:19Z** · Statuses read through **2026-12-28T21:08:47.473236Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-29T07:59:57Z** · Statuses read through **2026-12-29T08:05:09.565930Z**. Later arrivals belong to the next review.
 
 [Primary source](https://xavierleroy.org/publi/compcert-CACM.pdf) · [DOI](https://doi.org/10.1145/1538788.1538814) · Xavier Leroy, 2009 · Communications of the ACM 52(7), 107–115
 

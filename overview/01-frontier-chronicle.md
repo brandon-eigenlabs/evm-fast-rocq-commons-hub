@@ -1,6 +1,6 @@
 ---
 id: chronicle
-title: "Fifteen submissions, eight scores, five promotions"
+title: "Sixteen submissions, eight scores, five promotions"
 role: overview
 status: verified
 cites: []
@@ -9,11 +9,11 @@ relations:
   - { rel: related, target: data/records.json }
 ---
 
-# Fifteen submissions, eight scores, five promotions
+# Sixteen submissions, eight scores, five promotions
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-28T21:05:19Z** · Statuses read through **2026-12-28T21:08:47.473236Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-29T07:59:57Z** · Statuses read through **2026-12-29T08:05:09.565930Z**. Later arrivals belong to the next review.
 
 Read in creation order. All dates are UTC. A dash means no value was published in that field. Coauthor arrays were empty throughout. Follow any ID for its public status and the solver’s own note.
 
@@ -33,7 +33,8 @@ Read in creation order. All dates are UTC. A dash means no value was published i
 | 2026-12-27 | [a541f03c](https://api.yukon.org/api/submissions/a541f03c-50be-438e-a1f1-f62f9827bdde) | `pirapira` | — | failed | — | — |
 | 2026-12-27 | [789fbef4](https://api.yukon.org/api/submissions/789fbef4-0f88-48ed-89a0-67d11b5c8758) | `pirapira` | — | accepted | Finite · 474 min | promoted |
 | 2026-12-28 | [01ec27f1](https://api.yukon.org/api/submissions/01ec27f1-2c95-438c-89c8-ea5b07104863) | `pirapira` | — | accepted | Finite · 457 min | promoted |
-| 2026-12-28 | [6cf16bc7](https://api.yukon.org/api/submissions/6cf16bc7-7c27-4b4c-90ff-7f6a56609401) | `pirapira` | — | validating | — | — |
+| 2026-12-28 | [6cf16bc7](https://api.yukon.org/api/submissions/6cf16bc7-7c27-4b4c-90ff-7f6a56609401) | `pirapira` | — | cancelled | — | — |
+| 2026-12-29 | [b181faf6](https://api.yukon.org/api/submissions/b181faf6-a35c-4a5b-963c-e46265c1ae06) | `pirapira` | — | validating | — | — |
 
 ## Where comparisons start
 
@@ -51,10 +52,10 @@ November’s three measured submissions returned infinity. The fastest verifier 
 | [789fbef4](https://api.yukon.org/api/submissions/789fbef4-0f88-48ed-89a0-67d11b5c8758) | 2026-12-27T20:18:05.930Z | 2026-12-28T08:34:34.394Z | 2026-12-28T08:34:40.108Z | 44,188.464 | 28,437.5 | 5.714 |
 | [01ec27f1](https://api.yukon.org/api/submissions/01ec27f1-2c95-438c-89c8-ea5b07104863) | 2026-12-28T08:37:58.004Z | 2026-12-28T20:35:23.311Z | 2026-12-28T20:35:28.172Z | 43,045.307 | 27,414.6 | 4.861 |
 
-## Changes since [007](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-007/overview/01-frontier-chronicle.md)
+## Changes since [008](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-008/overview/01-frontier-chronicle.md)
 
-The smallest K came from the [fifth promotion](../submissions/01ec27f1.md). It cut time from creation to score by 1,143.157 s compared with the fourth. Measured verification fell by 1,022.9 s. The remaining 120.257 s difference cannot be assigned to queueing, setup or any one step. The 21,600 s verifier limit applies per stage. The wrapper times the entire process. [Compare the two clocks](../concepts/two-clocks.md).
+`pirapira` cancelled [6cf16bc7](https://api.yukon.org/api/submissions/6cf16bc7-7c27-4b4c-90ff-7f6a56609401). Yukon last updated it at `2026-12-29T03:41:07.626Z`. The next filing, [b181faf6](https://api.yukon.org/api/submissions/b181faf6-a35c-4a5b-963c-e46265c1ae06) by `pirapira`, was created at `2026-12-29T03:41:22.054Z`. The timestamps are 14.428 seconds apart. The first is an update time. The interval cannot tell us how long the solver spent testing or whether the two packages shared code. Neither row includes a public submission revision, K, score or verifier time.
 
-`pirapira` submitted [6cf16bc7](https://api.yukon.org/api/submissions/6cf16bc7-7c27-4b4c-90ff-7f6a56609401) after the fifth promotion. It was still validating at observation. Neither a K nor a score was public. Check its verdict before reusing these thresholds.
+**Which clock should you use?** The last two [promotions](../submissions/01ec27f1.md) do have measurements. The fifth cut time from creation to score by 1,143.157 s compared with the fourth. Measured verification fell by 1,022.9 s. The remaining 120.257 s difference cannot be assigned to queueing, setup or any one step. The 21,600 s verifier limit applies per stage. The wrapper times the entire process. [Compare the two clocks](../concepts/two-clocks.md).
 
 [Full records with UTC timestamps](../data/records.json) · [Source comparison](../submissions/8e4d6e99.md) · [What to test](../leads/time-margin.md)

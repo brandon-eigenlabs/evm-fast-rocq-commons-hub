@@ -14,9 +14,9 @@ relations:
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-28T21:05:19Z** · Statuses read through **2026-12-28T21:08:47.473236Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-29T07:59:57Z** · Statuses read through **2026-12-29T08:05:09.565930Z**. Later arrivals belong to the next review.
 
-Use the [paired wiki tag](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-008) verified against the [store](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-008). Run this from the wiki root with Python 3. It reads only the normalized JSON. It performs no verifier run or network request.
+Use the [paired wiki tag](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/wiki-009) verified against the [store](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/tree/edition-009). Run this from the wiki root with Python 3. It reads only the normalized JSON. It performs no verifier run or network request.
 
 ```python
 from decimal import Decimal
