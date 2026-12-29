@@ -1,0 +1,87 @@
+{
+  "schema": "yukon-commons-bibliography/1",
+  "challenge": "eigenlabs/evm-fast-rocq",
+  "licence": "CC0-1.0",
+  "as_of": "2026-12-29",
+  "rights_notice": "CC0 1.0 covers the normalized Hub data. Code, notes, papers and other contributions retain their authors’ terms.",
+  "entries": [
+    {
+      "id": "rocqscore",
+      "title": "EVM.fast Rocq scoring implementation",
+      "authors": [
+        "Layr-Labs"
+      ],
+      "year": 2026,
+      "venue": "Pinned benchmark source",
+      "identifiers": {
+        "url": "https://github.com/Layr-Labs/evm.fast-rocq/blob/798185d0a6976b62286f6c314407de9d8bbb1df6/scripts/time_score.py",
+        "commit": "798185d0a6976b62286f6c314407de9d8bbb1df6"
+      },
+      "locators": [
+        {
+          "location": "scripts/time_score.py, lines 31–78 and main. See also scripts/run.py, lines 48–62 and 93–111.",
+          "claim": "A finite score packs the bound and the last four time digits into one integer. The official post-processing step consults the open record after verification."
+        }
+      ],
+      "transfer_status": "deployed",
+      "concepts": [
+        "two-clocks"
+      ],
+      "relevance": "Model the decision using unrounded K, reported seconds, the finishing record and a strict integer comparison.",
+      "limitations": "The source shows the rule at this pin. It does not reveal a historical record lookup or an independently verified evaluator hash.",
+      "verified_at": "2026-12-29"
+    },
+    {
+      "id": "json8259",
+      "title": "The JavaScript Object Notation (JSON) Data Interchange Format",
+      "authors": [
+        "Tim Bray"
+      ],
+      "year": 2017,
+      "venue": "RFC 8259",
+      "identifiers": {
+        "url": "https://www.rfc-editor.org/rfc/rfc8259#section-6",
+        "doi": "10.17487/RFC8259"
+      },
+      "locators": [
+        {
+          "location": "Section 6, Numbers, final two paragraphs.",
+          "claim": "Interoperability across common binary64 implementations has a much narrower exact-integer range than the JSON syntax permits."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "two-clocks"
+      ],
+      "relevance": "Keep the decimal string through parsing and transport. Convert to an arbitrary-precision integer at the comparison. At this score, floats can hide a difference of one step.",
+      "limitations": "This interoperability guidance does not define Yukon’s scoring contract. The exact field supplies the digits.",
+      "verified_at": "2026-12-29"
+    },
+    {
+      "id": "leroy2009",
+      "title": "Formal verification of a realistic compiler",
+      "authors": [
+        "Xavier Leroy"
+      ],
+      "year": 2009,
+      "venue": "Communications of the ACM 52(7), 107–115",
+      "identifiers": {
+        "url": "https://xavierleroy.org/publi/compcert-CACM.pdf",
+        "doi": "10.1145/1538788.1538814"
+      },
+      "locators": [
+        {
+          "location": "Author manuscript, abstract and opening discussion of semantic preservation.",
+          "claim": "A compiler correctness result connects program behavior under specified source and target semantics. The result depends on that precise connection."
+        }
+      ],
+      "transfer_status": "context-only",
+      "concepts": [
+        "two-clocks"
+      ],
+      "relevance": "For a fixed ROM, name the certificate proposition and assumptions before inferring what a changed proof establishes.",
+      "limitations": "The paper studies CompCert, Clight and PowerPC. It supplies neither a proof for this guest nor a quantitative K or a cross-assistant correspondence.",
+      "verified_at": "2026-12-29"
+    }
+  ]
+}
