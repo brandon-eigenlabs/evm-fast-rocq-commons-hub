@@ -14,7 +14,7 @@ relations:
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-29T19:59:04Z** · Statuses read through **2026-12-29T20:02:38.220215Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-30T14:04:57Z** · Statuses read through **2026-12-30T14:05:30.684429Z**. Later arrivals belong to the next review.
 
 **refuted-negative** · rejected with “score did not improve current best” and official score 10^300.
 

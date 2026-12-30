@@ -7,16 +7,16 @@ cites: []
 submissions: []
 relations:
   - { rel: related, target: concepts/two-clocks.md }
-  - { rel: related, target: https://github.com/Layr-Labs/evm.fast-rocq/blob/798185d0a6976b62286f6c314407de9d8bbb1df6/scripts/time_score.py }
+  - { rel: related, target: https://github.com/Layr-Labs/evm.fast-rocq/blob/91088110fa8d7632101d23a37900a5c52551c10e/scripts/time_score.py }
 ---
 
 # EVM.fast Rocq scoring implementation
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-29T19:59:04Z** · Statuses read through **2026-12-29T20:02:38.220215Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-30T14:04:57Z** · Statuses read through **2026-12-30T14:05:30.684429Z**. Later arrivals belong to the next review.
 
-[Primary source](https://github.com/Layr-Labs/evm.fast-rocq/blob/798185d0a6976b62286f6c314407de9d8bbb1df6/scripts/time_score.py) · Layr-Labs, 2026 · Pinned benchmark source
+[Primary source](https://github.com/Layr-Labs/evm.fast-rocq/blob/91088110fa8d7632101d23a37900a5c52551c10e/scripts/time_score.py) · Layr-Labs, 2026 · Pinned benchmark source
 
 **Locator** · scripts/time_score.py, lines 31–78 and main. See also scripts/run.py, lines 48–62 and 93–111.
 
@@ -26,6 +26,6 @@ A finite score packs the bound and the last four time digits into one integer. T
 
 **Limit** · The source shows the rule at this pin. It does not reveal a historical record lookup or an independently verified evaluator hash.
 
-[Workflow order](https://github.com/Layr-Labs/evm.fast-rocq/blob/798185d0a6976b62286f6c314407de9d8bbb1df6/.github/workflows/benchmark.yml#L55-L61) · [Test the boundary](../leads/time-margin.md)
+[Workflow order](https://github.com/Layr-Labs/evm.fast-rocq/blob/91088110fa8d7632101d23a37900a5c52551c10e/.github/workflows/benchmark.yml#L55-L61) · [Test the boundary](../leads/time-margin.md)
 
 [Bibliography](../data/bibliography.json) · [BibTeX](../data/bibliography.bib) · [CSL](../data/bibliography.csl.json)

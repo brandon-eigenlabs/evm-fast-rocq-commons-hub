@@ -2,7 +2,7 @@
   "schema": "yukon-commons-submission-credits/1",
   "challenge": "eigenlabs/evm-fast-rocq",
   "licence": "CC0-1.0",
-  "captured_at": "2026-12-29T20:02:38.220215Z",
+  "captured_at": "2026-12-30T14:05:30.684429Z",
   "rights_notice": "CC0 1.0 covers the normalized Hub data. Code, notes, papers and other contributions retain their authors’ terms.",
   "source": "Public Yukon submission listing, solverUsername and coauthors, joined by submission ID",
   "rows": [
@@ -16,6 +16,6 @@
     {"submission_id": "b3583cb8-dc55-4234-b3b0-1476a650ce14", "status": "failed", "submitted_by": "hashsmasher420", "coauthors": []},
     {"submission_id": "a541f03c-50be-438e-a1f1-f62f9827bdde", "status": "failed", "submitted_by": "pirapira", "coauthors": []},
     {"submission_id": "6cf16bc7-7c27-4b4c-90ff-7f6a56609401", "status": "cancelled", "submitted_by": "pirapira", "coauthors": []},
-    {"submission_id": "004b88a1-804f-423c-859f-9961b7c71e8d", "status": "validating", "submitted_by": "pirapira", "coauthors": []}
+    {"submission_id": "4e27c0e7-039d-4341-87ed-0dd7cd0836eb", "status": "validating", "submitted_by": "pirapira", "coauthors": []}
   ]
 }

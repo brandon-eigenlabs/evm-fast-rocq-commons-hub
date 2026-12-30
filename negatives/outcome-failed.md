@@ -14,11 +14,11 @@ relations:
 
 [Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
 
-Rocq · Created before **2026-12-29T19:59:04Z** · Statuses read through **2026-12-29T20:02:38.220215Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-30T14:04:57Z** · Statuses read through **2026-12-30T14:05:30.684429Z**. Later arrivals belong to the next review.
 
 **unaccepted-lead** · failed at the Benchmark step with no official score or promotion.
 
-**Which result did the last failure follow?** `pirapira` declared [the third promotion](../submissions/5b5b9fe5.md) in [a541f03c](https://api.yukon.org/api/submissions/a541f03c-50be-438e-a1f1-f62f9827bdde). The follow-up supplied no measured K or verifier time. Its job duration cannot enter the equal-K test. Three later promotions moved the reference to [b181faf6](https://api.yukon.org/api/submissions/b181faf6-a35c-4a5b-963c-e46265c1ae06).
+**Which result did the last failure follow?** `pirapira` declared [the third promotion](../submissions/5b5b9fe5.md) in [a541f03c](https://api.yukon.org/api/submissions/a541f03c-50be-438e-a1f1-f62f9827bdde). The follow-up supplied no measured K or verifier time. Its job duration cannot enter the equal-K test. Four later promotions moved the reference to [004b88a1](https://api.yukon.org/api/submissions/004b88a1-804f-423c-859f-9961b7c71e8d).
 
 Step 9 (Benchmark) in each job logged “Verifier did not accept the submission”. Yukon records three failures with no official score. Contrast the [three measured rejections](outcome-sentinel.md), which have exact scores.
 
