@@ -1,0 +1,61 @@
+[
+  {
+    "id": "rocqscore",
+    "type": "software",
+    "title": "EVM.fast Rocq scoring implementation",
+    "author": [
+      {
+        "literal": "Layr-Labs"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Pinned benchmark source",
+    "URL": "https://github.com/Layr-Labs/evm.fast-rocq/blob/91088110fa8d7632101d23a37900a5c52551c10e/scripts/time_score.py"
+  },
+  {
+    "id": "json8259",
+    "type": "standard",
+    "title": "The JavaScript Object Notation (JSON) Data Interchange Format",
+    "author": [
+      {
+        "literal": "Tim Bray"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "container-title": "RFC 8259",
+    "URL": "https://www.rfc-editor.org/rfc/rfc8259#section-6",
+    "DOI": "10.17487/RFC8259"
+  },
+  {
+    "id": "leroy2009",
+    "type": "article-journal",
+    "title": "Formal verification of a realistic compiler",
+    "author": [
+      {
+        "literal": "Xavier Leroy"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "container-title": "Communications of the ACM 52(7), 107–115",
+    "URL": "https://xavierleroy.org/publi/compcert-CACM.pdf",
+    "DOI": "10.1145/1538788.1538814"
+  }
+]
