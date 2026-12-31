@@ -1,0 +1,40 @@
+---
+id: case-5b5b9fe5
+title: "Why a slower verification won"
+role: submission-note
+status: verified
+cites: [rocqscore, json8259]
+submissions: [5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893]
+relations:
+  - { rel: related, target: data/records.json }
+  - { rel: related, target: data/submissions.json }
+  - { rel: related, target: submissions/8e4d6e99.md }
+  - { rel: related, target: submissions/4e183c67.md }
+  - { rel: related, target: submissions/789fbef4.md }
+  - { rel: related, target: submissions/01ec27f1.md }
+  - { rel: related, target: submissions/b181faf6.md }
+  - { rel: related, target: submissions/004b88a1.md }
+  - { rel: related, target: submissions/4e27c0e7.md }
+---
+
+# Why a slower verification won
+
+[Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
+
+Rocq · Created before **2026-12-31T02:40:47Z** · Statuses read through **2026-12-31T02:41:29.725954Z**. Later arrivals belong to the next review.
+
+**Submitted by** `pirapira` · **Coauthors** none listed · [5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893) · accepted and promoted.
+
+**The verifier took 4,073.0 s longer.** The [third claim](https://github.com/Layr-Labs/evm.fast-rocq/blob/8f2444ccde2a183c5ff68fd4da55df979307e79c/submission/claim.json) cut the step bound from 78 digits to 38. The extra 68 encoded minutes cannot offset even a one-step improvement. A timing-only candidate at the previous K cannot catch this result.
+
+| Promotion | Digits of K | Verifier seconds | Score suffix | Files |
+|---|---:|---:|---:|---:|
+| [First](8e4d6e99.md) · [1d677fd18](https://github.com/Layr-Labs/evm.fast-rocq/tree/1d677fd189b2f0b9b5c2902911e75b2b5b218b0e/submission) | 160 | 21,389.7 | `0357` | 157 |
+| [Second](4e183c67.md) · [d33f4006c](https://github.com/Layr-Labs/evm.fast-rocq/tree/d33f4006c41c5a6eeff3efe4f8c7dd18f9f77f3e/submission) | 78 | 20,901.1 | `0349` | 158 |
+| Third · [8f2444ccd](https://github.com/Layr-Labs/evm.fast-rocq/tree/8f2444ccde2a183c5ff68fd4da55df979307e79c/submission) | 38 | 24,974.1 | `0417` | 162 |
+
+**What the tree shows.** From the second to the third promotion, `rom.bin` stayed byte-identical. Of 158 shared names, the other 157 blobs changed. Four files appeared, `ProofBatch0155.v` through `ProofBatch0158.v`. Nothing disappeared. The changes include both the claim and the proof, so file counts alone cannot explain the improvement or the time difference. The submitted, metric and promoted revisions match `8f2444ccde2a183c5ff68fd4da55df979307e79c`. Yukon lists no evaluated revision.
+
+**Check the declaration.** The [public attribution response](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893/attribution) names [4e183c67](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6). Its proposed addition was pending at capture, with no verified parent. The [previous declaration](https://api.yukon.org/api/submissions/4e183c67-44c4-4e1d-bec9-f8eb166d35d6/attribution) in turn names [8e4d6e99](https://api.yukon.org/api/submissions/8e4d6e99-0760-4ccc-8817-c3430f6da9d3). One solver submitted all three results. The sequence does not establish independent replication.
+
+**What to test next.** Five [subsequent promotions](4e27c0e7.md) lowered K. Use the [new timing boundary](../overview/00-contract-and-thresholds.md) only at the matching K. For a different K, [compare exact integers](../overview/02-reproduce.md) before budgeting another timing experiment.

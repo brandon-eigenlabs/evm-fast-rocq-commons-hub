@@ -1,0 +1,41 @@
+---
+id: case-004b88a1
+title: "When counting digits stops working"
+role: submission-note
+status: verified
+cites: [rocqscore, json8259]
+submissions: [004b88a1-804f-423c-859f-9961b7c71e8d]
+relations:
+  - { rel: related, target: data/records.json }
+  - { rel: related, target: data/submissions.json }
+  - { rel: related, target: submissions/8e4d6e99.md }
+  - { rel: related, target: submissions/4e183c67.md }
+  - { rel: related, target: submissions/5b5b9fe5.md }
+  - { rel: related, target: submissions/789fbef4.md }
+  - { rel: related, target: submissions/01ec27f1.md }
+  - { rel: related, target: submissions/b181faf6.md }
+  - { rel: related, target: submissions/4e27c0e7.md }
+---
+
+# When counting digits stops working
+
+[Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
+
+Rocq · Created before **2026-12-31T02:40:47Z** · Statuses read through **2026-12-31T02:41:29.725954Z**. Later arrivals belong to the next review.
+
+**Submitted by** `pirapira` · **Coauthors** none listed · [004b88a1-804f-423c-859f-9961b7c71e8d](https://api.yukon.org/api/submissions/004b88a1-804f-423c-859f-9961b7c71e8d) · accepted and promoted.
+
+Both certified bounds have 24 digits. Compare the [sixth claim](https://github.com/Layr-Labs/evm.fast-rocq/blob/798185d0a6976b62286f6c314407de9d8bbb1df6/submission/claim.json) and the [seventh claim](https://github.com/Layr-Labs/evm.fast-rocq/blob/91088110fa8d7632101d23a37900a5c52551c10e/submission/claim.json) as integers. The bound fell by 508,675,873,175,824,336,634,322 steps, about 75.58% of the previous value. Each step is worth 10,000 in the score. The extra 50 encoded minutes add just 50.
+
+| Promotion | Certified K | Verifier seconds | Encoded minutes | Exact score |
+|---|---:|---:|---:|---|
+| [b181faf6](https://api.yukon.org/api/submissions/b181faf6-a35c-4a5b-963c-e46265c1ae06) | `673035611825591959968997` | 37,462.8 | 625 | `6730356118255919599689970625` |
+| [004b88a1](https://api.yukon.org/api/submissions/004b88a1-804f-423c-859f-9961b7c71e8d) | `164359738649767623334675` | 40,473.0 | 675 | `1643597386497676233346750675` |
+
+**Which rerun could matter?** A 37,000 s run would be faster than either verification. At the sixth K it still loses to the seventh result. At the seventh K against the 011 record it would improve the suffix to `0617`. Against a 38,449.3 s reference at that same K it would tie instead. [Try the comparison](https://brandon-eigenlabs.github.io/evm-fast-rocq-commons-hub/editions/011/#lab) before budgeting another timing sample. These examples assume verification succeeds and the scorer reads the stated record.
+
+**Compare the public packages.** Between [798185d0a](https://github.com/Layr-Labs/evm.fast-rocq/tree/798185d0a6976b62286f6c314407de9d8bbb1df6/submission) and [91088110f](https://github.com/Layr-Labs/evm.fast-rocq/tree/91088110fa8d7632101d23a37900a5c52551c10e/submission) the root entries outside `submission/` match. Of 175 shared filenames only `rom.bin` kept its blob. The seventh adds `ProofBatch0172.v` through `ProofBatch0175.v` and drops no names. The [sixth](b181faf6.md) and seventh therefore give a poor controlled timing experiment. Multiple changes prevent assigning a cause to either difference.
+
+**Credit and limits.** The [public declaration](https://api.yukon.org/api/submissions/004b88a1-804f-423c-859f-9961b7c71e8d/attribution) names [01ec27f1](https://api.yukon.org/api/submissions/01ec27f1-2c95-438c-89c8-ea5b07104863), [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893) and [789fbef4](https://api.yukon.org/api/submissions/789fbef4-0f88-48ed-89a0-67d11b5c8758). These three proposed additions were pending with no verified parent. The sixth is the preceding record and is absent from this declaration. Chronology cannot establish reuse. The submitted, metric and promoted revisions match `91088110fa8d7632101d23a37900a5c52551c10e`. No evaluated revision is reported. The Hub compared public claims and bytes without independently checking the proof.
+
+[Reproduce the 011 arithmetic](https://github.com/brandon-eigenlabs/evm-fast-rocq-commons-hub/blob/wiki-011/overview/02-reproduce.md) · [Compare the two clocks](../concepts/two-clocks.md) · [Compare the eighth result](4e27c0e7.md)

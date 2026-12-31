@@ -1,0 +1,41 @@
+---
+id: case-4e27c0e7
+title: "Why another 36 minutes still won"
+role: submission-note
+status: verified
+cites: [rocqscore, json8259]
+submissions: [4e27c0e7-039d-4341-87ed-0dd7cd0836eb]
+relations:
+  - { rel: related, target: data/records.json }
+  - { rel: related, target: data/submissions.json }
+  - { rel: related, target: submissions/8e4d6e99.md }
+  - { rel: related, target: submissions/4e183c67.md }
+  - { rel: related, target: submissions/5b5b9fe5.md }
+  - { rel: related, target: submissions/789fbef4.md }
+  - { rel: related, target: submissions/01ec27f1.md }
+  - { rel: related, target: submissions/b181faf6.md }
+  - { rel: related, target: submissions/004b88a1.md }
+---
+
+# Why another 36 minutes still won
+
+[Rocq home](../README.md) · [Exact score](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Outcomes](../negatives/README.md)
+
+Rocq · Created before **2026-12-31T02:40:47Z** · Statuses read through **2026-12-31T02:41:29.725954Z**. Later arrivals belong to the next review.
+
+**Submitted by** `pirapira` · **Coauthors** none listed · [4e27c0e7-039d-4341-87ed-0dd7cd0836eb](https://api.yukon.org/api/submissions/4e27c0e7-039d-4341-87ed-0dd7cd0836eb) · accepted and promoted.
+
+**Check the bound before timing a rerun.** Between the [seventh claim](https://github.com/Layr-Labs/evm.fast-rocq/blob/91088110fa8d7632101d23a37900a5c52551c10e/submission/claim.json) and the [eighth](https://github.com/Layr-Labs/evm.fast-rocq/blob/b793b3adf1b128dea676693ac5f53f2abf7802ca/submission/claim.json), K fell by 90,060,802,344,833,775,539,292 steps, about 54.79%. Each step changes the score by 10,000. The extra 36 minutes added 36. Even the largest minute field, `9999`, at the new bound wins against `0000` at the old bound.
+
+| Promotion | Certified K | Verifier seconds | Encoded minutes | Exact score |
+|---|---:|---:|---:|---|
+| [004b88a1](https://api.yukon.org/api/submissions/004b88a1-804f-423c-859f-9961b7c71e8d) | `164359738649767623334675` | 40,473.0 | 675 | `1643597386497676233346750675` |
+| [4e27c0e7](https://api.yukon.org/api/submissions/4e27c0e7-039d-4341-87ed-0dd7cd0836eb) | `74298936304933847795383` | 42,648.8 | 711 | `742989363049338477953830711` |
+
+**What would 39,000 seconds buy?** Keeping the seventh bound would still lose. At the eighth bound against this reference it would improve the suffix to `0650`. Against a hypothetical 40,516.3 s reference at that same bound it would instead copy `0676`. [Compare both finishing records](https://brandon-eigenlabs.github.io/evm-fast-rocq-commons-hub/editions/012/#lab). The example assumes successful verification and readable references.
+
+**Compare the packages.** Between [91088110f](https://github.com/Layr-Labs/evm.fast-rocq/tree/91088110fa8d7632101d23a37900a5c52551c10e/submission) and [b793b3adf](https://github.com/Layr-Labs/evm.fast-rocq/tree/b793b3adf1b128dea676693ac5f53f2abf7802ca/submission) the root entries outside `submission/` match. Of 179 shared filenames, 178 changed blobs and only `rom.bin` stayed identical. The new package added `ProofBatch0176.v` and `ProofBatch0177.v` and removed no files. The ROM and seal digests match. This comparison alone cannot identify why K fell or verification took longer.
+
+**Credit and limits.** The [public declaration](https://api.yukon.org/api/submissions/4e27c0e7-039d-4341-87ed-0dd7cd0836eb/attribution) names [01ec27f1](https://api.yukon.org/api/submissions/01ec27f1-2c95-438c-89c8-ea5b07104863), [5b5b9fe5](https://api.yukon.org/api/submissions/5b5b9fe5-4e6f-4c38-ab9a-9e5a0e4b8893) and [789fbef4](https://api.yukon.org/api/submissions/789fbef4-0f88-48ed-89a0-67d11b5c8758). All three additions remained pending with no verified edge. The [seventh result](004b88a1.md) is the chronological predecessor and is absent from the declaration. The submitted, metric and promoted revisions match `b793b3adf1b128dea676693ac5f53f2abf7802ca`. No evaluated revision is reported. The Hub compared public claims and bytes without independently checking the proof.
+
+[Reproduce the arithmetic](../overview/02-reproduce.md) · [Compare the clocks](../concepts/two-clocks.md) · [Overlapping filing](https://api.yukon.org/api/submissions/53bdb24b-173d-4b0e-b707-afef0573206b)
