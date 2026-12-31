@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Method](../COMMONS.md) · [Register](../data/negatives.json)
 
-Rocq · Created before **2026-12-30T14:04:57Z** · Statuses read through **2026-12-30T14:05:30.684429Z**. Later arrivals belong to the next review.
+Rocq · Created before **2026-12-31T02:40:47Z** · Statuses read through **2026-12-31T02:41:29.725954Z**. Later arrivals belong to the next review.
 
 Five rejections fall into two classes. Only three have an official measurement. Two submissions were cancelled and three failed during verification. None of these five received a score. Each link below explains what would change the conclusion.
 
@@ -13,7 +13,7 @@ Five rejections fall into two classes. Only three have an official measurement. 
 | [Cancelled by submitter](outcome-cancelled.md) | 2 | `unaccepted-lead` with no performance verdict |
 | [Verification failed](outcome-failed.md) | 3 | `unaccepted-lead` with no official score |
 
-`pirapira`’s [4e27c0e7](https://api.yukon.org/api/submissions/4e27c0e7-039d-4341-87ed-0dd7cd0836eb) was validating with no score at observation. It is outside the four decided classes above. Find [credit on every row](../overview/01-frontier-chronicle.md) and [the eleven outside the accepted set](../data/unaccepted.json).
+`hashsmasher420`’s [53bdb24b](https://api.yukon.org/api/submissions/53bdb24b-173d-4b0e-b707-afef0573206b) was validating with no score at observation. It is outside the four decided classes above. Find [credit on every row](../overview/01-frontier-chronicle.md) and [the eleven outside the accepted set](../data/unaccepted.json).
 
 ## Limits of the open leads
 

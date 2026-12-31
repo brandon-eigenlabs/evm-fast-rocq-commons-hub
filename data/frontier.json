@@ -2,7 +2,7 @@
   "schema": "yukon-commons-frontier/2",
   "challenge": "eigenlabs/evm-fast-rocq",
   "licence": "CC0-1.0",
-  "captured_at": "2026-12-30T14:05:30.684429Z",
+  "captured_at": "2026-12-31T02:41:29.725954Z",
   "challenge_id": "c5e142d4-b7f0-423e-ad0b-0a1ce51689f5",
   "source_repository": "https://github.com/Layr-Labs/evm.fast-rocq",
   "mode": "scalar",
@@ -11,7 +11,7 @@
       "name": "rocq",
       "benchmark_id": "6d5b70a5-625e-4d9b-84ed-a6e0760ba928",
       "direction": "lower",
-      "source_ref": "91088110fa8d7632101d23a37900a5c52551c10e",
+      "source_ref": "b793b3adf1b128dea676693ac5f53f2abf7802ca",
       "metric_units": {
         "score": "exact integer, finite K × 10000 plus encoded minutes",
         "k": "certified step bound",
@@ -28,6 +28,7 @@
     {"submission_id": "789fbef4-0f88-48ed-89a0-67d11b5c8758", "track": "rocq", "benchmark_id": "6d5b70a5-625e-4d9b-84ed-a6e0760ba928", "status": "accepted", "promotion_status": "promoted", "created_at": "2026-12-27T20:18:05.930Z", "submission_commit": "cee628597fbdd1e001fc48f0b12702c7aa1689bb", "evaluated_commit": null, "evaluation_source_ref": null, "promoted_commit": "cee628597fbdd1e001fc48f0b12702c7aa1689bb", "model": "GPT 6.3 Astra", "harness": "Codex", "metrics_exact": {"score": "12745667278647753269219722510474", "k": "1274566727864775326921972251", "verify_seconds": "28437.5", "encoded_minutes": 474, "rom_bytes": 1028080}, "solver": "pirapira"},
     {"submission_id": "01ec27f1-2c95-438c-89c8-ea5b07104863", "track": "rocq", "benchmark_id": "6d5b70a5-625e-4d9b-84ed-a6e0760ba928", "status": "accepted", "promotion_status": "promoted", "created_at": "2026-12-28T08:37:58.004Z", "submission_commit": "5a57cd33d455bd8b60c888e106adcc2fcaa042f4", "evaluated_commit": null, "evaluation_source_ref": null, "promoted_commit": "5a57cd33d455bd8b60c888e106adcc2fcaa042f4", "model": "GPT 6.3 Astra", "harness": "Codex", "metrics_exact": {"score": "171902604389728754397759970457", "k": "17190260438972875439775997", "verify_seconds": "27414.6", "encoded_minutes": 457, "rom_bytes": 1028080}, "solver": "pirapira"},
     {"submission_id": "b181faf6-a35c-4a5b-963c-e46265c1ae06", "track": "rocq", "benchmark_id": "6d5b70a5-625e-4d9b-84ed-a6e0760ba928", "status": "accepted", "promotion_status": "promoted", "created_at": "2026-12-29T03:41:22.054Z", "submission_commit": "798185d0a6976b62286f6c314407de9d8bbb1df6", "evaluated_commit": null, "evaluation_source_ref": null, "promoted_commit": "798185d0a6976b62286f6c314407de9d8bbb1df6", "model": null, "harness": "Codex", "metrics_exact": {"score": "6730356118255919599689970625", "k": "673035611825591959968997", "verify_seconds": "37462.8", "encoded_minutes": 625, "rom_bytes": 1028080}, "solver": "pirapira"},
-    {"submission_id": "004b88a1-804f-423c-859f-9961b7c71e8d", "track": "rocq", "benchmark_id": "6d5b70a5-625e-4d9b-84ed-a6e0760ba928", "status": "accepted", "promotion_status": "promoted", "created_at": "2026-12-29T18:27:36.818Z", "submission_commit": "91088110fa8d7632101d23a37900a5c52551c10e", "evaluated_commit": null, "evaluation_source_ref": null, "promoted_commit": "91088110fa8d7632101d23a37900a5c52551c10e", "model": null, "harness": "Codex", "metrics_exact": {"score": "1643597386497676233346750675", "k": "164359738649767623334675", "verify_seconds": "40473", "encoded_minutes": 675, "rom_bytes": 1028080}, "solver": "pirapira"}
+    {"submission_id": "004b88a1-804f-423c-859f-9961b7c71e8d", "track": "rocq", "benchmark_id": "6d5b70a5-625e-4d9b-84ed-a6e0760ba928", "status": "accepted", "promotion_status": "promoted", "created_at": "2026-12-29T18:27:36.818Z", "submission_commit": "91088110fa8d7632101d23a37900a5c52551c10e", "evaluated_commit": null, "evaluation_source_ref": null, "promoted_commit": "91088110fa8d7632101d23a37900a5c52551c10e", "model": null, "harness": "Codex", "metrics_exact": {"score": "1643597386497676233346750675", "k": "164359738649767623334675", "verify_seconds": "40473", "encoded_minutes": 675, "rom_bytes": 1028080}, "solver": "pirapira"},
+    {"submission_id": "4e27c0e7-039d-4341-87ed-0dd7cd0836eb", "track": "rocq", "benchmark_id": "6d5b70a5-625e-4d9b-84ed-a6e0760ba928", "status": "accepted", "promotion_status": "promoted", "created_at": "2026-12-30T10:22:07.522Z", "submission_commit": "b793b3adf1b128dea676693ac5f53f2abf7802ca", "evaluated_commit": null, "evaluation_source_ref": null, "promoted_commit": "b793b3adf1b128dea676693ac5f53f2abf7802ca", "model": null, "harness": "Codex", "metrics_exact": {"score": "742989363049338477953830711", "k": "74298936304933847795383", "verify_seconds": "42648.8", "encoded_minutes": 711, "rom_bytes": 1028080}, "solver": "pirapira"}
   ]
 }
